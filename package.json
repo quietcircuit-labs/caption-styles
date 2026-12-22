@@ -1,0 +1,21 @@
+{
+  "name": "caption-styles",
+  "version": "1.0.0",
+  "description": "50 animated caption styles for short videos. Pick one, copy the file, burn it in with FFmpeg.",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:quietcircuit-labs/caption-styles",
+  "engines": { "node": ">=18.3" },
+  "bin": { "caption-styles": "caption.mjs" },
+  "exports": {
+    ".": "./lib/index.js",
+    "./node": "./lib/node.js",
+    "./styles": "./styles/index.js",
+    "./styles/*": "./styles/*.js",
+    "./fonts": "./fonts/index.js",
+    "./fonts/*": "./fonts/*"
+  },
+  "files": ["caption.mjs", "lib", "styles", "fonts"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["captions", "subtitles", "ffmpeg", "ass", "libass", "short-video", "tiktok", "reels", "shorts", "karaoke", "whisper", "agent-skill"]
+}

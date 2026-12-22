@@ -1,0 +1,1738 @@
+[Script Info]
+; Laser Write, from caption-styles
+; The fonts are inside this file, so it works on its own:
+;   ffmpeg -i video.mp4 -vf "ass=laser-write.ass" captioned.mp4
+; To put your own words in it:
+;   npx github:quietcircuit-labs/caption-styles words.srt --style laser-write
+Title: Laser Write
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: None
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Audiowide,183.59,&H002654FF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.20,0:00:00.23,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,183.93,1920)}WRITING
+Dialogue: 1,0:00:00.20,0:00:00.23,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,183.93,1920)}WRITING
+Dialogue: 2,0:00:00.20,0:00:00.23,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HE8F8FF&\1a&HFF&\bord4\clip(0,0,183.93,1920)}WRITING
+Dialogue: 3,0:00:00.20,0:00:00.23,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(78.93,0,183.93,1920)}WRITING
+Dialogue: 4,0:00:00.20,0:00:00.23,Caption,,0,0,0,,{\pos(183.93,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.20,0:00:00.23,Caption,,0,0,0,,{\pos(198.82,1236.69)\frz34.18\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.20,0:00:00.23,Caption,,0,0,0,,{\pos(205.26,1231.93)\frz34.88\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.20,0:00:00.23,Caption,,0,0,0,,{\pos(204.46,1219.7)\frz52.84\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.20,0:00:00.23,Caption,,0,0,0,,{\pos(183.93,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.23,0:00:00.26,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HD6E8FF&\3c&HD6E8FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,251.67,1920)}WRITING
+Dialogue: 1,0:00:00.23,0:00:00.26,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HD6E8FF&\3c&HD6E8FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,251.67,1920)}WRITING
+Dialogue: 2,0:00:00.23,0:00:00.26,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HD6E8FF&\1a&HFF&\bord4\clip(0,0,251.67,1920)}WRITING
+Dialogue: 3,0:00:00.23,0:00:00.26,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(146.67,0,251.67,1920)}WRITING
+Dialogue: 4,0:00:00.23,0:00:00.26,Caption,,0,0,0,,{\pos(251.67,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.23,0:00:00.26,Caption,,0,0,0,,{\pos(269.99,1237.87)\frz26\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.23,0:00:00.26,Caption,,0,0,0,,{\pos(246.89,1218.83)\frz99.69\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.23,0:00:00.26,Caption,,0,0,0,,{\pos(251.69,1210.42)\frz89.97\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.23,0:00:00.26,Caption,,0,0,0,,{\pos(251.67,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.26,0:00:00.30,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HC3D9FF&\3c&HC3D9FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,319.42,1920)}WRITING
+Dialogue: 1,0:00:00.26,0:00:00.30,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HC3D9FF&\3c&HC3D9FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,319.42,1920)}WRITING
+Dialogue: 2,0:00:00.26,0:00:00.30,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HC3D9FF&\1a&HFF&\bord4\clip(0,0,319.42,1920)}WRITING
+Dialogue: 3,0:00:00.26,0:00:00.30,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(214.42,0,319.42,1920)}WRITING
+Dialogue: 4,0:00:00.26,0:00:00.30,Caption,,0,0,0,,{\pos(319.42,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.26,0:00:00.30,Caption,,0,0,0,,{\pos(310.37,1225.92)\frz113.44\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.26,0:00:00.30,Caption,,0,0,0,,{\pos(338.01,1222.3)\frz52.81\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.26,0:00:00.30,Caption,,0,0,0,,{\pos(347.47,1220.06)\frz43.62\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.26,0:00:00.30,Caption,,0,0,0,,{\pos(319.42,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.30,0:00:00.33,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HB1C9FF&\3c&HB1C9FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,387.16,1920)}WRITING
+Dialogue: 1,0:00:00.30,0:00:00.33,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HB1C9FF&\3c&HB1C9FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,387.16,1920)}WRITING
+Dialogue: 2,0:00:00.30,0:00:00.33,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HB1C9FF&\1a&HFF&\bord4\clip(0,0,387.16,1920)}WRITING
+Dialogue: 3,0:00:00.30,0:00:00.33,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(282.16,0,387.16,1920)}WRITING
+Dialogue: 4,0:00:00.30,0:00:00.33,Caption,,0,0,0,,{\pos(387.16,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.30,0:00:00.33,Caption,,0,0,0,,{\pos(369.29,1229.13)\frz135.32\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.30,0:00:00.33,Caption,,0,0,0,,{\pos(411,1223.78)\frz44.01\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.30,0:00:00.33,Caption,,0,0,0,,{\pos(408.91,1211.88)\frz58.08\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.30,0:00:00.33,Caption,,0,0,0,,{\pos(387.16,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.33,0:00:00.36,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H9EBAFF&\3c&H9EBAFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,454.91,1920)}WRITING
+Dialogue: 1,0:00:00.33,0:00:00.36,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H9EBAFF&\3c&H9EBAFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,454.91,1920)}WRITING
+Dialogue: 2,0:00:00.33,0:00:00.36,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H9EBAFF&\1a&HFF&\bord4\clip(0,0,454.91,1920)}WRITING
+Dialogue: 3,0:00:00.33,0:00:00.36,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(349.91,0,454.91,1920)}WRITING
+Dialogue: 4,0:00:00.33,0:00:00.36,Caption,,0,0,0,,{\pos(454.91,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.33,0:00:00.36,Caption,,0,0,0,,{\pos(433.21,1229.88)\frz142.06\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.33,0:00:00.36,Caption,,0,0,0,,{\pos(481.62,1223.4)\frz41.22\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.33,0:00:00.36,Caption,,0,0,0,,{\pos(448,1203.84)\frz99.14\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.33,0:00:00.36,Caption,,0,0,0,,{\pos(454.91,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.36,0:00:00.40,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H8CAAFF&\3c&H8CAAFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,522.66,1920)}WRITING
+Dialogue: 1,0:00:00.36,0:00:00.40,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H8CAAFF&\3c&H8CAAFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,522.66,1920)}WRITING
+Dialogue: 2,0:00:00.36,0:00:00.40,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H8CAAFF&\1a&HFF&\bord4\clip(0,0,522.66,1920)}WRITING
+Dialogue: 3,0:00:00.36,0:00:00.40,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(417.66,0,522.66,1920)}WRITING
+Dialogue: 4,0:00:00.36,0:00:00.40,Caption,,0,0,0,,{\pos(522.66,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.36,0:00:00.40,Caption,,0,0,0,,{\pos(511.83,1218.94)\frz111.24\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.36,0:00:00.40,Caption,,0,0,0,,{\pos(555.94,1228.68)\frz28.56\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.36,0:00:00.40,Caption,,0,0,0,,{\pos(544.44,1206.41)\frz61.67\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.36,0:00:00.40,Caption,,0,0,0,,{\pos(522.66,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.40,0:00:00.43,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H799AFF&\3c&H799AFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,590.4,1920)}WRITING
+Dialogue: 1,0:00:00.40,0:00:00.43,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H799AFF&\3c&H799AFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,590.4,1920)}WRITING
+Dialogue: 2,0:00:00.40,0:00:00.43,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H799AFF&\1a&HFF&\bord4\clip(0,0,590.4,1920)}WRITING
+Dialogue: 3,0:00:00.40,0:00:00.43,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(485.4,0,590.4,1920)}WRITING
+Dialogue: 4,0:00:00.40,0:00:00.43,Caption,,0,0,0,,{\pos(590.4,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.40,0:00:00.43,Caption,,0,0,0,,{\pos(586.88,1214.72)\frz96.27\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.40,0:00:00.43,Caption,,0,0,0,,{\pos(574.04,1210)\frz113.97\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.40,0:00:00.43,Caption,,0,0,0,,{\pos(596.94,1198.98)\frz82.21\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.40,0:00:00.43,Caption,,0,0,0,,{\pos(590.4,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.43,0:00:00.46,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H678BFF&\3c&H678BFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,658.15,1920)}WRITING
+Dialogue: 1,0:00:00.43,0:00:00.46,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H678BFF&\3c&H678BFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,658.15,1920)}WRITING
+Dialogue: 2,0:00:00.43,0:00:00.46,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H678BFF&\1a&HFF&\bord4\clip(0,0,658.15,1920)}WRITING
+Dialogue: 3,0:00:00.43,0:00:00.46,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(553.15,0,658.15,1920)}WRITING
+Dialogue: 4,0:00:00.43,0:00:00.46,Caption,,0,0,0,,{\pos(658.15,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.43,0:00:00.46,Caption,,0,0,0,,{\pos(682.14,1221.8)\frz46.17\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.43,0:00:00.46,Caption,,0,0,0,,{\pos(625.02,1219.95)\frz140.97\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.43,0:00:00.46,Caption,,0,0,0,,{\pos(701.83,1221.16)\frz30.41\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.43,0:00:00.46,Caption,,0,0,0,,{\pos(658.15,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.46,0:00:00.50,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H547BFF&\3c&H547BFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,725.9,1920)}WRITING
+Dialogue: 1,0:00:00.46,0:00:00.50,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H547BFF&\3c&H547BFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,725.9,1920)}WRITING
+Dialogue: 2,0:00:00.46,0:00:00.50,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H547BFF&\1a&HFF&\bord4\clip(0,0,725.9,1920)}WRITING
+Dialogue: 3,0:00:00.46,0:00:00.50,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(620.9,0,725.9,1920)}WRITING
+Dialogue: 4,0:00:00.46,0:00:00.50,Caption,,0,0,0,,{\pos(725.9,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.46,0:00:00.50,Caption,,0,0,0,,{\pos(736.38,1211.29)\frz73.55\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.46,0:00:00.50,Caption,,0,0,0,,{\pos(723.42,1201.84)\frz93.15\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.46,0:00:00.50,Caption,,0,0,0,,{\pos(709.71,1196.3)\frz107.77\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.46,0:00:00.50,Caption,,0,0,0,,{\pos(725.9,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.50,0:00:00.53,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H426CFF&\3c&H426CFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,793.64,1920)}WRITING
+Dialogue: 1,0:00:00.50,0:00:00.53,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H426CFF&\3c&H426CFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,793.64,1920)}WRITING
+Dialogue: 2,0:00:00.50,0:00:00.53,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H426CFF&\1a&HFF&\bord4\clip(0,0,793.64,1920)}WRITING
+Dialogue: 3,0:00:00.50,0:00:00.53,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(688.64,0,793.64,1920)}WRITING
+Dialogue: 4,0:00:00.50,0:00:00.53,Caption,,0,0,0,,{\pos(793.64,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.50,0:00:00.53,Caption,,0,0,0,,{\pos(817.01,1215.07)\frz53.62\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.50,0:00:00.53,Caption,,0,0,0,,{\pos(807.77,1201.55)\frz72.66\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.50,0:00:00.53,Caption,,0,0,0,,{\pos(791.46,1191.44)\frz92.26\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.50,0:00:00.53,Caption,,0,0,0,,{\pos(793.64,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.53,0:00:00.55,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H2F5CFF&\3c&H2F5CFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,861.39,1920)}WRITING
+Dialogue: 1,0:00:00.53,0:00:00.55,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H2F5CFF&\3c&H2F5CFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,861.39,1920)}WRITING
+Dialogue: 2,0:00:00.53,0:00:00.55,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H2F5CFF&\1a&HFF&\bord4\clip(0,0,861.39,1920)}WRITING
+Dialogue: 3,0:00:00.53,0:00:00.55,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(756.39,0,861.39,1920)}WRITING
+Dialogue: 4,0:00:00.53,0:00:00.55,Caption,,0,0,0,,{\pos(861.39,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.53,0:00:00.55,Caption,,0,0,0,,{\pos(885.59,1212.74)\frz54.61\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.53,0:00:00.55,Caption,,0,0,0,,{\pos(844.74,1199.88)\frz109.54\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.53,0:00:00.55,Caption,,0,0,0,,{\pos(882.57,1193.04)\frz68.5\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.53,0:00:00.55,Caption,,0,0,0,,{\pos(861.39,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.55,0:00:01.00,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H244BFF&\3c&H244BFF&\alpha&H88&\1a&HFF&\bord18\blur30}WRITING
+Dialogue: 1,0:00:00.55,0:00:01.00,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H244BFF&\3c&H244BFF&\alpha&H26&\1a&HFF&\bord4.8\blur9}WRITING
+Dialogue: 2,0:00:00.55,0:00:01.00,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H528AFF&\1a&HFF&\bord5}WRITING
+Dialogue: 1,0:00:00.63,0:00:00.66,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,282.4,1920)}LIGHT
+Dialogue: 1,0:00:00.63,0:00:00.66,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,282.4,1920)}LIGHT
+Dialogue: 2,0:00:00.63,0:00:00.66,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HE8F8FF&\1a&HFF&\bord4\clip(0,0,282.4,1920)}LIGHT
+Dialogue: 3,0:00:00.63,0:00:00.66,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(177.4,0,282.4,1920)}LIGHT
+Dialogue: 4,0:00:00.63,0:00:00.66,Caption,,0,0,0,,{\pos(282.4,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.63,0:00:00.66,Caption,,0,0,0,,{\pos(276.65,1424.14)\frz108.62\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.63,0:00:00.66,Caption,,0,0,0,,{\pos(263.57,1423.27)\frz136.41\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.63,0:00:00.66,Caption,,0,0,0,,{\pos(299.85,1412.02)\frz59.13\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.63,0:00:00.66,Caption,,0,0,0,,{\pos(282.4,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.66,0:00:00.70,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HD5E8FF&\3c&HD5E8FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,332.29,1920)}LIGHT
+Dialogue: 1,0:00:00.66,0:00:00.70,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HD5E8FF&\3c&HD5E8FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,332.29,1920)}LIGHT
+Dialogue: 2,0:00:00.66,0:00:00.70,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HD5E8FF&\1a&HFF&\bord4\clip(0,0,332.29,1920)}LIGHT
+Dialogue: 3,0:00:00.66,0:00:00.70,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(227.29,0,332.29,1920)}LIGHT
+Dialogue: 4,0:00:00.66,0:00:00.70,Caption,,0,0,0,,{\pos(332.29,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.66,0:00:00.70,Caption,,0,0,0,,{\pos(321.99,1423.57)\frz120.32\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.66,0:00:00.70,Caption,,0,0,0,,{\pos(322.35,1414.58)\frz110.49\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.66,0:00:00.70,Caption,,0,0,0,,{\pos(318.24,1407.6)\frz112.69\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.66,0:00:00.70,Caption,,0,0,0,,{\pos(332.29,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.70,0:00:00.73,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HBFD6FF&\3c&HBFD6FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,390.31,1920)}LIGHT
+Dialogue: 1,0:00:00.70,0:00:00.73,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HBFD6FF&\3c&HBFD6FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,390.31,1920)}LIGHT
+Dialogue: 2,0:00:00.70,0:00:00.73,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HBFD6FF&\1a&HFF&\bord4\clip(0,0,390.31,1920)}LIGHT
+Dialogue: 3,0:00:00.70,0:00:00.73,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(285.31,0,390.31,1920)}LIGHT
+Dialogue: 4,0:00:00.70,0:00:00.73,Caption,,0,0,0,,{\pos(390.31,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.70,0:00:00.73,Caption,,0,0,0,,{\pos(372.54,1426.24)\frz139.91\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.70,0:00:00.73,Caption,,0,0,0,,{\pos(381.34,1411.28)\frz106.69\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.70,0:00:00.73,Caption,,0,0,0,,{\pos(371.43,1406.81)\frz118.77\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.70,0:00:00.73,Caption,,0,0,0,,{\pos(390.31,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.73,0:00:00.76,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HAAC3FF&\3c&HAAC3FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,448.33,1920)}LIGHT
+Dialogue: 1,0:00:00.73,0:00:00.76,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HAAC3FF&\3c&HAAC3FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,448.33,1920)}LIGHT
+Dialogue: 2,0:00:00.73,0:00:00.76,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HAAC3FF&\1a&HFF&\bord4\clip(0,0,448.33,1920)}LIGHT
+Dialogue: 3,0:00:00.73,0:00:00.76,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(343.33,0,448.33,1920)}LIGHT
+Dialogue: 4,0:00:00.73,0:00:00.76,Caption,,0,0,0,,{\pos(448.33,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.73,0:00:00.76,Caption,,0,0,0,,{\pos(427.19,1425.98)\frz144.25\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.73,0:00:00.76,Caption,,0,0,0,,{\pos(475.5,1420.68)\frz37.07\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.73,0:00:00.76,Caption,,0,0,0,,{\pos(430.08,1403.32)\frz115.73\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.73,0:00:00.76,Caption,,0,0,0,,{\pos(448.33,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.76,0:00:00.80,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H94B1FF&\3c&H94B1FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,506.35,1920)}LIGHT
+Dialogue: 1,0:00:00.76,0:00:00.80,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H94B1FF&\3c&H94B1FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,506.35,1920)}LIGHT
+Dialogue: 2,0:00:00.76,0:00:00.80,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H94B1FF&\1a&HFF&\bord4\clip(0,0,506.35,1920)}LIGHT
+Dialogue: 3,0:00:00.76,0:00:00.80,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(401.35,0,506.35,1920)}LIGHT
+Dialogue: 4,0:00:00.76,0:00:00.80,Caption,,0,0,0,,{\pos(506.35,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.76,0:00:00.80,Caption,,0,0,0,,{\pos(506.3,1412.33)\frz90.1\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.76,0:00:00.80,Caption,,0,0,0,,{\pos(513.96,1405.13)\frz78.08\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.76,0:00:00.80,Caption,,0,0,0,,{\pos(538.2,1409.6)\frz44.78\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.76,0:00:00.80,Caption,,0,0,0,,{\pos(506.35,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.80,0:00:00.83,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H7E9EFF&\3c&H7E9EFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,564.37,1920)}LIGHT
+Dialogue: 1,0:00:00.80,0:00:00.83,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H7E9EFF&\3c&H7E9EFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,564.37,1920)}LIGHT
+Dialogue: 2,0:00:00.80,0:00:00.83,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H7E9EFF&\1a&HFF&\bord4\clip(0,0,564.37,1920)}LIGHT
+Dialogue: 3,0:00:00.80,0:00:00.83,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(459.37,0,564.37,1920)}LIGHT
+Dialogue: 4,0:00:00.80,0:00:00.83,Caption,,0,0,0,,{\pos(564.37,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.80,0:00:00.83,Caption,,0,0,0,,{\pos(559.4,1409.91)\frz99.03\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.80,0:00:00.83,Caption,,0,0,0,,{\pos(598.93,1421.69)\frz29.44\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.80,0:00:00.83,Caption,,0,0,0,,{\pos(576.64,1395.12)\frz75.08\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.80,0:00:00.83,Caption,,0,0,0,,{\pos(564.37,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.83,0:00:00.86,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H688CFF&\3c&H688CFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,622.39,1920)}LIGHT
+Dialogue: 1,0:00:00.83,0:00:00.86,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H688CFF&\3c&H688CFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,622.39,1920)}LIGHT
+Dialogue: 2,0:00:00.83,0:00:00.86,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H688CFF&\1a&HFF&\bord4\clip(0,0,622.39,1920)}LIGHT
+Dialogue: 3,0:00:00.83,0:00:00.86,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(517.39,0,622.39,1920)}LIGHT
+Dialogue: 4,0:00:00.83,0:00:00.86,Caption,,0,0,0,,{\pos(622.39,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.83,0:00:00.86,Caption,,0,0,0,,{\pos(648.71,1418.9)\frz40.27\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.83,0:00:00.86,Caption,,0,0,0,,{\pos(639.61,1402.35)\frz66.09\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.83,0:00:00.86,Caption,,0,0,0,,{\pos(606.39,1393.3)\frz108.47\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.83,0:00:00.86,Caption,,0,0,0,,{\pos(622.39,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.86,0:00:00.90,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H5279FF&\3c&H5279FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,680.4,1920)}LIGHT
+Dialogue: 1,0:00:00.86,0:00:00.90,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H5279FF&\3c&H5279FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,680.4,1920)}LIGHT
+Dialogue: 2,0:00:00.86,0:00:00.90,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H5279FF&\1a&HFF&\bord4\clip(0,0,680.4,1920)}LIGHT
+Dialogue: 3,0:00:00.86,0:00:00.90,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(575.4,0,680.4,1920)}LIGHT
+Dialogue: 4,0:00:00.86,0:00:00.90,Caption,,0,0,0,,{\pos(680.4,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.86,0:00:00.90,Caption,,0,0,0,,{\pos(673.66,1404.5)\frz100.41\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.86,0:00:00.90,Caption,,0,0,0,,{\pos(664.31,1398.84)\frz110.8\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.86,0:00:00.90,Caption,,0,0,0,,{\pos(728.51,1418.21)\frz25.55\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.86,0:00:00.90,Caption,,0,0,0,,{\pos(680.4,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.90,0:00:00.93,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H3C67FF&\3c&H3C67FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,738.42,1920)}LIGHT
+Dialogue: 1,0:00:00.90,0:00:00.93,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H3C67FF&\3c&H3C67FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,738.42,1920)}LIGHT
+Dialogue: 2,0:00:00.90,0:00:00.93,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H3C67FF&\1a&HFF&\bord4\clip(0,0,738.42,1920)}LIGHT
+Dialogue: 3,0:00:00.90,0:00:00.93,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(633.42,0,738.42,1920)}LIGHT
+Dialogue: 4,0:00:00.90,0:00:00.93,Caption,,0,0,0,,{\pos(738.42,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:00.90,0:00:00.93,Caption,,0,0,0,,{\pos(773.08,1420.97)\frz30.27\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.90,0:00:00.93,Caption,,0,0,0,,{\pos(696.46,1417.64)\frz150.69\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:00.90,0:00:00.93,Caption,,0,0,0,,{\pos(758.73,1388.87)\frz68.79\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:00.90,0:00:00.93,Caption,,0,0,0,,{\pos(738.42,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:00.93,0:00:01.00,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H244BFF&\3c&H244BFF&\alpha&H88&\1a&HFF&\bord18\blur30}LIGHT
+Dialogue: 1,0:00:00.93,0:00:01.00,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H244BFF&\3c&H244BFF&\alpha&H26&\1a&HFF&\bord4.8\blur9}LIGHT
+Dialogue: 2,0:00:00.93,0:00:01.00,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H528AFF&\1a&HFF&\bord5}LIGHT
+Dialogue: 1,0:00:01.00,0:00:01.03,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,226.36,1920)}WHERE
+Dialogue: 1,0:00:01.00,0:00:01.03,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,226.36,1920)}WHERE
+Dialogue: 2,0:00:01.00,0:00:01.03,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HE8F8FF&\1a&HFF&\bord4\clip(0,0,226.36,1920)}WHERE
+Dialogue: 3,0:00:01.00,0:00:01.03,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(121.36,0,226.36,1920)}WHERE
+Dialogue: 4,0:00:01.00,0:00:01.03,Caption,,0,0,0,,{\pos(226.36,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.00,0:00:01.03,Caption,,0,0,0,,{\pos(223,1229.12)\frz100.74\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.00,0:00:01.03,Caption,,0,0,0,,{\pos(226.81,1220.8)\frz89\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.00,0:00:01.03,Caption,,0,0,0,,{\pos(252.15,1224.65)\frz40.65\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.00,0:00:01.03,Caption,,0,0,0,,{\pos(226.36,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.03,0:00:01.06,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HD7EAFF&\3c&HD7EAFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,280.05,1920)}WHERE
+Dialogue: 1,0:00:01.03,0:00:01.06,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HD7EAFF&\3c&HD7EAFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,280.05,1920)}WHERE
+Dialogue: 2,0:00:01.03,0:00:01.06,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HD7EAFF&\1a&HFF&\bord4\clip(0,0,280.05,1920)}WHERE
+Dialogue: 3,0:00:01.03,0:00:01.06,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(175.05,0,280.05,1920)}WHERE
+Dialogue: 4,0:00:01.03,0:00:01.06,Caption,,0,0,0,,{\pos(280.05,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.03,0:00:01.06,Caption,,0,0,0,,{\pos(277.96,1226.77)\frz95.93\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.03,0:00:01.06,Caption,,0,0,0,,{\pos(277.53,1218.77)\frz95.12\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.03,0:00:01.06,Caption,,0,0,0,,{\pos(267.31,1212.98)\frz110.64\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.03,0:00:01.06,Caption,,0,0,0,,{\pos(280.05,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.06,0:00:01.10,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HC2D7FF&\3c&HC2D7FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,350.69,1920)}WHERE
+Dialogue: 1,0:00:01.06,0:00:01.10,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HC2D7FF&\3c&HC2D7FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,350.69,1920)}WHERE
+Dialogue: 2,0:00:01.06,0:00:01.10,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HC2D7FF&\1a&HFF&\bord4\clip(0,0,350.69,1920)}WHERE
+Dialogue: 3,0:00:01.06,0:00:01.10,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(245.69,0,350.69,1920)}WHERE
+Dialogue: 4,0:00:01.06,0:00:01.10,Caption,,0,0,0,,{\pos(350.69,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.06,0:00:01.10,Caption,,0,0,0,,{\pos(343.31,1225.06)\frz108.75\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.06,0:00:01.10,Caption,,0,0,0,,{\pos(377.83,1231.92)\frz28.72\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.06,0:00:01.10,Caption,,0,0,0,,{\pos(352.19,1207.87)\frz87.78\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.06,0:00:01.10,Caption,,0,0,0,,{\pos(350.69,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.10,0:00:01.13,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HACC5FF&\3c&HACC5FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,421.33,1920)}WHERE
+Dialogue: 1,0:00:01.10,0:00:01.13,Caption,,0,0,0,,{\pos(540,1246.48)\1c&HACC5FF&\3c&HACC5FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,421.33,1920)}WHERE
+Dialogue: 2,0:00:01.10,0:00:01.13,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HACC5FF&\1a&HFF&\bord4\clip(0,0,421.33,1920)}WHERE
+Dialogue: 3,0:00:01.10,0:00:01.13,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(316.33,0,421.33,1920)}WHERE
+Dialogue: 4,0:00:01.10,0:00:01.13,Caption,,0,0,0,,{\pos(421.33,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.10,0:00:01.13,Caption,,0,0,0,,{\pos(437.66,1226.86)\frz50.68\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.10,0:00:01.13,Caption,,0,0,0,,{\pos(429.27,1213.98)\frz76.39\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.10,0:00:01.13,Caption,,0,0,0,,{\pos(446.63,1213.57)\frz52.71\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.10,0:00:01.13,Caption,,0,0,0,,{\pos(421.33,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.13,0:00:01.16,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H96B3FF&\3c&H96B3FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,491.96,1920)}WHERE
+Dialogue: 1,0:00:01.13,0:00:01.16,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H96B3FF&\3c&H96B3FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,491.96,1920)}WHERE
+Dialogue: 2,0:00:01.13,0:00:01.16,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H96B3FF&\1a&HFF&\bord4\clip(0,0,491.96,1920)}WHERE
+Dialogue: 3,0:00:01.13,0:00:01.16,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(386.96,0,491.96,1920)}WHERE
+Dialogue: 4,0:00:01.13,0:00:01.16,Caption,,0,0,0,,{\pos(491.96,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.13,0:00:01.16,Caption,,0,0,0,,{\pos(512.67,1227.09)\frz43.58\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.13,0:00:01.16,Caption,,0,0,0,,{\pos(520.45,1223.84)\frz38.88\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.13,0:00:01.16,Caption,,0,0,0,,{\pos(513.92,1207.99)\frz60.5\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.13,0:00:01.16,Caption,,0,0,0,,{\pos(491.96,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.16,0:00:01.20,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H80A0FF&\3c&H80A0FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,562.6,1920)}WHERE
+Dialogue: 1,0:00:01.16,0:00:01.20,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H80A0FF&\3c&H80A0FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,562.6,1920)}WHERE
+Dialogue: 2,0:00:01.16,0:00:01.20,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H80A0FF&\1a&HFF&\bord4\clip(0,0,562.6,1920)}WHERE
+Dialogue: 3,0:00:01.16,0:00:01.20,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(457.6,0,562.6,1920)}WHERE
+Dialogue: 4,0:00:01.16,0:00:01.20,Caption,,0,0,0,,{\pos(562.6,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.16,0:00:01.20,Caption,,0,0,0,,{\pos(567.7,1215.81)\frz80.67\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.16,0:00:01.20,Caption,,0,0,0,,{\pos(541.46,1213.55)\frz122.46\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.16,0:00:01.20,Caption,,0,0,0,,{\pos(539.58,1205.37)\frz119.06\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.16,0:00:01.20,Caption,,0,0,0,,{\pos(562.6,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.20,0:00:01.23,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H6A8EFF&\3c&H6A8EFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,633.24,1920)}WHERE
+Dialogue: 1,0:00:01.20,0:00:01.23,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H6A8EFF&\3c&H6A8EFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,633.24,1920)}WHERE
+Dialogue: 2,0:00:01.20,0:00:01.23,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H6A8EFF&\1a&HFF&\bord4\clip(0,0,633.24,1920)}WHERE
+Dialogue: 3,0:00:01.20,0:00:01.23,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(528.24,0,633.24,1920)}WHERE
+Dialogue: 4,0:00:01.20,0:00:01.23,Caption,,0,0,0,,{\pos(633.24,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.20,0:00:01.23,Caption,,0,0,0,,{\pos(617.46,1216.44)\frz117.47\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.20,0:00:01.23,Caption,,0,0,0,,{\pos(618.19,1207.36)\frz110.89\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.20,0:00:01.23,Caption,,0,0,0,,{\pos(621.27,1198.03)\frz103.79\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.20,0:00:01.23,Caption,,0,0,0,,{\pos(633.24,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.23,0:00:01.26,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H547BFF&\3c&H547BFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,703.88,1920)}WHERE
+Dialogue: 1,0:00:01.23,0:00:01.26,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H547BFF&\3c&H547BFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,703.88,1920)}WHERE
+Dialogue: 2,0:00:01.23,0:00:01.26,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H547BFF&\1a&HFF&\bord4\clip(0,0,703.88,1920)}WHERE
+Dialogue: 3,0:00:01.23,0:00:01.26,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(598.88,0,703.88,1920)}WHERE
+Dialogue: 4,0:00:01.23,0:00:01.26,Caption,,0,0,0,,{\pos(703.88,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.23,0:00:01.26,Caption,,0,0,0,,{\pos(698.37,1210.18)\frz98.56\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.23,0:00:01.26,Caption,,0,0,0,,{\pos(716.32,1203.52)\frz73.97\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.23,0:00:01.26,Caption,,0,0,0,,{\pos(730.62,1201)\frz59.73\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.23,0:00:01.26,Caption,,0,0,0,,{\pos(703.88,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.26,0:00:01.30,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H3E69FF&\3c&H3E69FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,774.52,1920)}WHERE
+Dialogue: 1,0:00:01.26,0:00:01.30,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H3E69FF&\3c&H3E69FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,774.52,1920)}WHERE
+Dialogue: 2,0:00:01.26,0:00:01.30,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H3E69FF&\1a&HFF&\bord4\clip(0,0,774.52,1920)}WHERE
+Dialogue: 3,0:00:01.26,0:00:01.30,Caption,,0,0,0,,{\pos(540,1246.48)\3c&HFFFFFF&\1a&HFF&\bord3\clip(669.52,0,774.52,1920)}WHERE
+Dialogue: 4,0:00:01.26,0:00:01.30,Caption,,0,0,0,,{\pos(774.52,1246.8)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.26,0:00:01.30,Caption,,0,0,0,,{\pos(765.71,1207.94)\frz102.79\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.26,0:00:01.30,Caption,,0,0,0,,{\pos(813.27,1218.72)\frz35.93\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.26,0:00:01.30,Caption,,0,0,0,,{\pos(742.93,1200.75)\frz124.45\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.26,0:00:01.30,Caption,,0,0,0,,{\pos(774.52,1246.8)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.30,0:00:01.68,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H244BFF&\3c&H244BFF&\alpha&H88&\1a&HFF&\bord18\blur30}WHERE
+Dialogue: 1,0:00:01.30,0:00:01.68,Caption,,0,0,0,,{\pos(540,1246.48)\1c&H244BFF&\3c&H244BFF&\alpha&H26&\1a&HFF&\bord4.8\blur9}WHERE
+Dialogue: 2,0:00:01.30,0:00:01.68,Caption,,0,0,0,,{\pos(540,1246.48)\3c&H528AFF&\1a&HFF&\bord5}WHERE
+Dialogue: 1,0:00:01.37,0:00:01.40,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,360.2,1920)}THE
+Dialogue: 1,0:00:01.37,0:00:01.40,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,360.2,1920)}THE
+Dialogue: 2,0:00:01.37,0:00:01.40,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HE8F8FF&\1a&HFF&\bord4\clip(0,0,360.2,1920)}THE
+Dialogue: 3,0:00:01.37,0:00:01.40,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(255.2,0,360.2,1920)}THE
+Dialogue: 4,0:00:01.37,0:00:01.40,Caption,,0,0,0,,{\pos(360.2,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.37,0:00:01.40,Caption,,0,0,0,,{\pos(368.11,1425.03)\frz63.92\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.37,0:00:01.40,Caption,,0,0,0,,{\pos(359.46,1415.21)\frz91.62\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.37,0:00:01.40,Caption,,0,0,0,,{\pos(365.26,1407.58)\frz81.43\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.37,0:00:01.40,Caption,,0,0,0,,{\pos(360.2,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.40,0:00:01.43,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HD6E9FF&\3c&HD6E9FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,392.94,1920)}THE
+Dialogue: 1,0:00:01.40,0:00:01.43,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HD6E9FF&\3c&HD6E9FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,392.94,1920)}THE
+Dialogue: 2,0:00:01.40,0:00:01.43,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HD6E9FF&\1a&HFF&\bord4\clip(0,0,392.94,1920)}THE
+Dialogue: 3,0:00:01.40,0:00:01.43,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(287.94,0,392.94,1920)}THE
+Dialogue: 4,0:00:01.40,0:00:01.43,Caption,,0,0,0,,{\pos(392.94,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.40,0:00:01.43,Caption,,0,0,0,,{\pos(377.63,1427.91)\frz139.05\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.40,0:00:01.43,Caption,,0,0,0,,{\pos(412.88,1421.15)\frz45.17\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.40,0:00:01.43,Caption,,0,0,0,,{\pos(367.11,1415.74)\frz135.42\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.40,0:00:01.43,Caption,,0,0,0,,{\pos(392.94,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.43,0:00:01.46,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HBCD2FF&\3c&HBCD2FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,442.56,1920)}THE
+Dialogue: 1,0:00:01.43,0:00:01.46,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HBCD2FF&\3c&HBCD2FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,442.56,1920)}THE
+Dialogue: 2,0:00:01.43,0:00:01.46,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HBCD2FF&\1a&HFF&\bord4\clip(0,0,442.56,1920)}THE
+Dialogue: 3,0:00:01.43,0:00:01.46,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(337.56,0,442.56,1920)}THE
+Dialogue: 4,0:00:01.43,0:00:01.46,Caption,,0,0,0,,{\pos(442.56,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.43,0:00:01.46,Caption,,0,0,0,,{\pos(437.07,1418.12)\frz103.37\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.43,0:00:01.46,Caption,,0,0,0,,{\pos(462.83,1416.8)\frz50.29\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.43,0:00:01.46,Caption,,0,0,0,,{\pos(436.43,1401.95)\frz98.87\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.43,0:00:01.46,Caption,,0,0,0,,{\pos(442.56,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.46,0:00:01.50,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HA1BCFF&\3c&HA1BCFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,492.17,1920)}THE
+Dialogue: 1,0:00:01.46,0:00:01.50,Caption,,0,0,0,,{\pos(540,1440.88)\1c&HA1BCFF&\3c&HA1BCFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,492.17,1920)}THE
+Dialogue: 2,0:00:01.46,0:00:01.50,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HA1BCFF&\1a&HFF&\bord4\clip(0,0,492.17,1920)}THE
+Dialogue: 3,0:00:01.46,0:00:01.50,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(387.17,0,492.17,1920)}THE
+Dialogue: 4,0:00:01.46,0:00:01.50,Caption,,0,0,0,,{\pos(492.17,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.46,0:00:01.50,Caption,,0,0,0,,{\pos(467.67,1429.45)\frz154.37\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.46,0:00:01.50,Caption,,0,0,0,,{\pos(483.9,1407.01)\frz103.6\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.46,0:00:01.50,Caption,,0,0,0,,{\pos(467.63,1405.68)\frz124.65\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.46,0:00:01.50,Caption,,0,0,0,,{\pos(492.17,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.50,0:00:01.53,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H86A5FF&\3c&H86A5FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,541.79,1920)}THE
+Dialogue: 1,0:00:01.50,0:00:01.53,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H86A5FF&\3c&H86A5FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,541.79,1920)}THE
+Dialogue: 2,0:00:01.50,0:00:01.53,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H86A5FF&\1a&HFF&\bord4\clip(0,0,541.79,1920)}THE
+Dialogue: 3,0:00:01.50,0:00:01.53,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(436.79,0,541.79,1920)}THE
+Dialogue: 4,0:00:01.50,0:00:01.53,Caption,,0,0,0,,{\pos(541.79,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.50,0:00:01.53,Caption,,0,0,0,,{\pos(564.4,1420.55)\frz42.4\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.50,0:00:01.53,Caption,,0,0,0,,{\pos(564.72,1410.12)\frz53.58\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.50,0:00:01.53,Caption,,0,0,0,,{\pos(581.32,1416.48)\frz32.01\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.50,0:00:01.53,Caption,,0,0,0,,{\pos(541.79,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.53,0:00:01.56,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H6B8FFF&\3c&H6B8FFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,591.4,1920)}THE
+Dialogue: 1,0:00:01.53,0:00:01.56,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H6B8FFF&\3c&H6B8FFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,591.4,1920)}THE
+Dialogue: 2,0:00:01.53,0:00:01.56,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H6B8FFF&\1a&HFF&\bord4\clip(0,0,591.4,1920)}THE
+Dialogue: 3,0:00:01.53,0:00:01.56,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(486.4,0,591.4,1920)}THE
+Dialogue: 4,0:00:01.53,0:00:01.56,Caption,,0,0,0,,{\pos(591.4,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.53,0:00:01.56,Caption,,0,0,0,,{\pos(622.68,1427.7)\frz23.35\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.53,0:00:01.56,Caption,,0,0,0,,{\pos(626.66,1418.25)\frz33.06\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.53,0:00:01.56,Caption,,0,0,0,,{\pos(617.18,1398.27)\frz59.01\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.53,0:00:01.56,Caption,,0,0,0,,{\pos(591.4,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.56,0:00:01.60,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H5178FF&\3c&H5178FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,641.01,1920)}THE
+Dialogue: 1,0:00:01.56,0:00:01.60,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H5178FF&\3c&H5178FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,641.01,1920)}THE
+Dialogue: 2,0:00:01.56,0:00:01.60,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H5178FF&\1a&HFF&\bord4\clip(0,0,641.01,1920)}THE
+Dialogue: 3,0:00:01.56,0:00:01.60,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(536.01,0,641.01,1920)}THE
+Dialogue: 4,0:00:01.56,0:00:01.60,Caption,,0,0,0,,{\pos(641.01,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.56,0:00:01.60,Caption,,0,0,0,,{\pos(630.76,1405.11)\frz105.86\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.56,0:00:01.60,Caption,,0,0,0,,{\pos(673.92,1409.74)\frz43.72\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.56,0:00:01.60,Caption,,0,0,0,,{\pos(617.95,1392.9)\frz115.52\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.56,0:00:01.60,Caption,,0,0,0,,{\pos(641.01,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.60,0:00:01.61,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H3661FF&\3c&H3661FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,690.63,1920)}THE
+Dialogue: 1,0:00:01.60,0:00:01.61,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H3661FF&\3c&H3661FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,690.63,1920)}THE
+Dialogue: 2,0:00:01.60,0:00:01.61,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H3661FF&\1a&HFF&\bord4\clip(0,0,690.63,1920)}THE
+Dialogue: 3,0:00:01.60,0:00:01.61,Caption,,0,0,0,,{\pos(540,1440.88)\3c&HFFFFFF&\1a&HFF&\bord3\clip(585.63,0,690.63,1920)}THE
+Dialogue: 4,0:00:01.60,0:00:01.61,Caption,,0,0,0,,{\pos(690.63,1441.2)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.60,0:00:01.61,Caption,,0,0,0,,{\pos(728.01,1424.43)\frz24.17\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.60,0:00:01.61,Caption,,0,0,0,,{\pos(728.35,1409.97)\frz39.62\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.60,0:00:01.61,Caption,,0,0,0,,{\pos(640.39,1414.34)\frz151.87\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.60,0:00:01.61,Caption,,0,0,0,,{\pos(690.63,1441.2)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.61,0:00:01.68,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H244BFF&\3c&H244BFF&\alpha&H88&\1a&HFF&\bord18\blur30}THE
+Dialogue: 1,0:00:01.61,0:00:01.68,Caption,,0,0,0,,{\pos(540,1440.88)\1c&H244BFF&\3c&H244BFF&\alpha&H26&\1a&HFF&\bord4.8\blur9}THE
+Dialogue: 2,0:00:01.61,0:00:01.68,Caption,,0,0,0,,{\pos(540,1440.88)\3c&H528AFF&\1a&HFF&\bord5}THE
+Dialogue: 1,0:00:01.68,0:00:01.70,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,70.61,1920)}DARK
+Dialogue: 1,0:00:01.68,0:00:01.70,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,70.61,1920)}DARK
+Dialogue: 2,0:00:01.68,0:00:01.70,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HE8F8FF&\1a&HFF&\bord4\clip(0,0,70.61,1920)}DARK
+Dialogue: 3,0:00:01.68,0:00:01.70,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(-34.39,0,70.61,1920)}DARK
+Dialogue: 4,0:00:01.68,0:00:01.70,Caption,,0,0,0,,{\pos(70.61,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.68,0:00:01.70,Caption,,0,0,0,,{\pos(82.21,1330.23)\frz49.91\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.68,0:00:01.70,Caption,,0,0,0,,{\pos(51.13,1326.78)\frz138.52\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.68,0:00:01.70,Caption,,0,0,0,,{\pos(85.85,1313.61)\frz63.37\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.68,0:00:01.70,Caption,,0,0,0,,{\pos(70.61,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.70,0:00:01.73,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&HDAECFF&\3c&HDAECFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,107.74,1920)}DARK
+Dialogue: 1,0:00:01.70,0:00:01.73,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&HDAECFF&\3c&HDAECFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,107.74,1920)}DARK
+Dialogue: 2,0:00:01.70,0:00:01.73,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HDAECFF&\1a&HFF&\bord4\clip(0,0,107.74,1920)}DARK
+Dialogue: 3,0:00:01.70,0:00:01.73,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(2.74,0,107.74,1920)}DARK
+Dialogue: 4,0:00:01.70,0:00:01.73,Caption,,0,0,0,,{\pos(107.74,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.70,0:00:01.73,Caption,,0,0,0,,{\pos(113.05,1324.86)\frz74.48\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.70,0:00:01.73,Caption,,0,0,0,,{\pos(121.22,1319.62)\frz61.06\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.70,0:00:01.73,Caption,,0,0,0,,{\pos(86.91,1314.81)\frz125.52\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.70,0:00:01.73,Caption,,0,0,0,,{\pos(107.74,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.73,0:00:01.76,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&HC2D7FF&\3c&HC2D7FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,169.61,1920)}DARK
+Dialogue: 1,0:00:01.73,0:00:01.76,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&HC2D7FF&\3c&HC2D7FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,169.61,1920)}DARK
+Dialogue: 2,0:00:01.73,0:00:01.76,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HC2D7FF&\1a&HFF&\bord4\clip(0,0,169.61,1920)}DARK
+Dialogue: 3,0:00:01.73,0:00:01.76,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(64.61,0,169.61,1920)}DARK
+Dialogue: 4,0:00:01.73,0:00:01.76,Caption,,0,0,0,,{\pos(169.61,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.73,0:00:01.76,Caption,,0,0,0,,{\pos(179.26,1323.16)\frz65.17\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.73,0:00:01.76,Caption,,0,0,0,,{\pos(168.05,1313.08)\frz92.89\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.73,0:00:01.76,Caption,,0,0,0,,{\pos(140.81,1317.76)\frz137.67\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.73,0:00:01.76,Caption,,0,0,0,,{\pos(169.61,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.76,0:00:01.80,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&HA9C3FF&\3c&HA9C3FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,231.49,1920)}DARK
+Dialogue: 1,0:00:01.76,0:00:01.80,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&HA9C3FF&\3c&HA9C3FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,231.49,1920)}DARK
+Dialogue: 2,0:00:01.76,0:00:01.80,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HA9C3FF&\1a&HFF&\bord4\clip(0,0,231.49,1920)}DARK
+Dialogue: 3,0:00:01.76,0:00:01.80,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(126.49,0,231.49,1920)}DARK
+Dialogue: 4,0:00:01.76,0:00:01.80,Caption,,0,0,0,,{\pos(231.49,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.76,0:00:01.80,Caption,,0,0,0,,{\pos(237.18,1318.57)\frz77.39\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.76,0:00:01.80,Caption,,0,0,0,,{\pos(256.85,1321.27)\frz41.87\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.76,0:00:01.80,Caption,,0,0,0,,{\pos(235.74,1302.15)\frz84.21\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.76,0:00:01.80,Caption,,0,0,0,,{\pos(231.49,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.80,0:00:01.83,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H91AFFF&\3c&H91AFFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,293.36,1920)}DARK
+Dialogue: 1,0:00:01.80,0:00:01.83,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H91AFFF&\3c&H91AFFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,293.36,1920)}DARK
+Dialogue: 2,0:00:01.80,0:00:01.83,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&H91AFFF&\1a&HFF&\bord4\clip(0,0,293.36,1920)}DARK
+Dialogue: 3,0:00:01.80,0:00:01.83,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(188.36,0,293.36,1920)}DARK
+Dialogue: 4,0:00:01.80,0:00:01.83,Caption,,0,0,0,,{\pos(293.36,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.80,0:00:01.83,Caption,,0,0,0,,{\pos(306.29,1317.86)\frz63.68\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.80,0:00:01.83,Caption,,0,0,0,,{\pos(263.3,1322.16)\frz144\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.80,0:00:01.83,Caption,,0,0,0,,{\pos(330.89,1318.87)\frz33.81\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.80,0:00:01.83,Caption,,0,0,0,,{\pos(293.36,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.83,0:00:01.86,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H799AFF&\3c&H799AFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,355.24,1920)}DARK
+Dialogue: 1,0:00:01.83,0:00:01.86,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H799AFF&\3c&H799AFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,355.24,1920)}DARK
+Dialogue: 2,0:00:01.83,0:00:01.86,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&H799AFF&\1a&HFF&\bord4\clip(0,0,355.24,1920)}DARK
+Dialogue: 3,0:00:01.83,0:00:01.86,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(250.24,0,355.24,1920)}DARK
+Dialogue: 4,0:00:01.83,0:00:01.86,Caption,,0,0,0,,{\pos(355.24,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.83,0:00:01.86,Caption,,0,0,0,,{\pos(342.79,1314.24)\frz112.7\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.83,0:00:01.86,Caption,,0,0,0,,{\pos(359.41,1303.96)\frz84.06\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.83,0:00:01.86,Caption,,0,0,0,,{\pos(359.3,1295.91)\frz85.17\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.83,0:00:01.86,Caption,,0,0,0,,{\pos(355.24,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.86,0:00:01.90,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H6186FF&\3c&H6186FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,417.11,1920)}DARK
+Dialogue: 1,0:00:01.86,0:00:01.90,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H6186FF&\3c&H6186FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,417.11,1920)}DARK
+Dialogue: 2,0:00:01.86,0:00:01.90,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&H6186FF&\1a&HFF&\bord4\clip(0,0,417.11,1920)}DARK
+Dialogue: 3,0:00:01.86,0:00:01.90,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(312.11,0,417.11,1920)}DARK
+Dialogue: 4,0:00:01.86,0:00:01.90,Caption,,0,0,0,,{\pos(417.11,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.86,0:00:01.90,Caption,,0,0,0,,{\pos(441.74,1318.62)\frz45.87\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.86,0:00:01.90,Caption,,0,0,0,,{\pos(435.51,1304.73)\frz64.9\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.86,0:00:01.90,Caption,,0,0,0,,{\pos(439.48,1297.77)\frz64.18\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.86,0:00:01.90,Caption,,0,0,0,,{\pos(417.11,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.90,0:00:01.93,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H4972FF&\3c&H4972FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,478.99,1920)}DARK
+Dialogue: 1,0:00:01.90,0:00:01.93,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H4972FF&\3c&H4972FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,478.99,1920)}DARK
+Dialogue: 2,0:00:01.90,0:00:01.93,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&H4972FF&\1a&HFF&\bord4\clip(0,0,478.99,1920)}DARK
+Dialogue: 3,0:00:01.90,0:00:01.93,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(373.99,0,478.99,1920)}DARK
+Dialogue: 4,0:00:01.90,0:00:01.93,Caption,,0,0,0,,{\pos(478.99,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.90,0:00:01.93,Caption,,0,0,0,,{\pos(462.72,1309.15)\frz115.03\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.90,0:00:01.93,Caption,,0,0,0,,{\pos(466.28,1299.31)\frz105.88\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.90,0:00:01.93,Caption,,0,0,0,,{\pos(503.08,1295.16)\frz63.75\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.90,0:00:01.93,Caption,,0,0,0,,{\pos(478.99,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.93,0:00:01.94,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H315DFF&\3c&H315DFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,540.86,1920)}DARK
+Dialogue: 1,0:00:01.93,0:00:01.94,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H315DFF&\3c&H315DFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,540.86,1920)}DARK
+Dialogue: 2,0:00:01.93,0:00:01.94,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&H315DFF&\1a&HFF&\bord4\clip(0,0,540.86,1920)}DARK
+Dialogue: 3,0:00:01.93,0:00:01.94,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(435.86,0,540.86,1920)}DARK
+Dialogue: 4,0:00:01.93,0:00:01.94,Caption,,0,0,0,,{\pos(540.86,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:01.93,0:00:01.94,Caption,,0,0,0,,{\pos(503.85,1325.1)\frz152.95\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.93,0:00:01.94,Caption,,0,0,0,,{\pos(545.87,1294.69)\frz84.21\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:01.93,0:00:01.94,Caption,,0,0,0,,{\pos(590.03,1314.06)\frz31.34\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:01.93,0:00:01.94,Caption,,0,0,0,,{\pos(540.86,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:01.94,0:00:02.63,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H244BFF&\3c&H244BFF&\alpha&H88&\1a&HFF&\bord18\blur30}DARK
+Dialogue: 1,0:00:01.94,0:00:02.63,Caption,,0,0,0,,{\pos(320.09,1343.68)\1c&H244BFF&\3c&H244BFF&\alpha&H26&\1a&HFF&\bord4.8\blur9}DARK
+Dialogue: 2,0:00:01.94,0:00:02.63,Caption,,0,0,0,,{\pos(320.09,1343.68)\3c&H528AFF&\1a&HFF&\bord5}DARK
+Dialogue: 1,0:00:02.01,0:00:02.03,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,608.79,1920)}WAS
+Dialogue: 1,0:00:02.01,0:00:02.03,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HE8F8FF&\3c&HE8F8FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,608.79,1920)}WAS
+Dialogue: 2,0:00:02.01,0:00:02.03,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HE8F8FF&\1a&HFF&\bord4\clip(0,0,608.79,1920)}WAS
+Dialogue: 3,0:00:02.01,0:00:02.03,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(503.79,0,608.79,1920)}WAS
+Dialogue: 4,0:00:02.01,0:00:02.03,Caption,,0,0,0,,{\pos(608.79,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.01,0:00:02.03,Caption,,0,0,0,,{\pos(613.36,1326.59)\frz75.3\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.01,0:00:02.03,Caption,,0,0,0,,{\pos(624.82,1323.53)\frz51.95\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.01,0:00:02.03,Caption,,0,0,0,,{\pos(615.54,1310.68)\frz78.56\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.01,0:00:02.03,Caption,,0,0,0,,{\pos(608.79,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.03,0:00:02.06,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HE0F1FF&\3c&HE0F1FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,625.33,1920)}WAS
+Dialogue: 1,0:00:02.03,0:00:02.06,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HE0F1FF&\3c&HE0F1FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,625.33,1920)}WAS
+Dialogue: 2,0:00:02.03,0:00:02.06,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HE0F1FF&\1a&HFF&\bord4\clip(0,0,625.33,1920)}WAS
+Dialogue: 3,0:00:02.03,0:00:02.06,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(520.33,0,625.33,1920)}WAS
+Dialogue: 4,0:00:02.03,0:00:02.06,Caption,,0,0,0,,{\pos(625.33,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.03,0:00:02.06,Caption,,0,0,0,,{\pos(619.84,1325.77)\frz106.74\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.03,0:00:02.06,Caption,,0,0,0,,{\pos(630.48,1317.46)\frz79.01\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.03,0:00:02.06,Caption,,0,0,0,,{\pos(645.08,1315.07)\frz55.68\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.03,0:00:02.06,Caption,,0,0,0,,{\pos(625.33,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.06,0:00:02.10,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HD1E4FF&\3c&HD1E4FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,657.12,1920)}WAS
+Dialogue: 1,0:00:02.06,0:00:02.10,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HD1E4FF&\3c&HD1E4FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,657.12,1920)}WAS
+Dialogue: 2,0:00:02.06,0:00:02.10,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HD1E4FF&\1a&HFF&\bord4\clip(0,0,657.12,1920)}WAS
+Dialogue: 3,0:00:02.06,0:00:02.10,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(552.12,0,657.12,1920)}WAS
+Dialogue: 4,0:00:02.06,0:00:02.10,Caption,,0,0,0,,{\pos(657.12,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.06,0:00:02.10,Caption,,0,0,0,,{\pos(672.87,1330.09)\frz41.46\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.06,0:00:02.10,Caption,,0,0,0,,{\pos(663.42,1315.68)\frz77.46\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.06,0:00:02.10,Caption,,0,0,0,,{\pos(679.21,1314.3)\frz53.36\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.06,0:00:02.10,Caption,,0,0,0,,{\pos(657.12,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.10,0:00:02.13,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HC1D7FF&\3c&HC1D7FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,688.91,1920)}WAS
+Dialogue: 1,0:00:02.10,0:00:02.13,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HC1D7FF&\3c&HC1D7FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,688.91,1920)}WAS
+Dialogue: 2,0:00:02.10,0:00:02.13,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HC1D7FF&\1a&HFF&\bord4\clip(0,0,688.91,1920)}WAS
+Dialogue: 3,0:00:02.10,0:00:02.13,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(583.91,0,688.91,1920)}WAS
+Dialogue: 4,0:00:02.10,0:00:02.13,Caption,,0,0,0,,{\pos(688.91,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.10,0:00:02.13,Caption,,0,0,0,,{\pos(672.44,1327.95)\frz135.73\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.10,0:00:02.13,Caption,,0,0,0,,{\pos(711.41,1322.68)\frz43.46\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.10,0:00:02.13,Caption,,0,0,0,,{\pos(722.53,1324.24)\frz30.44\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.10,0:00:02.13,Caption,,0,0,0,,{\pos(688.91,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.13,0:00:02.16,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HB2CAFF&\3c&HB2CAFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,720.7,1920)}WAS
+Dialogue: 1,0:00:02.13,0:00:02.16,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HB2CAFF&\3c&HB2CAFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,720.7,1920)}WAS
+Dialogue: 2,0:00:02.13,0:00:02.16,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HB2CAFF&\1a&HFF&\bord4\clip(0,0,720.7,1920)}WAS
+Dialogue: 3,0:00:02.13,0:00:02.16,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(615.7,0,720.7,1920)}WAS
+Dialogue: 4,0:00:02.13,0:00:02.16,Caption,,0,0,0,,{\pos(720.7,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.13,0:00:02.16,Caption,,0,0,0,,{\pos(739.76,1327.84)\frz40.3\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.13,0:00:02.16,Caption,,0,0,0,,{\pos(750.77,1330.44)\frz24.27\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.13,0:00:02.16,Caption,,0,0,0,,{\pos(717.91,1303.11)\frz93.91\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.13,0:00:02.16,Caption,,0,0,0,,{\pos(720.7,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.16,0:00:02.20,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HA2BDFF&\3c&HA2BDFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,752.5,1920)}WAS
+Dialogue: 1,0:00:02.16,0:00:02.20,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&HA2BDFF&\3c&HA2BDFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,752.5,1920)}WAS
+Dialogue: 2,0:00:02.16,0:00:02.20,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HA2BDFF&\1a&HFF&\bord4\clip(0,0,752.5,1920)}WAS
+Dialogue: 3,0:00:02.16,0:00:02.20,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(647.5,0,752.5,1920)}WAS
+Dialogue: 4,0:00:02.16,0:00:02.20,Caption,,0,0,0,,{\pos(752.5,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.16,0:00:02.20,Caption,,0,0,0,,{\pos(768.02,1321.95)\frz54.86\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.16,0:00:02.20,Caption,,0,0,0,,{\pos(727.55,1319.5)\frz135.52\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.16,0:00:02.20,Caption,,0,0,0,,{\pos(720.21,1315.64)\frz138.71\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.16,0:00:02.20,Caption,,0,0,0,,{\pos(752.5,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.20,0:00:02.23,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H93B0FF&\3c&H93B0FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,784.29,1920)}WAS
+Dialogue: 1,0:00:02.20,0:00:02.23,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H93B0FF&\3c&H93B0FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,784.29,1920)}WAS
+Dialogue: 2,0:00:02.20,0:00:02.23,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&H93B0FF&\1a&HFF&\bord4\clip(0,0,784.29,1920)}WAS
+Dialogue: 3,0:00:02.20,0:00:02.23,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(679.29,0,784.29,1920)}WAS
+Dialogue: 4,0:00:02.20,0:00:02.23,Caption,,0,0,0,,{\pos(784.29,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.20,0:00:02.23,Caption,,0,0,0,,{\pos(762.87,1324.52)\frz137.71\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.20,0:00:02.23,Caption,,0,0,0,,{\pos(766.55,1311.58)\frz118.69\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.20,0:00:02.23,Caption,,0,0,0,,{\pos(768.58,1301.88)\frz110.46\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.20,0:00:02.23,Caption,,0,0,0,,{\pos(784.29,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.23,0:00:02.26,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H84A3FF&\3c&H84A3FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,816.08,1920)}WAS
+Dialogue: 1,0:00:02.23,0:00:02.26,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H84A3FF&\3c&H84A3FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,816.08,1920)}WAS
+Dialogue: 2,0:00:02.23,0:00:02.26,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&H84A3FF&\1a&HFF&\bord4\clip(0,0,816.08,1920)}WAS
+Dialogue: 3,0:00:02.23,0:00:02.26,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(711.08,0,816.08,1920)}WAS
+Dialogue: 4,0:00:02.23,0:00:02.26,Caption,,0,0,0,,{\pos(816.08,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.23,0:00:02.26,Caption,,0,0,0,,{\pos(795.46,1320.94)\frz131.81\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.23,0:00:02.26,Caption,,0,0,0,,{\pos(839.08,1312.58)\frz53.8\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.23,0:00:02.26,Caption,,0,0,0,,{\pos(781.94,1311.8)\frz136.68\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.23,0:00:02.26,Caption,,0,0,0,,{\pos(816.08,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.26,0:00:02.30,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H7496FF&\3c&H7496FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,847.88,1920)}WAS
+Dialogue: 1,0:00:02.26,0:00:02.30,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H7496FF&\3c&H7496FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,847.88,1920)}WAS
+Dialogue: 2,0:00:02.26,0:00:02.30,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&H7496FF&\1a&HFF&\bord4\clip(0,0,847.88,1920)}WAS
+Dialogue: 3,0:00:02.26,0:00:02.30,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(742.88,0,847.88,1920)}WAS
+Dialogue: 4,0:00:02.26,0:00:02.30,Caption,,0,0,0,,{\pos(847.88,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.26,0:00:02.30,Caption,,0,0,0,,{\pos(823.62,1321.74)\frz137.45\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.26,0:00:02.30,Caption,,0,0,0,,{\pos(874.37,1312.81)\frz49.65\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.26,0:00:02.30,Caption,,0,0,0,,{\pos(809.58,1313.56)\frz141.53\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.26,0:00:02.30,Caption,,0,0,0,,{\pos(847.88,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.30,0:00:02.33,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H6589FF&\3c&H6589FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,879.67,1920)}WAS
+Dialogue: 1,0:00:02.30,0:00:02.33,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H6589FF&\3c&H6589FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,879.67,1920)}WAS
+Dialogue: 2,0:00:02.30,0:00:02.33,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&H6589FF&\1a&HFF&\bord4\clip(0,0,879.67,1920)}WAS
+Dialogue: 3,0:00:02.30,0:00:02.33,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(774.67,0,879.67,1920)}WAS
+Dialogue: 4,0:00:02.30,0:00:02.33,Caption,,0,0,0,,{\pos(879.67,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.30,0:00:02.33,Caption,,0,0,0,,{\pos(888.83,1310.32)\frz74.78\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.30,0:00:02.33,Caption,,0,0,0,,{\pos(844.51,1319.41)\frz145.02\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.30,0:00:02.33,Caption,,0,0,0,,{\pos(915.5,1307.84)\frz45.26\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.30,0:00:02.33,Caption,,0,0,0,,{\pos(879.67,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.33,0:00:02.36,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H557CFF&\3c&H557CFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,911.46,1920)}WAS
+Dialogue: 1,0:00:02.33,0:00:02.36,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H557CFF&\3c&H557CFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,911.46,1920)}WAS
+Dialogue: 2,0:00:02.33,0:00:02.36,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&H557CFF&\1a&HFF&\bord4\clip(0,0,911.46,1920)}WAS
+Dialogue: 3,0:00:02.33,0:00:02.36,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(806.46,0,911.46,1920)}WAS
+Dialogue: 4,0:00:02.33,0:00:02.36,Caption,,0,0,0,,{\pos(911.46,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.33,0:00:02.36,Caption,,0,0,0,,{\pos(940.88,1321.74)\frz37.12\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.33,0:00:02.36,Caption,,0,0,0,,{\pos(878.34,1313.7)\frz137.55\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.33,0:00:02.36,Caption,,0,0,0,,{\pos(884,1298.8)\frz121.29\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.33,0:00:02.36,Caption,,0,0,0,,{\pos(911.46,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.36,0:00:02.40,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H466FFF&\3c&H466FFF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,943.26,1920)}WAS
+Dialogue: 1,0:00:02.36,0:00:02.40,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H466FFF&\3c&H466FFF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,943.26,1920)}WAS
+Dialogue: 2,0:00:02.36,0:00:02.40,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&H466FFF&\1a&HFF&\bord4\clip(0,0,943.26,1920)}WAS
+Dialogue: 3,0:00:02.36,0:00:02.40,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(838.26,0,943.26,1920)}WAS
+Dialogue: 4,0:00:02.36,0:00:02.40,Caption,,0,0,0,,{\pos(943.26,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.36,0:00:02.40,Caption,,0,0,0,,{\pos(930.09,1307.43)\frz109.8\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.36,0:00:02.40,Caption,,0,0,0,,{\pos(975.15,1309.65)\frz47.12\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.36,0:00:02.40,Caption,,0,0,0,,{\pos(897.07,1314.38)\frz147.33\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.36,0:00:02.40,Caption,,0,0,0,,{\pos(943.26,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.40,0:00:02.43,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H3762FF&\3c&H3762FF&\alpha&H8F&\1a&HFF&\bord16.8\blur28\clip(0,0,975.05,1920)}WAS
+Dialogue: 1,0:00:02.40,0:00:02.43,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H3762FF&\3c&H3762FF&\alpha&H33&\1a&HFF&\bord4.48\blur8.4\clip(0,0,975.05,1920)}WAS
+Dialogue: 2,0:00:02.40,0:00:02.43,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&H3762FF&\1a&HFF&\bord4\clip(0,0,975.05,1920)}WAS
+Dialogue: 3,0:00:02.40,0:00:02.43,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&HFFFFFF&\1a&HFF&\bord3\clip(870.05,0,975.05,1920)}WAS
+Dialogue: 4,0:00:02.40,0:00:02.43,Caption,,0,0,0,,{\pos(975.05,1344)\1c&H2C6AFF&\alpha&H33&\blur16\p1}m 22 0 b 34 0 44 10 44 22 b 44 34 34 44 22 44 b 10 44 0 34 0 22 b 0 10 10 0 22 0{\p0}
+Dialogue: 4,0:00:02.40,0:00:02.43,Caption,,0,0,0,,{\pos(1006.49,1317.91)\frz39.69\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.40,0:00:02.43,Caption,,0,0,0,,{\pos(972.18,1295.23)\frz93.37\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 4,0:00:02.40,0:00:02.43,Caption,,0,0,0,,{\pos(1023.86,1314.85)\frz30.85\1c&H3BB1FF&\alpha&H40&\p1}m 0 0 l 12 0 l 12 2 l 0 2{\p0}
+Dialogue: 5,0:00:02.40,0:00:02.43,Caption,,0,0,0,,{\pos(975.05,1344)\frz-45\1c&HFFFFFF&\p1}m 24 0 l 27 21 l 48 24 l 27 27 l 24 48 l 21 27 l 0 24 l 21 21{\p0}
+Dialogue: 1,0:00:02.43,0:00:02.63,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H244BFF&\3c&H244BFF&\alpha&H88&\1a&HFF&\bord18\blur30}WAS
+Dialogue: 1,0:00:02.43,0:00:02.63,Caption,,0,0,0,,{\pos(809.09,1343.68)\1c&H244BFF&\3c&H244BFF&\alpha&H26&\1a&HFF&\bord4.8\blur9}WAS
+Dialogue: 2,0:00:02.43,0:00:02.63,Caption,,0,0,0,,{\pos(809.09,1343.68)\3c&H528AFF&\1a&HFF&\bord5}WAS
+
+[Fonts]
+fontname: Audiowide-Regular.ttf
+!!%!!!!2!1!!"!!12V"05\;#-VM!!+RQ!!"BCE>465+G.M36!!%.`!!!!S"05S]S;Y]\G1!!!:A!!!"A
+9WVB=-)%4@)!!!?]!!!&:'.W>#!!+A!!!!!/G!!!!!*G='>N"FG=.Q!!$3!!!!&T:W&T=!!8!!E!!+RA
+!!!!%'>M?79T#?M6!!!2A!!!8'RI:7&E#,/;31!!!2Q!!!!W;'BF92#[#1-!!!&5!!!!*'BN>(C+`95V
+!!!"_!!!"=2L:8*O/YM[6!!!<?Q!!$!3<'^D9@\]&X9!!![=!!!#Z'VB?(!$C1**!!!"?!!!!#"O97VF
+<7:2K1!!HA!!!!<<='^T>'8Y\7A!!+4=!!!(B("S:8#Y!!!L!!!/F!!!!!1!!1!!!!%!R;9PVO6@$TTV
+!!E)!!!!!!$,G56E!!!!!.5R#8`_1@WY#IM([Q!!!!E!!A!!!!!!!!!"!!!([`WY!!!+\0Z"`OU+CQ!"
+!!!!!!!!!!!!!!!!!!!"=1!"!!!"=1"]!!=!7!!%!!%!!!!!!!I!!!)!!8-!!A!"!!-%AA'1!!5!!!7;
+"4-!!!%@":I&-Q!!!^%!:A)!!!!#!!5$!!!!!A!%I!!!<U!!!%I!!!!!!!!!!%&0259!1!!A_Q)([`WY
+!!!([Q*)!!!!EQ!!!!!%/Q7;!!!!)!!%!JI!!!!!!!!#GA!!!JI!!!2!!%M'\A"0"6]!@!.L!%U$;Q!/
+"&=!B!21!&-%EA"U"59!61>H!()#VA"("A5!;A8"!)9'-!"M"A%!A!8U!(I&)1"$"@A!;A8U!&5%OQ#)
+"6-!4Q;N!(Q'?1#6"@I!B!;7!*5'#Q#2"?A!FQ;7!)1'SQ#:!D9!G18A!#A'AA#:"?1!FQ?T!*='RQ#8
+"O)!;A:T!*-'YA"K"JY!FQ9[!'!&TQ!I"KM!?A9O``M)"1"("EQ!%!:!!&-&N1"%!OQ!BA6'!&%#\!"(
+"4I!.17'!(1%\A"E":I!<A5[!'1%:Q"_"99!:!7A!(Y#!1"_!A(_117)!(Y#AA"U"PU!?A73!(I&>1"E
+"99!>!7'!'1%81"U"-M!613#!$)&EA"K"7=!?A>/!(I&E!!(";!!>!40!%9$:1!7!B5!C!.F!%=$8Q"0
+""5!:!=*!%M'=1"W"E1!@A<E!&E'=1"Q"<-!E143!'9%YA"W"85!618"!&E%=1"E"TY!;!/#!')%>1"G
+"(5!:A1*!.Q%#1%""(5"'!2V!/%%>1#D"(5![Q2V!,%"X!""!>A!4Q.-!%%$3!"0!=U!,A-_!#Y%>1$%
+"(5"9A2V!.)#WA","+9!@A3A!'I#KQ#."(5"OA'E!&%"T1!O!A-!01(S!(A"`Q"I"5I!5190!'!'5!"A
+!?I!6Q>:!()$&Q"]!TY!<!-0!'!&VA"(!<-!9!1U!%=%.!"G!X%!(A6T!(Y&%1"O"5I!@AK-!(Q)NQ!V
+#/Q!:!LM!'I(D!"6":Q!@!7=!(Q'<1"U"9Y!7Q73!%%&EA":""M!>!>/!(1$@A""!XY!7114!"Q*W!"0
+!A%!@A71!(Y#GA!!"6M!DQ'V!&E'D!!X![U!/19[!'!%SQ"6"E!!5Q7A!(1&N1"%"-]!2A;N!(Q'L1"]
+"@I!B!9,!*%'RQ#8"O)!;A;L!(I&/A!V"4I!.15[!$5&/A!V"4I!.15[!$5%\A"E"4I!:!5[!'1&/A"E
+"4I!:!)"!(Y#!@\Y!A(`,A)"`ZI&EA"["85!:!6V!'1&>1"E"85!:!6V!'1&EA"K":)!;A73!'I&EA"K
+"KU!@!;N!(Q'YA"K";!!>!:!!&-'L1"]"AM!E1;N!(Q'#Q#2"AM!E1)W!*E#.P^)!D<`N!)W`QE'YA"K
+"O)!;A<C!'I'KQ"["KM!?A;L!(I(A!!M"99!:!:_!*E%>1"2"CQ!@A;N!(Y"@A!K!9A!/1''!%5%EA"U
+!Y)!2Q)"`E%'L1"]"KU!@!;N!(Q&_A#%"@I!B!8[!)1&_A#%"J9!F1?!!#Q'#Q#2"AM!E19,!*%'#Q#2
+"AM!E1;7!)1'FA#%"J9!B!;7!)1'SQ#:"MM!-A)W`Z-#.P`.!D<`B1)W!#I#.A#:"^I!G18A!#A'AA#:
+"?1!FQ8E!*='W!#8"?1!FQ<(!*='RQ#8"M=!FQ<(!*='YA"K"O)!;A<C!'I'HA#8"JY!FQ;?!*='/A"A
+"DI!9!9[!'!&TQ!I"=]!+!80!#A'KQ"["KM!?A;L!(I'KQ"["KM!?A;L!(I)"1"(#!5!2QA&!%=)"1"(
+"E!!5Q:!!&-&N1"%"<5!2!K-!(Q'Z!":"4I!.15[!$5&/A!V"/Y!:!4O!'1%\A"E"/Y!:!<0!'5&BA"E
+"4I!:!5[!'1&/A"E"4I!:!5[!'1&BA"E"99!:!7'!'1&BA"E";!!@A7A`_=#!@^Z!A(`MQ)"`WM#!1!5
+!]5!"A)"`E%&C!"_"9A!@A+#!(1#AA"U!SA!>!0,!(1&EA"[":)!?A73!(I';Q"&":)!?A6V!'1&>1"E
+"85!:!2>!(1%81"U"&U!7Q4,!&5%SQ"6"-M!613#!$)&SQ!S"))!-A73!'I&EA"K":)!;A73!'I&EA"K
+":)!;A>/!(I(4A"["UY!?A>/!(I&I!"U";!!>!40!%9%TQ"'#,=!.16V!&5%IA">!BE!CQ3X!)9#&1"U
+!!!!!Q!!!!-!!!!=!!%!!!!!!VI!!Q!"!!!!(!!%!TY!!!"#!%!!"1!#!#Y!/1"!!&U!9!"^!(Y"@A'3
+!@]#.Q,(!NU$%A-6!S9?B2\T)"1A'C!?)#)A*C!Q)$IA2##M)3)C!C)3)ED\!P``!!!!)!!P!$I!11"?
+!'%!@A#A!:)"`!)X!M9#W!-3!R5$*B[!(P)A%S!9)"QA)#!G)$!A/3"%)+QB)C)#)B)C30M"``]!!0`>
+!!$`W!!!`^5!$A!!`MQ!!0[U`:Q!!0X6`>0^Q!!!!!$ABA!!!!!!!/#^Y'\A9O":X\4@=^[5XVX?7A8D
+!!%!1A!!!&Q!!!"G!!!!!!"G!!!#)!!!!!!#)A!!!!!!!!)G!D!!!!)Q!D1#/!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!Q&Q!)5!BA!%!!5!"A#(!!=!#!!*!!I!?A!,!(E!@!"\!)A!&Q#*!"A!D1#+!)M!=1#B
+!(U!6!"6!/I!71&O!&9!=Q#5!&M!FQ"W!/E!EQ"J!(1!>1#%!)-!=A";!*)!IQ"E!)%!8!#9!)!!@Q##
+!(Y!T!$4!.%!T1#M!+U!DA#O!.5!LQ$3!.1!W1$7!.=!W!$A!,!!X!$;!.M!TA#R!7U!7!$@!.U!XA#S
+!+A!YA"8!,1!MQ#V!,=!NA#Y!)]!O1#\!,I!P!#^!,]!PA$!!-%!Y1$#!-1!QQ$&!-=!RA"@!&U!S1$)
+!-I!SQ#J!+!!TQ$M!3Q!\1%N!/Y",A$P!3]!]!%Q!0%"-1$S!4)!]Q%T!01".!$V!45!^A%W!0=".Q$Y
+!4A!_1%Z!0I"/A$\!4M!`!%]!0U"01$_!4Y!`Q%`!1!"1!%"!5%"!A&#!1-"1Q%%!*]""1&%!19"21%(
+!59"2Q%)!5A"#1&*!1M"3Q%+!5I!J!#F!1Q"4!%.!5U"$A&/!5]"$Q&1!2!"51%2!6)"%A&4!*%!E!%4
+!61"&!&6!25"6A%7!6="&Q&9!2A"71#G!+="'1&;!2I"7Q%<!6Q"(!&>!2U"8A%?!6]"(Q&A!3!"91%B
+!7)")A&D!39":Q$1!3A";1%J!7I!KA#L!3I";Q%L!7Q!;!"Y!'9!:1"K!'=")Q&E!31":1%F!79"*Q&I
+!'M!<!"P!'U!<A"Q!&-!91"X!!9##A!!!!!"!!!"!!!!!!!!!!!!!!!!!!!!!1!#!!!!!!!!!!)!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!1!!!!!!!Q&Q!)5!BA!%!!5!"A#(!!=!#!!*!!I!?A!,
+!(E!$!!.!!Y!$Q!1!"%!%A!4!"1!&1!7!(Q!?Q#)!"=!C1!9!)U!'1!;!"M!(!!>!"Y!(Q!A!#%!)A!D
+!#1!*1!G!#=!+!!J!#I!+Q!M!#U!,A!P!$!!-1!S!$-!.!!V!)I!CQ"R!$9!.Q!Y!$E!/A!\!$Q!01!_
+!$]!1!""!%)!1Q"%!%5!2A"(!%A!31"+!%M!4!".!%Y!4Q"1!&%!5A#-!!!!L!#N!+Y!LQ#Q!,%!MA#T
+!,1!N1#W!,=!O!#Z!,I!OQ#]!,U!PA#`!-!!Q1$#!--!R!$&!-9!RQ$)!-E!SA$,!&-!>!"5!&5!6A"X
+!*)!6Q#4!*1!F1"S!(-!!!#/!&A!!!"V!!!!!!":!&I!FA!!!!!!!!!!!&M!8!!!!)]!81"_!(U!>A!!
+!&Y!IA!!!*=!G!$D!!-!T!$.!-Y!E1#1!*E!GA"N!'Y!;Q"M!&]!!!$0!.!!H1"A!*M!H!$E!/5!91#D
+!']!=!#?!.%!UA$4!.1!V1$7!.=!W!$:!.I!WQ!!!.Q!X1$?!.]!HQ"C!'I!;1"I!(A!:A"E!'=!:1"D
+O!!!,%OY!!F17,%"!9Z:O!(`B<A!2"WZ!!E!!V^?,<A!!3QA)%6J2,!"9#WY!!)MO!!"+C%NO!!$,#"'
+M!-F2F*9)VEACC#+373+)%9A;'&EM!1F2C"I97237#.FCFEP),!!5VBJ),!!6&ABM%":'WEAM!"57#'Q
+1'6:74INO!!%,#"'M!1F2F*9)YJ:)%9A;G&EM!1F2C"K97237#/+73`^,<A!"3R,),!$*F"956CQA%1<
+M%"%72MB)3"&M-"17,$!2"MB76ENO!!',#!A27F%M!&A)#"&@7E92,!"9#WY!!=MO!!'+CWY!!AM3S#Q
+!S:47,"!'\!!79K+),!$*F.9)S'QA)K+'YID73#Q!S:47#-BO!$!CII<CC.:),!$*F.9)S'Y!1#+CBO+
+)VEAM!-G5VAD)<A"1)K+'YID73#Y!!-G5VCQ!S6&O!'!5&AD)<A"A#-B'\!$*55D)3-B72MB751NO!!*
+,%N47%6%'S%B73U!O!!!+Q!K!!!!!!!!!!!!!!!!!%9!Q!%3!5)"=A'5!;Y"P!(-!DY#4A++!LA#V!--
+!VA$>!0?"#Q%1!3+",Q&$A5Y"8)&HA7_"@Q'&A9E"E!'9!:W"KQ'V!=;"V9(IA@A##)).ABA#(Y)N!D7
+#1Q*.!F9#79*C!H%#@Y+*AJ?#JQ+Q!M)#SQ,1ANG#YI,J!P=$!1-1AR]$,1-UAU5$3Y.6AV_$<Y.Y!Y3
+$DI/BA[5$O1/`!]G$W!0XB"!%*Q1WB%#%592C"(5%A133"+'%K93OB,/%Q!4,".=%X94HB/M%^Q4[B0Y
+&!Y5*"1S&%A57"2I&+15WB4Y&1A6+B6-&7Q6?B7C&>Q7"":/&II7OB<+&R!8.B>A&X98L"?[&^98^"A1
+'"Y94BD#'1A:="H;'DI;CBM%'Y9<R"Q+($I=;BRY()9=IBS_(-Y>@"W+(=)>QBY=(DY?:"[/(JI?JB[S
+(LY?SB\7(O)?\B^#(UY@7B^G(X)@@B_+(Z9@IB_O(\IA$#!9)#1A-#!])%AA6#"A)'QA?##%)*!AH##I
+),1AQ#$-).AAZ#$Q)0QB##%5)3!B,#%Y)51B5#&=)7AB>#'!)9QBG#'E)<!BP#())>1C'C*K)KAC`#-M
+)W!D<C.])YIDG#0I*!1E%#1=*(!E@#3)**1EI#3M*,1EQ#4-*.AF*C5S*4YF3C67*7)F<C79*;1FM#7]
+*?QF_#9%*B!G(#9I*D1G1#:-*FAG:#:Q*JYGKC;W*M)GTC<;*O9G]C<_*WAH>#?!*[!HL#?Y*]1HU#@=
++#AI.#B!+%QI7#BE+(!I@#C)+*1II#CM+,AJ&CEC+3YJ/CF'+6)JECG?+;IJNCI7+C)K,CI[+E9K5CJ?
++IQKG#KE+L!KZCLS+PYL#CMO+TIL2CN3+VYL;CNW+Y)LDCP'+^)LXCPK+`9M!CQ/,"IM*CS1,*QMK#T/
+,.IMZCTS,0YN#CV5,7!N<#VY,91NE#W=,;ANN#X!,=QN[CY!,AYO.A!"!%M!!!0V":I!-A!!!21/"#-6
+)T5D.3%S0A)X)3)O!D5U0A)X0A-T.4-6-R5B)AY#"S%S(A)$^3-[3EZ-(_LL!>-('S!?#PX$'#M@%RYQ
+/BQA0T-E"OLL`CU''S!@#A)^'3IA%A,.89VJ2CI3_0DJ#"EP*R)@+RF7AW&#&2E<$10Y_/I)'#]H%C!L
+!!5!4Q!-"J]&&Q!4!"=!+Q!`!&-!!!%5$A)D)CY#.41_!D-S(A)*!3-*!21/!C-C,A)V.$Y#-T)?!A%U
+,A)D)AY#&21?!D-S0A)".#Y#)S)/!B55(A)T-DY#"J]V8(N'2XN>.46>?U>'?VQV`LD^(`!#YP[..6V]
+2E:\8$5V8(N'2HR>.1,:&#-P'RMQ)R56)T!<'S]D&0R7&#-Q("MP)R15)S]<($!D&!&N2HN=.46=?U:'
+?VUW.FV\!W4[^15,`K&(?VUV.6V\2U:\8$5V8(P^<RMP*"56*#]<'S]D&"1D,Q*G'S]D&"1D,RM<-#15
+&#1Q!!!"!(Q!$!53"2=!/A!!!3-(&!Y%)S%C,A)H.41W.SY".41_!D-B&3%C$A)8&"9T)25B)A9>!217
+-S%S.D5U0A)\!153>1)B.EB.4S0_HVW$63E#,35L*U:K?T5#3PWW'SM@%!&!.!&B`J]X05%T!6]X0RY]
+6TFX!7U$1':./#-12GB[.(F0=SIW@D>BBF-F[B%A+REZ0?J%-X!W1U)T+V2$+1!!!!%!4@]D!VU'>Q!@
+!!!""QY&&21?""]")3Y&.41_"$=$86Q"17"P9$]`9'^A11&=`JAE7VZ;2CML2FJ?7S1'>VQ"28CCO]VG
+:]S\IHB&!6QK>:#FN<^C9L_VJ:"V+A!!!!%!$P]D!RY'>Q!@!!!"&!Y%"S%X0A5V.#Y%,Q%B(A5$(CN'
+7F^;*0[98!&!9'^@0T^@<W"!!6Q";#2;8VJ'+Q,.9L_VJ:"V+FQ"28CCO]VG:MW\IHB&!6QK>:#FN<]!
+!!%!B!)!!^1&GA!2!!!"%4-2.R=(&Q=H%3-2"S=X*T="R.(%?`8V?]42RXHU^(E%G!%#`Q#.KL#QKIX`
+!!%!D;KQM+I!!1"4!0A$`13C!!M!!!%B%3-2)45B%4-2)10^`K$J`J]"9?E"9!*9`K!"9/I"90[A!!!!
+!!%!>!*9""Y$1A!$!!!")45B""\]6A/K!FDK!!!"!&5!!!4V":I!!Q!!#1%B!14V`(@_[1/+":L[:A7;
+!!-!=A!!"P=&GA!>!$5!4!!!!21/"#-B)CY%01%U0A)T)4)?""5B.#Y#"S%G$A)>!21?!D=B-DY#.1-?
+!1Y""Q%/!3-C*C=O!4Y".Q%_!2Y""P=N5H#&FE\_+U_7B8"2,7/GW89"V5[7B8"3,@\[/&V[1`YL18N@
+/4B??U-"V5V^7$"R$QI+(2@^1B%E%S![%A]+#2Q8!M!7-T%L!FB9H9:K3SAI3WK'H6DKB.S@73B,;I;>
+7%V_7D!"!3^:@U\K4HZ:-!%T7HV+!;A7-T%L$`YL$1I?("9T-3M0!>50#AI=!!!!!!%!2Q!!!D=&GA!&
+!!!J!2%D%3%#.`\\[Q(Q"*9""!!!!1"K!!!&DQ7;!#E!!#E"%41_"$-B-D9^!41G)S%2)4)?""U"&!Y#
+)S%C$A)(&3%&D`L<%31Z57J$!EIV-T1S`,U$1U*K54IF%5FO@T@^N#!G&1I$"#%"Y3645EIZ)D5T=T5W
+!11C/5J25S2V:9N8*R)?*B0>!!!!!1#'!!!&.17;!"Q!!!%5$A)D)2%B-D9^!3%2)45U)S%2)4)?""5&
+.5FNA$@]PA.#.40]6A/K;0S_!U*$;F%[*"%"<77,6S9""$9TX1%'WWM""#)Z3F&4*!!!!!!"!'Q!!!72
+":I!$A!!+1%2)3)O!D52)2%B%3%&E@\[`'1=-#-5!11$'Q%'!EI6)T!<!MX^NA*+!!%!A!!!";5&GA!F
+!!!"&!Y%)S%2)4)W01%U*C-B)CY#.2%B%3%6&"9T)4)?!B5&J2%F/6&K1PR(!\ER.41U`<:FCV9H"+\]
+6D9T!EQWA'V*!7UF5F&+/3)""$QN>$-W37[!.Q(C`PT?.$1H6YRF!!!#!(I!!!7@":I!*A!V!!!")4)?
+!BU"&!Y%)S%C,A1V%41_"$-B%3%/!R52&21?!D-B-D9^!41G)Q&_!L1X@WZ*%35Z57J$`CEQ<7JD3CUN
+3G.K<4!#D0VU-F%[)#-]53]"V4)V.$5$5#>8D'6U*6*23DEC&D&,;YR9!>>9D'N--2<_`!1C/%]R`J*J
+-V%[(TQN>$-W!!!!!!%!1Q!!"0)&GA!,!!!"&B1(!3%")2%B-B9%Y2%2`3`_UQ+K`,9%,3-^"6A@22`\
++Q37!11D!!!!!Q"K!!!&DQ7;!#Q!0!"-!!!"&!Y%)S%C,A)^!41_!D=O!4U".$Y#-S%S(A1>!21((A-6
+!41G)S%C"BU"&"9T)4)W.2-U*C-B)A9>!217-S%S.D5&DR%F/F&K1PWU.I"N32%F/CE3%EFNA$9"9%.L
+54EE%3-A/#I9`I5W-`[C.4-V-1&A.42U.S`^N$!Y/SU#4$)U!7UF5F&+/3)G6YNF>#:55EI<+F9G>73-
+6C=C/5J25S2V9EA6/5J>/!*+.49W-X5U.$5T`CES.TQN>$!Z0#U!!!!#!&5!!!6[":I!+!!X!!!4.41_
+"$-B-BY%&2%5$A1D)2%B0A-^!3%C,A1F.#Y#)S%C"BU"&"9T)652*$J2;E-"V4"O;W*,,3V,9GNO-0VX
+!IER54MA`5YF5F&+/3)%(S)\53`_+T!Z.D5#M!/Y>32455IZ)B9R4'O-70YJ7)RL3T%7!11%)$>0-WE2
+*4F3;E-T5DI@0#VV-T5!!!!#!)A"<11S"#U!!Q!(!!!")45B%3%V)11S`&9$KPR7![I$1OP^1/M!!A"0
+!!)%`17;!"Y!-A!!!21/!CM"&3%2.$Y#-S%S.DU".#9D)2%B-BY#&1%5$A)D)CY#.41_!D-S(A)%`3:8
+CW4>`PM5)S]<!7%T.41U`,Y$1D?!<5D^N"1D,RM;,S-6&3-P'BMP)R1$O$?!<EHK!7U<,S16.$2V-T9"
+"#>7D'4]6BMP)R15)S]<'C]D&25D,Q!!!!)!@!!!"B9&GA!2!"Q!!#E"%3%2)2%U%D9E-S%S(A)6!3%2
+)3)/""5'&P\]`'\_`'T!!1;<!EI<-#15_WI$EPYX$%VF=&Y^!7$_I!,.H1%)PGI5*$!<`5U#-A==/G;:
+<1!!!!!#!*5!!!9O":I!)!!Z!!!"&!Y#)S%C,A)V%41_!D-B-BY#(1%5"A=?!R5B.#Y#)S%2)4)_!DU"
+.#-B%3%S0A)V"CYB3XB8`#5=-#-5&#-Q(!.G-'Z@0SYT,%U[)P\])$J3-`WW!>5T5DI@.PU<!VI(&"!-
+!4MQ<FY`&#-Q(!35'T!E&#*,?&=R2:^('URE@EQT54I@!19@/F%T-4D]<A)+'"5!!!%!B!!!":M&GA!<
+!!!J!3)O"$52.$Y%-S%2)3)'&2%5&D-B":P]6C2455IZ)B%E/F&K1Q/K`&9T.D=S![I2*$F2;U-#Q#24
+55IZ)P\].D8^1D)X!!)!F1!!"CY&GA!8!#5!!!%5$A)D)3)O!D52.$Y#-S%S(A)6)41O!C-B%3%S0A)V
+"CZ<I.S"`5)=-#-5&#-Q(!+_A>SA7`\]-6J^40X$!DV-@6IR!FC$X*^;&#-Q(!35'T!E&&K@X9*-@FER
+`'YR78V.!!!!!A#2!!!&JQ7;!!-!'!!!!3%2)2-B)CY#.2%U0A)T)2%B%217-S%&-PT,!T6V`&9WA'V*
+&#-Q(!34__YW.!/I!EI""PSQ*F?,:1/K'T!E&0\]`.=T.A!!!!)!FQ!!";U&GA!$!!Y!!!%B%3%4)2%B
+%41_!D-B"4H]SA-W>0PO`PQ5)T!="*-#3A%'!5<\;A58'T!E&!!!!!!"!)1!!!9?":I!+1!!*21/!C-B
+)CY%.2%U0A1T)2%B)A96%217-S%2)2%B-BY#&19?&#-Q(0R7*&.23DEC%31[57J$"#(\XT-W.T)$+@V-
+!T5=-#-5ARQQ)R12*$F2;U-#Q#2455IZ)P\].D8^1D)X!59""B5E,RM!!!!!!1#:!!!'-A7;!!M!!!%B
+%3%2)2%B%3%2)1'>!Z%""0\]`'`_`!%%!V!#3PJG!EL^NA7;!!%!G1!!!:U&GA!$!!!J!2%B!:X_`!%%
+":I!!!!"!#A!!!6.":I!$1!!!21/!C-B%3%S.D52)16..G''4`R(!\EQ.A%'!7V/BG)X!11X-A1N!!!!
+!!)!G1!!"H9&GA!)!!Q!!#E"!3-2-Q%B#1%B%3%'>P[0`<?XNQ**!8(^(`Y)`PQ""!*+!19#3PUT`4-&
+GA!!!!!"!*=!!!7]":I!#A!!+1%C,A)V%3%2)17]_VY=-#-5!11%)21D-"Q&&`NK!!%!F``M"RQ&N1!>
+!!!J!2%"$A%D)C9H!2%B%41W.T9?!B=*!4Y"&RY"&1==`PL_-R%^)S)\%@YR`PQV+R5K*S!,!F!#5">2
+,#IW!V<]V2]A)"]$+`SK"3MN2AQ&!Q]<%`P\"!5G)!M-2CU!!!%!F``M"D!&MQ!6!!!F&!Y#)S)G*Q%2
+)2%U.D=W&B="%3%'-"5D-"M9-20]3P\],3-F4BQ$NA%%<RQQ)R13&!0A`!Y&+SB"%!]0(@QB!`)!!A"K
+`_Q'?!7O!"=!,Q!!!21/!C-B)CY#.2%U0A)T)4)?!B5B.#Y#)S%C$A)6%21?!D-B-DY#.1:Y7K$<A@[A
+A>SA7VOAX)%"9)(<I&L_`$&:@5P_I%R^7D%R7HV-!6Z-@6IR!E3$X+":7;$=AQ%3ANW@7FK@X9*.@6ER
+-6F^4@\O48V:-4&:@5U!!!!"!*-!!!9M":I!+1!!!21/"#-B%3%_!TU",A-D)3)'&2%B%41_!D-B-BY%
+&19M,%NC;WUQ`<1#4$*2/C!&)$>/-`WW.$<_`%FNA$9#4&C-;UMR&A.#79RL4$!7!11%)4B0-H9R5DIB
+.D0\UQ1N:)R7*SV,9GNN-!!#!'L`)Q:Y";Y!'A!S!!!"&!Y#"Q5B*S%C,A)V%41_!D-B-BY#&3%U,A)D
+)3)/!B52&"Y#-S%S0A)V"HAV99F5!4$_B`L`!)(=I&N<I.S"!7#"W[";`PQR78V,`K"-@6IR-6J^4!&?
+4(V;-1*%:,'1<"`RS6GAX)-"%I,>HVJ;H^W#48V:-4&:@5X_\EV^74%R78V.!!!!!!%!FQ!!"GY&GA!H
+!!!"&!Y%)Q%B!3-2)4Y$01%U,A)D)2%B%41_!D-B-BY#&19Q,%NC;WUQ!B`_<PXCOQ*--6%\)!M2%QD]
+JP\]&#-Q(!0<6XB,)1/Y79RL4$%7`CM"V1%%"#%Y4T/E&B=,!PNK"2=<-#150V^O-!!!!!!"!'!!!!8Z
+":I!,A!!!21/"#-B%3%S.D5U,A)D)3)O!D5U0A)T)2%B)A96&"9T)4-?"18Z*U"78&]K`"5$[UN4&CE\
+*0WK0Z*^5V.^ED]$>@S,3F.43A*7!CJ?862"*A'G48N?1CI5!1293C1],"AN:+*V>;&F,@\]7EJ,6Q%6
+,%.??A!"!#A!!!7H":I!"Q!!!3%2)2%B%3%&J`X$`PT^QA6`"*<\;A37!11!!1"[!!!'&!7;!"I!!#55
+$A)D)3)O"$52)2%5(A1T)2%B"B15*$!<`<:4KJ_-;4Q""$V?='6.$!(*!13$($!D&#2,>*`.@A,.`4.O
+G'9[(!=%FA!!!@`\`_Q'-A7;!!M!!!E"$A%D)C9H!3%*!19S`6E10S9F0R(^7A%D!@A"_A7;_JEA*S=A
+"7@\^Q1*!!!!!1"(`_E(PA7;!"M!!!%$$A%("C9H#1%/!3-C*C=$)2-"0A%T-B98!2-(PP!)/#AJ328_
+*0YD%4MC,UA)]A%)L!';%4MC)DI4!:CM":L[Q#A[#!=A)A-/`0)>)$QQ"5$]41+/(3!A(@VS!\-!!1!1
+!!!'0Q7;!!M!!!E")1E")1E")1E")1-G!<9"9`W8!G8_H`Z-`E\_HA*E`:I"9!/;!A$^-@UV!@T_"!,,
+!M]!!!!"!&-!!!8N":I!)Q!!!21/"#M"%3%2)S)O"$52)2%5(A)T)4Y$.2%B"?UN3G.K<4"J`PJI-'VL
+9EMN!11A/F-T!>5F4E!K!11$OFG-;UQR&PYJ!>=7-5RLD6A"Y0YA-V%[(Q94,F*%!?!!!!!"!%1!!!6R
+":I!%Q!!!29'"Q%B%3%C*C=G.D=")2%B-B9&9A]-'PSG!W`\<#:"%"%.'1.=`)]%FC:""5QD42P]1`\]
++S-D4"Q$P1%%+Q!!!!%!BP]5!K5'A1!3!!!")1-B%3%C*C=O!452.$Y#-S%#J@\K"!%7`GE;-"-3&29E
+-2M"G16^_J\__253%T!;"GA<,S-5!!!!!!%!51!!"0%&GA!$!!!J!1%B"0(_[@RX!2=&GA!"!%@`&!*G
+"I%!%A!!"21'"QY")S%2)1-B%3%S(A)6!G96%B-P'PZI!25$`OI"G"MR*2:I'D!4%B5""Q6C!115)S]<
+!!%!.1!!".9%/1!J!!!"&!Y#)S%C,A)V.$Y#-S%6)3)'&217-S%S.D52.#9D)45B-BY#&147*F7*9PYL
+.HVL3#:6C7)"V@YL.4J$,A(4.4I`-0X&!DMW@7N)!79W@7N)*F7*9D:_;UDY14!T/5!Q!7MT00=G69FC
+!!%!>!!!"3)'!A!H!!!"&!Y%)S%C,A1V%3%2&"9T)4)W.2%U*C-B%3%S(A16"3)2*$F2;E0_+S6355IZ
+)A%%0#U"V4%X/C\_+Q(6*6*23DAC!7UF5F&+/3)2*$F2;U-%F@NL-$E[,Q&A-4="""%E/6&K1Q!!!1"E
+!!!%E11Z!"E!!#E")CY#.2%U0A1T)2%B)A96%217-S%%E@U`.I"N32%E/6&K1Q,"`4]T.49U!L]G6YNF
+!7!F5F&+/#,_`$1W`K)T.A!"!'Y!!!5="A)!*1!!!21/"#-B)CY%.2%U0A)T)2%B)A96%217-S%S.D52
+)15=)DB+56-F`CN$;F%Z*"&*<9!W!>8_,41W.4-"V45U!11"<5.L54EE%3)Z3F&4*!&A:)N8*P\].40_
+ID5W.D-%F1!!!1"E!!!&"11Z!#E!!!%5$A)D)45B-D9V.#9D)3)'&2%5&D-B&3%C,A)V%41_!D-B-BY#
+"15G69FC`CM"V45[13\_+T5[14!"U`YL.HVL3#:6C7)"V4:^;UA#UT:^;UDX14!T/E%Q`J5U/PAG69FC
+!7UW@7N)*F7*!!!!!!)!@A!!"$='$A!$!"-!!!%B%3%V)3)'&2%B%41_"$-B"$@^N!*-`<9V.P\])DF+
+56)F!EQ$.1%%U45T_VY%IE.K54EE%1!!!!%!:0YL"2)%/1!T!!!&&!Y%)S%2)4)W.2%U*C-B)A96%217
+-S%2)3)O"$52.$Y%-S%S(A16"2)C/%J25S8_+Q(6.41U.@YL-$AW.!(4`CMF5F&+/#)2*$F2;E-"V364
+55IY)GB$;V%Z*"%""$9T!T5T.4MN`K!T.P\]%31Z57N$!7!F5F&+/#)2*$F2;E-!!!)!@A!!"3Q'!A!0
+!"-!!#E"%41G)S%2)4)?""5")2%B"3T_`$1U`CM"V36355IY)PR7`PQ""!,.-T5"""%E/6&K1`UT"A)!
+!!)!@A!!!9)'!A!$!!=!!!%B.3%2)2%B!9,_`!%%`PQ""!58[`H_"$E!!!!!!PZ"`CM"AA9#!!-!%Q!!
+!3%V)2%5$A1D)2%B-D9V%3%"AP\]!11C/%J25C8_+Q(6.$1""!58[`G71WN2/312!11W-Q3B!!!!!A"_
+!!!&=!9#!!I!$A!!+1%"*D=_!4=")1E")2%B"8$_C@XU,!-#'29"WQ'A`:T_>P\]!11"_CA]($%2!8`_
+%`WS"A)!!!!!!1"U!!!#619#!!U!!#%D)CY#.2%B%217/Q%#681Y@WZ)!11],81G6YNF"*8\;T!Z!!!!
+!!%!?A!!"IA%/1!E!!!J!2%U*C-B%3%2.$Y#-S%S&B=V)4)?""52)2%U*CM"&B5%0`\].D8_LP\]&#1Q
+'Q(6.HQY!7!F5F&+/#,_`$-V[AU#T4-V`-M$O"MP)R1G+F!2*$F2;E0^-Q,.-T5Q/!!!!!!"!(I!!!5I
+"$E!'!!!+1%2.#Y#)S%2)2%U0A)T)4)?""5&+0\])TR2,`YZ`PQ5*$!<!EIR<7NB3SQ#7$.2/B`]SQ/Y
+'S]D&"9R3WO-7!!!!!)!:!!!"2)%/1!:!#E!!!%5$A1D)3)O!D52.$Y#-S%S(A)6"41G)S%C"B52&"9T
+)4)W.153)DB+56-F`CMWA'V*37W!.A(6:)R7*`\].D0_,41W.D1"UT5U!7V$;V%Z*"%G6YNF!7"ECV=G
+3'W!.Q)W.$5T`K!T.D9T!!!"!(4_LA5C"$E!*Q!!!21/"#-B%3%S.D52.#9D)3)'&2%B%41_"$-B-BY%
+&15C)DB+56)F`CM"V41U.40_,45W`PQC/5J25S1"V5.K54EE%1&N1WN2/312!11W-Q&?.D1V-`PB""^$
+;F%Z*"%C/%J25C5!!!%!:0[O"2)%/1!F!!!")2%U*C-B)A96%217-S%2)3)O!D52.$Y%-S%S(A16"2,_
+`$1V`CMQ/$9U!>0_+T;!<5E2*$F2;E-"V36455IY)P[O""]T.4MN`K!T.P\]*F?,:1&A*6*23DAC%31Z
+57J$!!!"!(1!!!1M"$E!$Q!!!3%C"B52)2%U0A1T)11M`<=V.P\])DF+56-E!EM$.45T`4-#T5.K54EE
+%1!!!!!"!&5!!!30"$E!,!!!!21/"#-B%3%S.D5G)S%C,A)V.$Y#-S%2)3)/!B5?!T-B-BY#")]C/%J2
+5S8^1!+_.49&:0ZN6HB,)4Z?<D!#@`W$&"=,!A%+$R-*!:.ED&9H!7V$;V%Z*"%""$9T;$R;;#V8>UIB
+`PQ*$R%)%"))!5BNA!!!!!!"!$)!!!22":I!#Q!!!3%2)2%B%3%2)2%B"&(_/P\Z`KY"5A%(!=9$.@T,
+!T5""!&B`J]!!1"K!!!&'!1Z!"A!!#55$A)D)3)O"$52)2%5(A)T)2%B"2A5)S]<`<1Q<7JD3CU""#-]
+53]"RQ%%ARQQ)R17-5NLD&A#70WI-V%[(Q-V!!!"!(L``A7%"$E!&A!!!19#$A)%)S)O!D52)2%S0A1X
+"91M>JG^Z@\TH2MQ*"1""&_PH)6I32)%/9H_^P(.F655)S]<!\L]UV+(L,7O21!!!!%!?A!!"WY%0Q!G
+!!!""A)/!S-C,A)V%1%/!3-C,A)V%3%2!4Y"&RY"&2%_!T=(<D[1H;3BG51=-#15`@Q5,RE<,S16!11#
+"BR.*35L6)BV:T%%/9P_]`$,EV-5)T!=!?8^PR14&#-Q(!/W`:A#1RQ0%!^"*`W75<3`R7)!!!!!!1!(
+!!!&C!1Z!!M!!!E#)1E")1E")1E""5X_,1)/`JL_JP[G`JE#$@YP!71"(Q%B"$H_!PX&!8H_BQ)^!@T_
+RQ%Z!!!#!(4_+Q5C"$E!$Q!>!!!&&!Y%)S%2)4)W.2%B!3%C,A)V%3%2&"9T)15C)DB+56)F`CM"V41U
+!14_F0YL/(^O3!%%.D5"UWB$;V%Z*"%""$9T"+(\RS:8CW5#T0UU-T9!!!!!!1"'!!!%CA1Z!"-!!!%7
+"A=")2%B)C9H*D9X!3%2)4)7"(I1$RP^JQ*R`&9I12!0$RU#6PW0![QH110J*5Q=`;D_`#UD*5U>!F9"
+"#I!!!!"!"<`&!-?"I%!.A!!!3-C$A)>!2%5"A=?!252&"Y#/Q%2)S)O"$52.#9D)CY#.41_!D=S.D52
+.$Y#/Q%$(I%:.3Q=,#-K)S1S-A["ASF>7V-`*4=R($!D&"1D,RMW.E:UEUW""8U,'#9<!P[B485L.HQW
+`JYD+25&`PE2*4J3;E-"8D5U&3-Q'RMP)R5".4-"96;'8$!!!!%!C0]5!9U'B1!$!!!&)2%B!9X__Q%&
+\!>R!!!"!%@`&!.0"I%!/!!!!21/!C-C"B54&!Y%+Q%$-T)_!D52.$9X,A%V%45O!SM"%4-S(A)6&"96
+&"9T(A-$4R1D,RMT.Q)G1&.<83G"!I-.-D%E*3AD,15<+$%;AY.2F(&#!D1W'S]D&!,.'T!D&41V`K*$
+;F)[*2%""Q56+3-"9D:].CNV41&@!BQG'!I""$.@B6%(L[MT.1%6)S]!!!!!!1"0`R1$%!;&!!M!!!%T
+&3-2)2%D.4-2)1)QY/$_`.X>!11&&_L[ZQ5:[A&O!!!!!1"E!!!$IQ7;!"U!!#5D&3-V)CY#01%U0A)T
+.4-6-R5B)A9>!217-S%$I`<J.8NK2C65BG(J^PYB/$V!.1(@_0DY*63'9?IV?WJ'_0DK1D4K.E%!!1",
+!!!'OA7;!#9!!!%B%3%S.DU")255$A)D)3)O!D52)45B.41_!D-B%3%C"BU")10R`KY#LD5U!12)<8]X
+`-]<,S-5`KY"5C:7CG1"Y0YA-$A"5A*5`L!V-93%:)J7*B1D,RM"U_HS.X^N30\]/CXS!!!#!(<`&!91
+"I5!1Q"<!!!F&!Y%)S%2)4)_!D5U,A)D)3)O"$5U.D=O!45U0A1T)2%B)AY#&21?!D-B(A56&!9((A%"
+)C9H$A%6&"Y#-S%?!2=_!45U,A)D"B!H1&:=8SL]&!0M*$IK&BAK/C,^KCJ@8&:!*S1;(#)H1&:=8SI$
+>@S,*4IJ&B=K/C-#7#J?862"*C9;(30]##*,*Q5&&SI[)Q*9)EEG"199+DICOEV\8E)K&!%('#M[)C1^
+,"E5+E.??UZ/=CIO>5B.?VZ$+R4__BEL0#)E0#Q9!21L1VZ]45VT+S^S!D).$AYD&S5]+RA#$!Y/)B=E
+03Q:!!!"!(Y!!!91"A9!3!!!!21/!C-B%3%S.D5G)S%C,A)V.$Y#/Q%S.39D)3)'&2%B%41_!D-B-BY%
+&21/!CM")AY#&R1?!D-B-BY%"B")<8]X`51#P$-W!W<_<V:X3C%_8GUP-WA$:@[E.44_`%BN@T="8E*K
+54IF%5FNA$=R&"9+!A%*$B-*!:&#;F%Z*"%";G3+6C9""$5R;4N;;3V6>UIB:WAV-`NE"*RECF9G)4F*
+56)E:)N7*AI/%A=0%1A")DB+56-!!Q":`ZA'D19#!"]!,1!\!!!"(A%6%21/!C-B)C9H"S%X,A%V%41_
+!D-B-B98.S%".#9H!29S-S%S0A)V)217&Q%G)C-B)AY#&18+5FZ;I.O"`K!]=42B`N@$6&R<I.S"!7!]
+=$.B!3H_[3EF`7M-&QY"8ER^7D(\_CEF!J5-&AX_I%R^7D%&#F$?BP\OA^SA7213?P>2XI9"%I0>HVE5
+%XP^6%6V+`SX!D&:@5V)=CQ$3A)R78V.!!%!=!!!"A%&GA!L!!!F)25B.3%V)45D)CY%.2%B%21?!D-B
+0A-V%3%2&!Y%+Q%6)15-`L$_`0[O!6*J-'RL95MM!11C/V%P!>%R54MA!1)M3G*K<4"G!6#"A9(J;29Q
+3WO,7!(I`BAT54E?!C!Z4T%"[0Y97)NL3T!7;1!"!*(_+Q5`"$E!&A!!*21/!C-B)C9H%3%2)2%5(A)8
+)2%B"4]5)S]<`<1T=DD_`!%%+E"0*A((!13$($!D&"==`@A'$PWI1V)O&15$.1!!!!%!:A)+"&M&GA!P
+!!!"&!Y%)S%C,A)V.$Y#-S%6)3)/!B55&D-B-DY#.2%U*C-B.3%S(A)6"&M/(T"%74H_<SZL7TUB3(25
+!:(_<RUG&1AW+A'2(398#4EK`AA"_#ZM8$U$/R^%2$YQ(#")>61O;VQ^U2)>)R%N-R)=)R%",3]SU3&)
+>61!!!!#!(9##A2M":I!&Q!N!!!"&!Y#)S%C,A)V%41_!D-B-BY#&3-U,A)D)3)/!B52&"9T)4)_!D5%
+<$V=<#\_<CZL7TU^7WMO!:*5>5EBU1E7*BX_<B!C(")V+Q'3%3-=%A-\6(6))#")>61",62V3#%^8'MO
+%#)>%AA7*BX_USUV#29G(1!$!&8`G!5C"+)!(Q!H!#]!!!%?!R52&!Y%)S%D"S%X,A%V%41_!D-B-T=B
+!218!3%C"B5&.#=")4)W.138)3]>$C)Y3F&4*@YL$ET_XYIV2EFNA$9"V1^,!30]2B)"?`\>.$9#JB0_
+AQ%H.41$YRR&3EIB`K"$;V%Z*"&IP#O*:1&A:)N8*GH]SSE<!AQV-Q)K'@XW.D-!!!)!7@WY"6U'"A!$
+!"U!!!%B%3%V)3)'&2%5$A1L!2%T-D9V%41_!D-B"6X^O1*(`<EV.#%Z36&3*/LI.$:)<8]X!E=$-1%%
+TT5T_I>$;6%Z*"%""$5S"8FECF9G!!!!!!-!:!$M"!Y%LA!4!"=!+Q!!!21/!C-C,A)V.$Y#-T)?!A%B
+.3%"&!Y#)S)O!D5U0A)T-BY#!LI5)S]<'S]D&"1D,RM<,S-5!64]6A/K`KQ5)S]<'S]D&"1D,RM<,S-5
+"#U<,S-5&#-P'RMP)R15)S`_%/L_+RMP)R15)S]<'S]D&"1D,Q!!!!!"!'A!!!<3":I!+1!!!3%6&"9T
+)2%B)CY#01%B.3%V)45B.41_"$-B%3%C"BU")25B&3%%%P[O/CY$KPR7.Y"O3@[O!6,_LA&3%35Z5GJ$
+![L]6D-V!6,_LA&3!;)V-$H_`#:8CW5V[90K.32455IZ)P\].D5T[I-!!!!!!1"C`R1$)A;&!"-!!!%T
+&3-2-R5D%3%2)T5T%3-V-R%B!E0@X^`@`PT>X>X>!11&&_L^1/L_E1&P[A,![A&O!!%!:A3(""!'/1!&
+!!!"*15H#1%$F`[E`K2Z!>5"V13(N,3I!1L_^A!"!'9%=Q11"C5!"1!!%Q5F&QE"XQ&=!6RZ`CP_+Q9F
+N,3I`P9"#A!!!1$=`DM#_1!3!#!!!!5S(A)6&!Y#)S)O!C=V(A%T-D9V.#Y#)S)'"T=T!C9>35%M/6NR
+/$.%-354+7AY/5Q9*#A1&T156JR'$C>'/4F/-"1&"QA$M"-;&RQ1&!M%"A<D!!!!!!%"!@Z/!RY!%A!<
+!!!F$A%6&"9T-DY#.R5/!S-C,A)V.$Y#.Q*<05AU/2E^0$=3%D.&7$=W8E=J%#1],")N<D%G(AI1%1C[
+"2!/#B1M3$1>35F#&Q!!!!!#!2A%7A.>"DE!%Q!@!!!".$Y#-T)?!B55$A)D)CY#.R17-T)W.41G)S)'
+!2AL4'N"2WV**3B,<%.&<%MHQ$-Q-$!Q-$!T"5IR6U%G*E&8-4&81C9G1F=R+4AY+3AY/!!#!/%%BQ2"
+"A)!!Q!(!!!""3="$1%H!1+4`I5X!5%#(`[&-Q%^"5+\8!%@Q,N=!2]!!!!!!1#D"*-$UA91!"E!!!%/
+"3-C,A1H-RY$-T)_!D=$UA).)DF;@6:7@FE[)1]"P19:-5]]/U]S'Q9'%"F,666%+SN%666,'2)S,C%B
+,D)3!!!"!/M%M!/,":Q!!Q!!%T5B&?M#I!3Q\/Q!!!!!!1#R")]$R!8H!"]!!!%5$A)D)CY#)S)/!A=D
+.$Y#-T)?!D-S0A)X!]1I2&MT.EI[.#!?)R)'!<%J26MT,U5]/31?)R)'!18H9)22)S9N*BYJ+!J6A6=L
+*CUF(C=I#Q!!!1""!W9"EQ6?!!-!!"-T!S0=NVTW"6\_#!!!!!%!4Q.G!;%&8A!$!!!")R-T!17W809$
+:A(Y!!!#!%%$:A-$"6Y!!Q!(!!!4-Q-D!4-$)^SX809#$,:=^A6?`AA"_0Y)!!!!!!)!4Q.G!R)&8A!$
+!!=!!!%D%T-")R-T!H;W80<^]\:=^A.G!@D_#!(Y!!!!!1!O`UA"A!%`!!-!!"=D%T0FNVXVO!(X!!!!
+!!)!,P^)!P%"0Q!$!!=!!!5D%T-")R-T!F7W80<^^,>>^<A"^`Y*!@=!!!!!!1$%")=$&!9V!!-!!!E"
+"S5"-A(C2PXW"D8_[*;\!!!"!7)%BQ/R"D5!!Q!!!15H!1/R`@:&!?%&1LO7!2A!!!)!UA3C![-&J!!4
+!#=!!!%5$A)D)CY#.41_!D-S(A)&&!Y#)S)O!D5U0A)T-BY#!>16)S];'S]D&"1D,RM;,S-6!=]6)S];
+'S]D&"1D,RM;,S-6"3-<,S-5&#-P'RIP)R56)S];'S]D&"1D,RM;,S-6&3-P!!!!!!)!3Q-<!I]&8A!4
+!#-!!"-U0A)T-BY#&21/!C-C,A)X&"9T-DY#.41O!C-C"EMN4WE]0'J0,CZ0;DQ];5]NN$YP&SA?%2%?
++"=P0A1\0'J0,CZ0;DQ];5YN,5ZJ0#Y_%2UH&R=J(B&!!!!!!!)!@A!!"#A%*Q!,!!]!!!%B&3-V)45B
+.4-6)2%B.3%%+0[A[@[@!7(J!7$]6A/K!FDFZ?LFZ@S_[1!!!!%!;A$Y""1$1A!&!!!F)R%B.3%%&/L^
+1!/K_!&A[A!!!1#.!B!#(A/A!"-!!!%5$A)D)CY#.41_!D-S(A)#(C!X33EK349@(T:*+CF*.S!#W3J+
+.B]@.EIK+%AX)#!X3!!!!!!"!<I%IA+]";1!%Q!!!21/!C-C,A)V.$Y#-T)?!A+]&3-P'BMP)R15)S]<
+'C]D&15D'S]D&"1D,RM;,S-6&3-P!!!!!!%!51!#!6-""!!4!!!F&!Y#)S)O!D5U0A)T-BY#!6-6)S];
+'S]D&"1D,RM;,S-6ARMP)R15)S]<'C]D&25D,Q!"!#\`3!'!!4]!!Q!!&S-4-_7X8@7Y!@=!!!!!!A!^
+`UA"E11X!"-!&Q!!!21/!C-C,A)V.$Y#-T)?!A-D%T-"E25D,RI<,S-5&#-P'RIP)R7?NFTW!\9<,S-5
+&#-P'RIP)R56)S`\?!(X!!!#!(A!!A&["$=!%Q!H!!!F&!Y#)S)O!D5U0A)T-BY#%21/!C-C,A)V.$Y#
+-T)?!A&[&3-P'BMP)R15)S]<'C]D&25D,RI<,S-5&#-P'RIP)R7$'S]D&"1D,RM;,S-6&3-P!RE<,S-5
+&#-P'RIP)R56)S]!!!)!;0ZI!:5%!!!$!"=!!"-T%S%4.$Y#-T)?!B55$A)D)CY#J<)_`N-5&3-P'BMP
+)R15)S]<'C]D&1+C_]9&&RMP)R15)S]<'C]D&25D,Q!!!A"2`GA%`Q1!!"]!-Q!!.T1_!DM".3%2&!Y#
+)S%C"BU"&$-B%3%C,A1V!41_!D-S(A)6&!Y#)S)O!F%G6YNFX1%%&#-P'`[A-T:J!U(]PS6455IY)A*-
+&#-P'RIP)R56)S];'S]D&%IXA'Z*[P[4'S]E&41U>7D__R%E/F&K1Q/K'S]D&"1D,RM;,S-6&3-P!!!!
+!!-!9!!-"<%&&Q!$!!E!*!!!#1%D#1%D%3-V)1%B.41_!DM".3%V)4)?!BU"&!Y#+Q%6)12>`2`P!O(_
+"L:?!21%0@W?'$"',@(_AQ&Z,59P'#%V1C,S!;Q&&`LV"1P^6A(<NPMH[3*$.3%XNC%V1C)P,59Q'$=!
+!!1!9!!-"?5&&Q!$!!E!$1!9!!!*!3-*!3-2)T5B!3-2-R%B)CY#.2%T&3%%8@U@\Q,B`A;W8A%5"('X
+N`X[&#%;$L="L!58_P5&#`V7!>OW_S=#E@Z=$BEB%Q&*\1!!!!%!6Q*N!7Q%`A!&!!!")R%D.3%"<,:@
+!25#<1(<NA!!"1"S!!Q'\158!!-!"Q!3!"9!+!!!#1%D#1%D%4-2)3)O!D52-R5B!3%V)2=5$A)D)45B
+%3%V)4)?!B5&:PU?\Q,B!H?WNPX[%S):$L9"L0N\`AI"^DUB.5)C`I="@@[$!8EN2C]9"2@[^15,_QY#
+E@Z=$BEB%Q&*\1'2NOEN2C]9NA%FNC%V1C)!!!!#!(Q#<1+P"0Y!!Q!6!!!")45B&R1/!C-B.3%2)45B
+-BY#&1*S`AI"^DUB.5)C`I="@@[$!8EN2C]9!VKW[3V',RCW!37W)46#)A!!!1"M!GU#TA4_!"I!!!%B
+.41_!DM".3%V)4)?!BU"&!Y#+Q%6)1,/`:Y9,U9N]P[$!8EN2C]9)46#)P)"L!*N[3*#.3%YNC%V1C)Q
+,55Q'$=!!!!!!A"A!W9#M16?!!-!"Q!!!3-$-Q%D!T-",+9G^1%TJ3@V!W9"_0Y)!@A!!!!#!%=!!!7.
+"6Y!'Q!@!!!4-R-T!T-4-Q-T"S-(-Q=D!S-4)Q-D%S-X-T=D"4-X)_`83P.*_EHU3O9UZ48>-^V+^%L[
+3P.*YT@@.NM"G@IV_A15!5L_NA&+`L<J^/H_MA&/`L)"4OHU^01!!!!"!'!$:A&6"6Y!!Q!!!3-$-Q%M
+JC<V!W9"_!!!!1"(!-5$TA4F!!I!!!E#)1%G.41W.Q%$TPWM!F4_C@Y>,2=5!?E%Z@XK`@9"K#5^($)3
+!<9!!!!"!'9!R10N"/5!#Q!!#1%?!255"A=")1E"!>A"[B18'"8_(0[+!F4^L!4F`EI3-BQ>-R,_7!)+
+!B9!!!!"!"Y#O!.4":Q!#A!!#1)2!49T-B98!1.4`F\_<1%\*$1:,R%"31+Y!>(_-1&1!7EJ&2,_DQ!!
+!!%!@P[A"08`C1!$!!!")45B"08\C12X`K$J!!!"!'Y"^A3F!W9!(Q!!!1Y$)S)O!C-C$A)(%4Y$-T)?
+!D-S0A)X"+56/E:.+$[.EJ"!)UJ&/R-60EB,)DW0EZ"!)EJ&/R1#8B5E'R!C+#)5)#A5!196*BM1)CIC
+&#%I&1!"!(\``A4@"&Y!71!!!21/!C-B)CY#.41_!DM"&3-C$A)6&"9\!4)W01%U*C-B.3%S(A)>!21'
+&4-S.D52.#Y#)S%C$A)6%21?!DM"&3-C,A)V%41_!D-B-BY#&14@&D*1/@YL)%A_+29R4TH2U1-)#!91
+#`%)#Q=7`L!"5B^+0CI#'QM0&C9U(`YL)45F&"9H."ZV>4&S9E%C4HR;!>5R=G*"!<A@3$YK&D*//2^+
+0CKW!15,#AY+#Q`K#2'X&D*1/?Q'$!9'&!&@)45F&"9H."\_+S!V*B7W)EZ]7A(6-8*B13*.@&I!!Q"]
+!!!++!7;!"M!*A!K!!!J!3)O"#=B%3%2.")W*$-B-S%2)2%5&D-B!3%2)3)/""5&)2%B#CD]6C225%EZ
+*!(]<P\]<-!""JM#3AI%C`PO.D1$K0>9!Z,_.QR.:8"?01AU`-I$.B!D.UZH1@[A!MW>!1C_;P\]`.=T
+.A&A!D)(($JGG7W$!19!!!!"!$5!!!C!"$E!3A!!!21/!C-B.3%S.D5U*C-B)A96%25?!4-B&3%C*C=/
+!3-B)CY#.41_!D-B&3%C"B55&D-B-D9V%41G)S%V)4)7&TY"-S%S(A))A#:6C7,_+Q(6.4F!,PYL.4I$
+1#Y"U`YL.HYW+X..`CMW@7N)*F7*9A(6`CMV/E-O!>-V/D]Q`=5#/T:^.CJV41(6.HVL3!,4.HVL30>"
+-$-[13\_EQIQ.0AH+S5N*F7*9D:_;UDY14!T/5!Q!7MT00=G,#9M*F7*!!!!!A"E!!!)PA1Z!$M!3Q!!
+!21/"#-B.3%S.D5U*C-B)A96%217-S%6)3)G*QY$)S%C,A)V%41_!D-B-B980A%T)4)?!A5U*C-B)A96
+%217-S%S.D5)PB%E/5^I1PYL!>5V/E!P`CMU/E!Q!>0_+T>_/"M^0TU=`CMWA'V*37W!.A(64X5M+X2/
+!>5W@GN)_V!W-`YN.$9W.!(4.41#US224UEY)@>"-$-[14$_F41[_#=N&C!5#C:8CW5"9'3,6S9O*C9O
+*F7*;D9U.40_I$-W.D-!!!!$!'L`\!K,";Y!*!!]!%!!!#E")CY#*QY")S%C,A)V%41_!D-B-B980A%T
+)2%B%217-S%".#Y#)S%C$A)6%21?!D-B-DY#.35B%3%+C`R7)UZ.3"V0U8T_I)(=I&N<I.S"!7"DLUA1
+1#M%F0PN.D5$K0LJ-6F^3`[A4(V;-4&;@5Q"8ER^7D%%IPT,!T50(T-E3&&:I.S$!2+#X:^;.4%F,@\]
+`.=T.A*348V:-4&:@5X_\EV^74%R78V."A%'!!!"!&5!!!<T":I!.Q!!!296%3%2.#9D)3)/!A=6&"Y#
+&S%2)3)O"$U".$Y%-S%S&B=V-T)?!B52)2%U*C-&&AT_`$9U`I-T4DAA"3![5D)"@`["-'VL9EMN&D&-
+;YR9!8]U@4<J.X^O3@\].D5%FD)X_^-%,4-W)4J3-89S4TAB"0\]&D"-;YR:>D"N;W*,,39I4C>7D'4\
+UQ1N-T9!!!!!!A"]!+I&)!4Q!"]!71!!!21/"#-B)CY%01%U0A1T)4)?""5F&!Y#"R=_!4U".#=O!3=G
+*S%C$A1>!21?"$-B-D9X!3-V-T)^!3%2)R%U.D-B-BY#&15A,5N@:7)H`O9H976A3SUN3W"F93="'C>C
+:7"+,@\M'SUZ(>->*J%=.B9;&P\G"T*#34UI+$V*1T))!2A)-#(_VRP#0P\(H#YA!9MF/#=5!G^;C72%
++2%2+52EC6K]79FF2#E2%3F%:9F:"$")-S!)N#"B2LSZ31Y0"!1#"")F1G2)P%BE1C53"!-*!1+?05$_
+31)%)#Y<+T9<!!!!!!-!@!#K"3!%]!!@!$]!9!!!!21/"#-B)CY%01%U0A1T)4)?""5(.41H,A%H*C=B
+)AY%(1%5(A1T)4)_"!=B)CY#.2%U0A)T)25B)A9D"C-/!252&"=5-RY"-S%&)#V,8W6C*`\G*W&F9%MN
+,5NA:7%H!2IH9G6A3CW=E2QW&BI7`O9(-E**03AI05F$-AA"'!AS1EA^+-$_C2E].#-3+5%Q!8@_C1-%
+!A)"!A)"!1)+!A&X!G^;C72%+2%2+52EC6K]79FF2#E2%3F%:9F:P,SZ31Y0"!1#"")F1G2)P%BE1C53
+"!14*5*EDB-J13]"'"E^-S/<!1%##Q,_[!=#!A-$!!!!!A"U!U9&ZQ7I!"Q!*!!!!3-2!T5')S)G*R5$
+%3-2.$9X.B98'Q%_!2=?!25&)R%D%3-V)18HDJ]5+B%B#;+*'B=8+Q\F[!YL&R==`.(=D>M#2!./!38_
+]Q)C%2%#!1X_WQ)1'35'"B%5`J1"<"12"A9F'5\_0A(#D!!!!!%!7Q!!"1I'B1!S!!!"&!Y#)S%C,A1V
+%41_"$-B%3%C"B52&$-B-D9V%41O!CM"%4-S(A16"1J*<9!X`CN$;F%[*"%C/5J25S1"V@YN.46I!>5V
+-RYY5T3$AVG-;UQQ&A&N:9N8*C)Z3F&4*!&A1WJ2/312`PQV-`[C;T9T!T5S54IA!19N3W*L<D!!!A""
+!)-&/1/Y!!I!&1!!#1)B!39V.$9X!3%*!3%"*D5U.D="!S4_,Q(0`L$_G#E5%Q&Q!W(_,Q(0`L$_FSE6
+%A&R!\D_8`ZM!4MD.BAP%1&*`F`_<!%\*$59,R%"31!!!A":!)-&51/Y!!I!&1!!#1%?!255"Q%B#1%D
+!2Y"&21(!3%*!1/[!8!4&#H_G0[Q!=`_,]E"=2)6+@[8`L!"T`YP!\D_NR%P'$9D`M5"F!'B`L=2,RAV
+*0\&!:1"I1!!!1"U!FA$JQ.#!!-!!!%B.3%$J`T.!T-#7/I!!!%!>!*9"NI$1A!$!!!")45B"NLZGA:G
+!FDK!!!"!%%!AQ-E!\A!#A!!#1)B!39V.$9X!1-E`C]"T`[Q`JAJ&"-"=!/Y`F`_<!%\)T99,R%"31!!
+!!%!71#$!TU$O!!+!!!*!2Y"&21(!3%*!1'F!8%3&3H_F`[Q!=`_,Q/Y`L=2,RAV*0\&!:1"I1!!!1!=
+!!Q$\158!!-!!!E")Q%$\@U@]!,B"2@[^15,!!!(!%]!$!G,"2=!%Q!8!#M!0Q"4!'=!?Q!!!21/!C-C
+,A)V.$Y#-T)?!AE")QE"&!Y#)S)O!D5U0A)T-BY#!41O!C-C$A)6&"Y#-T)_!A%U,A)D)AY#&21?!D-S
+0A)"&!Y#)S)O!D5U0A)T-BY#"T1O!C-C$A)6&"Y#-T)_!A;@.6R\2E>\845V88N(2HN=.@[Y`2`Q!O,_
+D46>@%:'?VQV.6R\2E:]845#W21D,RM<-#-6&3-Q'RMP)R4]6B1D-"Q<,S-5&#-P'RQQ)R1(:T6=?U:(
+@&QV.6R]2U:\8$82&#-P'RMQ)R56)T!<'S]D&!&N2HN=.46=?U:'?VUW.FV\!W4[^15,`K&(?VUV.6V\
+2U:\8$5V8(P^<RMP*"56*#]<'S]D&"1D,Q*G'S]D&"1D,RM<-#15&#1Q`>"'?VQV.6R\2E:\849W88N'
+'S]E&25E,RM<,S-5&#-P!!!"!(Y!!!'#"$E!!Q!!+1%2)1'#`PQ""!1Z!!!!!1"_`KY&,!9#!#1!!!%5
+$A1D)2%B-D9V%41G)S%C"R%B%3%20A%T)4)?""5&,#)Y3F&3*@YL!>5U.$5T`CVI!`\]!11;.BE"V5.K
+54EE%1&N1WN2/312!11W-Q&?.D2?_^=(60YH#!AC/%J25C5!!!)!DQ%J"-9%-Q!@!$]!!!%/!S-C,A)D
+)AY#"R%_!T-S(A)T-DY#.R%/!S-C,A)D)AY#"R%_!T-S(A)T-DY#.Q4'&4J'43A_D:+11#.+24M4&4Z)
+3S)^DZ/11#*+24M5&4J'43A_D:+11#.+24M4&4Z)3S)^DZ/11#*+24M5!SM6*"M1)CAC&#!I&!%'&39<
+%#)K)B1B+"8^8B5E'R!C+3)5)3A5!196*BQ1)SED&#%J&1!!!!%!71*/!6M$5!!4!!!"&!Y#)S)O!D5U
+0A)T-BY#!6M6)S];'S]D&"1D,RM;,S-6!M]<,S-5&#-P'RIP)R56)S]!!!!!!1!X!!!':!7;!")!!!%&
+%3%2)3)O!D52"2%F%3%2*1.K`NE%)@N?($!D&0\Y!1A""!%H!S75`H0_`"1D-"Q"CY-"%Y-#?@Y+EQ!!
+!!%!/1!!!WQ'!A!8!!!""2%5&DM"%3-C,A1^!152*2%B%35$<0\:/SVV>36355IY)P\Y!1A""!%H!S75
+`NQQ/@\]%31Z57N$I9-"%Y-#Y@WCEQ!!``]!9!!!"@E(PQ)G!#M!!!!(!'-!]A';``]!61!!")]'4A)G
+!%A!!!!'!'-X+1!!``]!5Q!!"?U(0Q)G!$%!!!!(!()"PA%+``]!>0YL"3)&Z!)G!%Y!!!!(!()",`_P
+``]!2!!!"8%(PQ)G!$)!!!!(!'-!I!';``]!2A!!")I'9A)G!%]!!!!'!'-N01!!``]!@!!!"B9(0A)G
+!"E!!!!(!(-"$A';``]!@!!!"B9(UQ)G!"E!!!!(!'9"$A';!!%!B0Y\":M&GA!]!!!J!1=S(A)6&!Y#
+)S)O!C=V(A%T-D9V.#Y#)S)'"T=B)CY%.2%U0A1T)2%B)A96%217-S%&G`X_'RV*13QZ7X%Y-U1Q*2-I
+;4=Z4"AE+"!8."2/`P1E5V&+/3)2*$J2;E-$KPR7-T9X-A/K2AYH2DEZ4D!5"1=)!\!4'B==%"1,"!9'
+U2%E/6&L1Q,!*&.23DEC`PQW.@V#-D=!``]!E1!!";=(TQ)G!"U!!!!(!()"TQ';``]!F``M"D!(-1)G
+!#9!!!!(!'I"+1&+``]!;P`M"HA(0A)G!#=!!!!(!(-".1';``]!?A!!"B1'_A)G!#U!!!!(!(-"$!&7
+``]!.1!!".9'=A)G!$9!!!!(!()""A!^``]!.1!!".9'=A)G!$9!!!!'!('L01!!``]!.1!!".9'>A)G
+!$9!!!!'!'*+01!!``]!.1!!".9&Y1)G!$9!!!!'!(.+01!!``]!.1!!".9'*!)G!$9!!!!'!'J+01!!
+``]!.1!!".9'>A)G!$9!!!!'!':+01!!!!%!:0Y\"*%%/1![!!!J!1=S(A)6&!Y#)S)O!C=V(A%T-D9V
+.#Y#)S)'"T=D)CY#.2%U0A1T)2%B)A96%217-S%%E@ZS'BV*13QZ7X)Y-U1Q*2-I;4AZ4"AE+2!8-R2/
+G$;!<5E2*$F2;E-#Q@U`-T5W.!+`2AYH2DEZ4D!5"1=)!\!4'B==%"1,"!9'U3:8CW5"9#6355IY)P\]
+.$<_ID-W!!$``Q"E!!!&"1:S!C9!/A!!!!=!=A%-!$X``Q"E!!!&"1:S!C9!/A!!!!9!==I^!!$``Q"E
+!!!&"1:W!C9!/A!!!!9!9HE^!!$``Q"E!!!&"18B!C9!/A!!!!9!=XE^!!$``Q"_!!!$&!:S!C9!HQ!!
+!!=!=P^D!$X```\Y!!!"AA:S!C9!HQ!!!!=!=@YU!$X```]O!!!#W!9Z!C9!HQ!!!!=!9P\)!!$```_;
+!!!#;Q8B!C9!HQ!!!!=!=`\)!$X``Q"[!!!&+!9E!C9!1Q!!!!=!;A#7!$X``Q"E!!!&%A:S!C9!2!!!
+!!=!=A%>!$X``Q"E!!!&%A:S!C9!2!!!!!9!=?!^!!$``Q"E!!!&%A:W!C9!2!!!!!9!9H]^!!$``Q"E
+!!!&%A8B!C9!2!!!!!9!=X]^!!$``Q"E!!!&%A9E!C9!2!!!!!9!;H]^!!$``Q"K!!!&'!9V!C9!3A!!
+!!=!=A%D!!$``Q"K!!!&'!9V!C9!3A!!!!9!=?I!!!$``Q"K!!!&'!:W!C9!3A!!!!=!9A#&!$X``Q"K
+!!!&'!8B!C9!3A!!!!=!=Q#&!$X``Q"]!!!'&A@0!C9!'1!!!!=!=1#M!:L``Q"]!!!'&A?"!C9!'1!!
+!!=!;A%/!:L``Q"K`_Q'?!?6!C9!*Q!!!!=!;A%V!;\``Q"U`CM&)A8B!C9!4A!!!!=!=Q#0!$X``Q"4
+!!!&\1=_!C9!-1!!!!=!=Q$F!:L``Q"]!!!'&A@4!C9!'1!!!!=!9A%/!:L``Q#2!!!&JQ@4!C9!(1!!
+!!=!9A$B!:L``Q"]!!!'&A@0!C9!'1!!!!=!=A(4!:L``Q#2!!!&JQ=_!C9!(1!!!!=!=Q%@!:L``Q#2
+!!!&JQ@0!C9!(1!!!!=!=1#7!:L``Q#:!!!$*1@0!C9!)1!!!!=!=P^U!:L```^)!!!#]A@4!C9!)1!!
+!!=!9P\C!:L```_U!!!#B1=_!C9!)1!!!!=!=`\C!:L```]*!!!"H1@0!C9!)1!!!!=!=@Z&!:L``Q"K
+`_Q'?!@0!C9!*Q!!!!=!=A'_!:L``Q"K`_Q'?!@4!C9!*Q!!!!=!9A%V!:L``Q"K`_Q'?!@0!C9!*Q!!
+!!=!=1#;!:L``Q"[!!!'&!>^!C9!,1!!!!=!=A'4!5D``Q"[!!!'&!@4!C9!,1!!!!=!9A%-!:L``Q"[
+!!!'&!>^!C9!,1!!!!=!=1#9!5A!!A!M!!!('!7;!"M!,1!!!21/!C-B)CY#.2%B.3%2.$Y#-S%S(A)6
+"2%B-DY#01%U,A)()2%B&1=98[4:?PU`'S]E&@[O!6)6*#]<!M&VW;6D_WQ#0%Z^74!Y88J$`=)"5A*9
+A^S@7B1D-"Q"V?I"V2MQ*"29H^S&[P[M-VJ^3OJ.@FIQ!@[M[A!!!!!"!'1!!!99"I5!.Q!!!21/"#-B
+)CY%.2%U0A)T)2%B)A96%217-S%S.D52.#Y#+Q%2-T)?!B=X&Q5?!25&%C)Y3F&4*@YL1WJ2/31237W!
+.A(6`CUU.D5T!>5V."YZ5T3$AUN^9UQ<\7H_^A)#!7V$;V%Z*"%C/5J25S1"9'3,6S<_`$5T`K)V.D9T
+!T5S54IA!19B/5UM>^'&$"E-!!!!!1#:`ZA'-A9/!#E!!!%_!4-B-BY%(1%5$A1D)2%B0A-^!41O!C-B
+)A9(%3%2)1'>'D99!ER9D'N,-29M3W*L<4$^N!*--F%[)"]Z5D0^ND-V!P\]!11%UQA),%NC<'UR>6G-
+;EQQ&A%%"#!Y4T*V-6)\)4-N`"E'>A!!!!-!51!#"#1""!!4!#=!/Q!!*21/!C-C,A)V.$Y#-T)?!A55
+$A)D)CY#.41_!D-S(A)&&!Y#)S)O!D5U0A)T-BY#!6-6)S];'S]D&"1D,RM;,S-6!7E6)S];'S]D&"1D
+,RM;,S-6!7A6)S];'S]D&"1D,RM;,S-6ARMP)R15)S]<'C]D&25D,RI<,S-5&#-P'RIP)R56)S];'S]D
+&"1D,RM;,S-6&3-P!!-!@A!!";]'$A!0!"5!'1!!!3%C"B52)2%U0A1T)1%B!S%2)3=B%3%%.`WW.4<_
+`#)Z3F&3*1*-!8<_`!,^2!0%!P\]!11&#D5T_VY%IE.K54EE%@HS!T5"".%"!!!!!!)!@A!!"I!'$A!<
+!"]!!#%D)CY#.2%B)A96%3%2.$Y%-S%$&"9\!1%B%3%'A(1Y@WZ)`5YV.P\])DF+56)F!\I#0#VU`3@_
+2!']*F?,:1/>.40\8A3C1WJ2/312_V]Q/1)R!11!!!!!!1!K`<I"/@^-!!-!!"-D%T/_F%L&`<I"EA!!
+!!%!/10$!5=&6!!$!!!4-Q-DNJ&+R!65`G]!!!!"!%5$QQ&4"61!!Q!!%S-4-^C43M1$QQ'2!!!!!1"U
+!FA%(A.#!!-!!!%B.3%%(PR7![I#7/I!!!)!2Q&9!TM%1A!2!$1!!!%5&D-S0A)V.#Y#)S)/!C5((A%6
+&!9(&Q=H"C-C*C=(*T=O!45U.D=H.R=_!4-S&B=X!6%_,R=I(B%2(CA8&SA>%1(K=1M-$QRVG(%V0R]Y
+'GS7<1Y.$!VPGG9=/S!A0RRK!N%P0B%>+"=8+"Y2%2YIRG];.RUA/RRTDX%:#ANNFGI=03!@0"RQCGE-
+$Q]/;Q!"`E(_+Q'#"$E!$Q!!"21/"#-B%3%S.D52)1'#)DB+56)F`CM"V41U!12I1WN2/312!11W-Q3B
+``]!@!!!"B9'_A)G!"E!!!!(!'E"'Q&?``]!@!!!"B9(<A)G!"E!!!!(!'A"'Q&?!!)!@0Z/"M!&GA!N
+!$A!!#%D$A%6&"9T-DY#.R5/!S-C,A)V.$Y#.S-2)2%B%413.C1T)4)?!B5")2%B)AY%&197-4-[.$E:
+04QX%B)T26AX.FZ(+1U?,S-/`'\_`'T!!1;<!EI<-#15_WI$EPYX$%VF=&Y^+G-N*BY+%"%)OA51$AI5
+,%AU'U&#0RE"90[A!MW>!1C_;B1E-"P^41)S"RQ[:JFN!!!!``]!B!!!":M(EQ)G!"M!!!!(!()"JA&?
+``]!B!!!":M(FQ)G!"M!!!!(!')!ZQ&?``]!B!!!":M(!A)G!"M!!!!(!(A!YQ&?``]!B!!!":M(AQ)G
+!"M!!!!(!'-!_!&?``]!F1!!"CY(AQ)G!"Q!!!!(!'-"%!&?``]!,!!!"RA&GA)'!/!!!0``!*%!!!7H
+"PI#*A!>!!!!"Q"J!01"8P``!*%!!!7H"WY#*A!>!!!!"Q"I!01"8P``!*%!!!7H"Q)#*A!>!!!!"Q"Y
+!01"8A!#!*(_4A7H":I!-!!U!!!B)QY"&217-T)_!D=6$A-D)CY#.41_!D=B)CY#.2%U0A)T)2%B%217
+-S%$)2%B";@<-TET/2E_0$93%D.%7$=W8U9J$2UP)`XW.I"N321D-"Q%E`PO.D1$K(8]SQ-V+G-N*BY+
+%"%)OA51$AI5,%AU'U&#0REG6YNF![I<-#15`PT]VT-W!59""A!!!0``!*%!!!7H"Y-#*A!>!!!!"Q"D
+!01"8P``!)1!!!9?"Z=#*A!@!!!!"Q"C!4E"8P``!)1!!!9?"WY#*A!@!!!!"Q"I!4E"8P``!)1!!!9?
+"Q)#*A!@!!!!"Q"Y!4E"8P``!)4^OA9?":I#*A!@!!!!"Q$G!JI!!0``!*E!!!9S"Z=#*A!A!!!!"Q"C
+!3M"8A!#!$)!!!;:":I!%Q!8!!!")45B&4-6)R%B%3%2)2%D.4-V)1%V)25"H1/2!12H:`\]`'`_`'>H
+!11$E@RP"+$[_OL]3A*+`<9$NOL[`<:G:A!!!0```Z-!!!+G"U5#*A!B!!!!"Q"K`O)"8P```]U!!!*N
+"PI#*A!B!!!!"Q"J`O)"8P```Y5!!!+U"WY#*A!B!!!!"Q"I`O)"8A!"!#L_4A*(":I!(Q!!)3-/!255
+&D-S0A)X&1Y$)S)O!D5U0A)X)R%B!:UR-TIU/2E^0$=3%D.&7$=W8E=J$2YP)QY""#JD,39?#B!2#,I&
+%!Y+&#R)."N"1D]:":I!!0``!*E!!!'?"Q)#*A!B!!!!"Q"Y`O)"8P``!*E!!!>(":I!*A!B!!!!"Q!C
+!@I!!0``!#A!!!;@"Z=#*A!C!!!!"Q"C!I]"8P``!*H^OA:W":I#*A!D!!!!"Q$G!CE!!0``!*=!!!7]
+"Z-#*A!E!!!!"Q"S`XI"8P``!*@^OA7]":I#*A!E!!!!"Q$G!D]!!0``!*=!!!:_":I!*A!E!!!!"Q#D
+"3-!!0``!*=!!!7]"L)#*A!E!!!!"Q$I!C5"8P``!*@`\!9Q"Z-#*A!G!!!!"Q"S!<)"8P``!*@^OA9Q
+"<-#*A!G!!!!"Q$G!L)!!0``!*@`\!9Q"Y-#*A!G!!!!"Q"D!3E"8A!"!*@^OA9Q"<-!'1!!"21/!C-B
+%3%S.D52!2%B%41W.T97&Q%4)19Q.G''4`R)!\AQ.PRR`PQN)S6/(!/U!A%%W5['9D=""$=S!21$N`Q/
+"3MI12!0$RX])Q0Q``]!;P`M"HA'_A)G!#=!!!!(!'E".1&?``]!;P`M"HA(<A)G!#=!!!!(!'A".1&?
+``]!;P`M"HA(9!)G!#=!!!!(!'="AQ&?``]!FQ!!"GY(EQ)G!#I!!!!(!()"HA&?``]!F`W["GY&GA)G
+!#I!!!!(!/9#HA!!``]!FQ!!"GY(AQ)G!#I!!!!(!'-"&!&?``]!9!!!"@E(EQ)G!#M!!!!(!()"G!&?
+``]!9!!!"@E(FQ)G!#M!!!!(!')!Y1&?!!%!90Y\"@E&GA"/!!!"&!Y%+Q%(-BY#&21/!C-C,A)H.2Y"
+-T)W.41O!C-C"A=X)2%B-D9V.#Y#)S%C,A)V.$Y#-S%2)3)'&217-S%?"18Z*U"78&]KZ2M>35%M/6NR
+/$.%-#54+'EX/5Q9*#A1&T154PW7!_N,5R9J/S4^KD_3@6.4@:)`!X8]CUJ45UI#7#J?862"*A'G48N?
+1CI52AYH2DEZ4D!5"1=)!\!4'B==%"1,"!9'U1%%7%IE0#Q9,73C>87B:3X_`&J+3V="&3R$8HL``Q!I
+`<I&JQ7;!C9!,!!!!!=!ZA)-!!$``Q!I!!!&JQ?$!C9!,!!!!!=!9Q#M!6Y!!1!I!!!&JQ7;!!]!!!%B
+%3%2)45B%3%2)2%B%3%%A0\K`PT_ZQ%:`=)&@`X$!29"^0Y-!@4J!<E""0\]`E=!``]!?A!!"B1(21)G
+!#U!!!!(!'I"'Q&?``]!?A!!"B1'_A)G!#U!!!!(!'E"'Q&?``]!?A!!"B1(<A)G!#U!!!!(!'A"'Q&?
+``]!?A!!"B1(FQ)G!#U!!!!(!'9"'Q&?``]!?A!!"B1(9!)G!#U!!!!(!'="6!&?!!%!?PZ/"B1&GA!W
+!!!F&!Y#+Q%/!255&D-S0A)X&1Y$)S)O!D5U0A)X)3)O"$52)2%5(A1T)2%B"B15*$!<7$-[.$E:04QX
+%B)T26AX.FZ(+1U?,S0_UV/KHYRJ0!%%06ZQ:5U-!=E"")-=-#-5+G-N*BY+%"%)OA51$AI5,%AU'U&#
+0REE3X3@T8Y#T@UT<JBG/BQ("*<``Q"(`_E(PA?8!C9!,Q!!!!=!9A((!6\``Q"(`_E(PA?4!C9!,Q!!
+!!=!=1%V!6\``Q"(`_E(PA?4!C9!,Q!!!!=!=A*;!6\``Q"(`_E(PA=#!C9!,Q!!!!=!=Q((!6\``Q"4
+!!!&\1?8!C9!-1!!!!=!9A$F!6\``Q"4!!!&\1?4!C9!-1!!!!=!=1"+!6\``Q"%!!!&=1?4!C9!-A!!
+!!=!=A%Z!6\``Q"%!!!&=1=#!C9!-A!!!!=!?!#A!6\``Q"]!!!++!?4!C9!DA!!!!=!=A0M!6\``Q":
+`ZA'D1?4!C9!7!!!!!=!=A(>!6\``Q!V!!!%VA7=!C9!.A!!!!9!;7)!!!$``Q!V!!!%VA91!C9!.A!!
+!!9!;')!!!!!!1!V`EY%VA1Z!%1!!!%5$A)($A%6&"9T-DY#.R5/!S-C,A)V.$Y#.S%C,A)V.$Y#-S%6
+)3)'&217-S%S.D52.#9D)45B-BY#&147*6/&8T-Z-TE:0DQW%B)T2&AX.F^'+1U>-#0_Z4:^;UAG69FC
+!>8_+T5[1SY"UT5[0T$^R1)\.HVL3!&G.8NL31)K9SUG(AI1%1C["2!/#B1M3$1<15)`'3:6C7)W@GN)
+_%%Q-TF!-!&L-TTX*F7*9P``!'1!!!49"D5#*A!Y!!!!"Q"S!3=!!0``!'1!!!32"DE#*A!Y!!!!"A"C
+6A!!!0``!'1!!!32";1#*A!Y!!!!"A"Y9!!!!0``!'1!!!32"C5#*A!Y!!!!"A"D>Q!!!0``!'5!!!;>
+"A)!*A!Z^Q!!"Q$I"5I!!!!"!'1!!!8B"A)!,1!!!4-6)R%5$A1D)3)O"$52.$Y#-S%2)3)'&2%5&D-B
+-D9V%3-V-T5B"2,0TS)Y3F&4*@YL1WJ2/31237W!.A(6`CUU.D5T!>5V..86!11&HOL]O5.L54EE%3)Z
+3F&4*!&A:)N8*P\].40_ID5W.D-$2_JE``]!:!!!"15&H!)G!$I!!!!'!'FC!!!!``]!:!!!"15'%!)G
+!$I!!!!'!'BC!!!!``]!:!!!"15&J!)G!$I!!!!'!(BC!!!!!!%!:0Z/"15%/1"&!!!"&!Y#)S%V)4)W
+.41G)S%C"B52&"9T)25D$A%6&"9T-DY#.R5/!S-C,A)V.$Y#.S-C,A)V%41_!D-B-BY#"15G69FC`CM"
+V45[13\_+T5[14!"UUYT/4-Z'4Y].B)3-U29.T:@2CE.(4!DQT:^;UAG69FC!>5W@7N)!N-W@7N)^U%Q
+-TJ"-0[6.$LY+G-N*BY+%"%)OA51$AI5,%AU'U&#0REG69FC!7UW@7N)*F7*!!!!``]!:!!!"15'*1)G
+!$I!!!!'!'.C!!!!``]!:0YL"2)'/1)G!$Q!!!!(!')!BQ!!``]!:0YL"2)'%!)G!$Q!!!!(!'A!BQ!!
+``]!:0YL"2)&J!)G!$Q!!!!(!(A!BQ!!``]!:0YL"2)'BQ)G!$Q!!!!(!/=#!A%T``]!@A!!"5E'/1)G
+!$U!!!!(!')"/1!!!!,`ZQ!!"3Q'!A!,!"M!!!%T&3-2)2%D.4-V)1%B%41G)S%2)4)?""5"AJ35`PS8
+FQ%%![L_`$1U`CM"V36355IY)A7?[PN-",4K:0H_!MUT.1%%%31Z57J$!!$```^Z!!!#D!8H!C9!HQ!!
+!!=!;P\)!!$```_T!!!#5Q7=!C9!HQ!!!!=!;@\)!!$```^L!!!#GA91!C9!HQ!!!!=!;0\)!!!!!A!5
+`EY#-!9#!"]!)Q!!)3-/!255&D-S0A)X&1Y$)S)O!D5U0A)X)R%B.3%V)1'#,4-Z-TE:0DQW%B)T2&AX
+.F^'+1U?,S-4!14_`!%%+G-N*BY+%"%)OA51$AI5,%AU'U&#0RE%/>\L!!$``Q!'`CM$2Q9#!#9!0A!!
+!!=!0Q(&!!$```Z"`CM#W!9Z!C9![Q!!!!=!9P\)!!$``Q"_`<I&=!9#!C9!1!!!!!=!ZA("!!!!!A"_
+!!!&=!9#!!I!$A!!+1%"*D=_!4=")1E")2%B"8$_C@XU,!-#'29"WQ'A`:T_>P\]!11"_CA]($%2!8`_
+%`WS"A)!!!$``Q"U!!!$%!@L!C9!11!!!!=!=P^@!<<``Q"U`<I#619#!C9!11!!!!=!ZA#0!!$``Q"U
+!!!#TA9#!#9!11!!!!=!IQ&T!!$``Q"U!!!$G19#!#9!11!!!!=![!*'!!$``Q"[!!!&+!9V!C9!1Q!!
+!!=!=A%8!!$``Q"[`<I&+!1Z!C9!1Q!!!!=!ZA)8!!$``Q"[!!!&+!9F!C9!1Q!!!!=!9Q#.!!$``Q"&
+!!!'!165!#9![!!!!!=!1Q$:!!!!!1"[`<I&+!1Z!#1!!!55$A1D)2%B-D9V%T1O!C-B%3%2.$Y#-S%S
+(A16"31C/%J25C8_+Q(6.$1%)TR2,`YZ`PQ5*$!<!EIR<7NB3ST:1WJ2/C12!11W-Q-R-V%[(`T,!\A<
+,S-5&D&,;YR9!!!!``]!:!!!"2)&H!)G!%1!!!!'!'F`!!!!``]!:!!!"2)'%!)G!%1!!!!'!'B`!!!!
+``]!:!!!"2)'!A)G!%1!!!!(!'=!T1!!``]!>!!!"'5'.1)G!%=!!!!(!()!N!!!``]!>0W["#Q%/1)G
+!%=!!!!(!/9"@1!!``]!7Q!!"#Q'*1)G!%=!!!!'!'0V!!!!``]!61!!")]'.1)G!%A!!!!(!()!P!!!
+``]!61!!")]'/1)G!%A!!!!'!')L!!!!!!%!6@Y\")]%/1".!!!"&!Y%+Q%(-BY#&21/!C-C,A)H.2Y"
+-T)W.41O!C-C"A=X)2%B-D9V*C-B)CY#.41_!D-B%3%C$A)6(A-T)4)?!A30)DB+56-F:BM>35%M/6NR
+/$.%-354+7AY/5Q9*#E1&T-54PZ#!LYV.A6E`GV7?%MB0FZO-!*``9-5&QM#!1I0%QE"EW3-6C="<5.L
+54EE%59/*U9Z/5YQ&!5(#!/Q%RI8("!5#Q1'"N%""$9T;$R;;#V8>UIB`PQ*$R%)%"))!5BNA!$``Q!S
+`<I%517;!C9!31!!!!=!ZA%N!!$``Q!S!!!&G17;!#9!31!!!!=![!2'!!!!!1!S!!!%517;!"-!!!%B
+%3%2)45B.3%2)2%B%3%2)25B![P_Y0\Z`P1"$0[O!6)""Q('`DI")!(S`AY"]OF;!11"9@[@`PR;!!!!
+``]!;A!!"2A&ZQ)G!%I!!!!(!'I!D1!!``]!;A!!"2A&H!)G!%I!!!!(!'E!D1!!``]!;A!!"2A'%!)G
+!%I!!!!(!'A!D1!!``]!;A!!"2A'/1)G!%I!!!!(!'9!D1!!``]!;A!!"2A'!A)G!%I!!!!(!'=!RQ!!
+!!%!;PZ/"2A%/1!U!!!F&!Y#+Q%/!255&D-S0A)X&1Y$)S)O!D5U0A)X)3)O"$52)2%5(A)T)2%B"2A5
+)S]<7D-[.$E:04QX%B)T26AX.FZ(+1U?,S0_UT"N;G.+,1%%)TR2,Q((!13$($!D&#JD,39?#B!2#,I&
+%!Y+&#R)."N"1D]:&D&,;YR9!FD^K$.2/B]$.@``!(I!!!>O"DE#*A"-!!!!"Q"C!<Y!!0``!(I!!!>O
+"D5#*A"-!!!!"Q"R!2=!!0``!(I!!!>O"D5#*A"-!!!!"Q"S!G1!!0``!(I!!!>O";1#*A"-!!!!"Q"T
+!BM!!0``!(4_+Q5C"DE#*A"/!!!!"Q"C!*9!!0``!(4_+Q5C"D5#*A"/!!!!"A"R[!!!!0``!%9!!!3+
+"D5#*A"0!!!!"Q"S!,I!!0``!%9!!!3+";1#*A"0!!!!"A"Y,1!!!0``!$5!!!C!"D5#*A#0!!!!"Q"S
+!L1!!0``!&8`G!5C"D5#*A">!!!!"Q"S!3=!!!!"!&U"<12&"#U!#Q!!#1)B*Q=B#1%B&T=%2@[A!7$_
+W=X.`NE"9@[@!3@.T11N`K$_I-T-!7!"9-X.!!!#!)P`&!'0"I5!!Q!(!!!")2%B%3%2)1'0`PQ""0\]
+!11$.1.1_)]$5!!!!!%!BA*9"$!$1A!$!!!")45B"$$]6A/K!FDK!!!#!(1!!A'B":I!!Q!8!!!")Q-B
+!R1/!C-C,A)V.$Y#-T)?!A&EMTU",216)S];'S]D&"1D,RM;,S-6!7!%/PLJ'S]D&"1D,RM;,S-6&3-P
+!!!!!1!!-!Y!!1A!-!!!#Q!!!!=!"`_.!!=!$@^T!!=!%`_"!!=!&@_*!!=!&P_7!!=!'`_0!!=!(@_A
+!!=!(`_0!!=!*`^Z!!=!+@^Z!!=!.P_;!!=!/0_,!!=!/@_,!!=!/P_,!!=!00_,!!=!0Q)8!!=!20_,
+!!=!2P_,!!=!3@^\!!=!3P^`!!=!3`_A!!=!40_A!!=!4P_*!!=!50_7!!=!70^Z!!=!8@_,!!=!D`_;
+!!=!E0_,!!=!E@^Z!!=!K@_*!!=!LP_0!!=!L`_A!!=!M@^Z!!=!M`_;!!=!N0_;!!=!N@_;!!=!NP_;
+!!=!N`_;!!=!O0_;!!=!O@_,!!=!OP_,!!=!O`_,!!=!P0_,!!=!P@_,!!=!Q`_,!!=!R0_,!!=!R@_,
+!!=!RP_,!!=!R`_,!!=!S0^`!!=!S@^`!!=!SP^`!!=!S`^`!!=!TP^Z!!=!T`_*!!=!UP_A!!=!V0_A
+!!=!V@_A!!=!WP^Z!!=!W`^Z!!=!X0^Z!!=!Y@_,!!=![Q)8!!=!\`_0!!=!]0_0!!=!]@_0!!=!]P_0
+!!=!^@_A!!=!^P_A!!=!^`_A!!=!_0_A!!=!_@_A!!=!_P_0!!=!_`_0!!=!`0_0!!=!`@_0!!="%0^Z
+!!="%@^Z!!="%P^Z!!="+`^Z!!=",0_;!!=",@_;!!=",P_;!!=",`_,!!="-0_,!!="-@_,!!="-P_,
+!!="-`_,!!=".@_,!!=".P_,!!=".`_,!!="/0_,!!="/@_,!!="/P_,!!="/`_,!!="00_,!!="0@_,
+!!="21)8!!="5@_,!!="5P_,!!="5`_,!!="7P^\!!="80^\!!="8@^`!!="8P^`!!="8`^`!!="90^`
+!!="9@^`!!="9P^`!!="9`_A!!=":0_A!!=":@_A!!=":P_A!!=":`_*!!=";0_*!!=";`_;!!="<0_,
+!!A!#0_.!!E!)P]8!!E""P]8!!M!)P_"!!M!,0_"!!M!-0_?!!M""P_"!!M"'@_"!!M"'P_"!!M"'`_"
+!!Q!$0VT!!Q!'@_?!!Q!)P\_!!Q!.P^/!!Q!/0_*!!Q!/@_*!!Q!/P_*!!Q!00_(!!Q!1P_?!!Q!1`_?
+!!Q!20_*!!Q!2@_"!!Q!2P_*!!Q!2`_"!!Q!30_2!!Q!8@_*!!Q!DP_?!!Q!D`^/!!Q!E0_*!!Q!J`_2
+!!Q!L0_?!!Q!L@_?!!Q!M`^/!!Q!N0^/!!Q!N@^/!!Q!NP^/!!Q!N`^/!!Q!O0^/!!Q!O@_*!!Q!OP_*
+!!Q!O`_*!!Q!P0_*!!Q!P@_*!!Q!QP_?!!Q!Q`_*!!Q!R0_*!!Q!R@_*!!Q!RP_*!!Q!R`_*!!Q!T0_?
+!!Q!T@_?!!Q!U@_?!!Q!U`_?!!Q!Y@_*!!Q!\0_?!!Q!\@_?!!Q!\P_?!!Q""P\_!!Q"+P_?!!Q",0^/
+!!Q",@^/!!Q",P^/!!Q",`_*!!Q"-0_*!!Q"-@_*!!Q"-P_*!!Q"-`_*!!Q".@_*!!Q".P_*!!Q".`_*
+!!Q"/0_*!!Q"/@_*!!Q"/P_(!!Q"/`_(!!Q"00_(!!Q"0@_(!!Q"40_?!!Q"4@_?!!Q"4P_?!!Q"50_?
+!!Q"5@_*!!Q"5P_*!!Q"5`_*!!Q"60_"!!Q"6@_"!!Q"6P_"!!Q"6`_2!!Q"70_2!!Q"7@_2!!Q";`^/
+!!Q"<0_*!!U!#0^T!"!!#0_.!")!#0_?!"-!#0_7!"1!$0]@!"1!)P]N!"1!<`^5!"1!=0^5!"1!?@^5
+!"1!?P^5!"1!BP_A!"1!H@]L!"1!Y`^5!"1""P]N!"5!#0_*!"9!#0_"!"I!#0_2!"Q!#0^V!"Y!$0^?
+!"Y!)P\.!"Y!.P^I!"Y!<`^^!"Y!=0^^!"Y!?@^^!"Y!?P^^!"Y!D`^I!"Y!M`^I!"Y!N0^I!"Y!N@^I
+!"Y!NP^I!"Y!N`^I!"Y!O0^I!"Y!Y`^^!"Y""P\.!"Y",0^I!"Y",@^I!"Y",P^I!"Y";`^I!#-!#`_4
+!#-!3@_.!#-!E`_7!#-!G@_4!#-!GP_4!#-"7P_.!#-"80_.!#1!#@]8!#1!#`_"!#1!%@^7!#1!'0_$
+!#1!,0Z?!#1!,@^E!#1!,P[;!#1!,`^C!#1!-@\4!#1!.0\_!#1!3@\D!#1!3P_9!#1!;`^%!#1!<0^#
+!#1!<@^%!#1!<P^#!#1!B@]V!#1!B`]V!#1!F@]8!#1!G@_"!#1!GP_"!#1!I`^\!#1!K0\4!#1!MP^E
+!#1!S0_9!#1!S@_9!#1!SP_9!#1!S`_9!#1!U0\4!#1!X@^E!#1!XP^E!#1!X`^E!#1"'@Z?!#1"'PZ?
+!#1"'`Z?!#1"(0^E!#1"(@^E!#1"(P^E!#1"(`^E!#1")0^E!#1")@^E!#1")P^C!#1")`^C!#1"*0^C
+!#1"*@^C!#1"*P\4!#1"*`\4!#1"7P\D!#1"80\D!#1"8@_9!#1"8P_9!#1"8`_9!#1"90_9!#1"9@_9
+!#1"9P_9!#=!#0^Z!#A!#0^^!#A!$0^X!#A!)P]3!#A!-0_=!#A!<`_0!#A!=0_0!#A!?@_0!#A!?P_0
+!#A!Y`_0!#A""P]3!#M!#0_?!#M"7P_C!#M"80_C!#Q!#`_"!#Q!$0]X!#Q!'@_;!#Q!)PZ?!#Q!.P[I
+!#Q!/0]8!#Q!/@]8!#Q!/P]8!#Q!00]:!#Q!1P^G!#Q!1`^G!#Q!20]8!#Q!2@]+!#Q!2P]8!#Q!2`]+
+!#Q!30]R!#Q!3@_C!#Q!3P_2!#Q!3`_2!#Q!40_4!#Q!4@^V!#Q!4P_9!#Q!4`^P!#Q!8@]8!#Q!<`^P
+!#Q!=0^P!#Q!?@^P!#Q!?P^P!#Q!D@_,!#Q!DP_;!#Q!D`[I!#Q!E0]8!#Q!F`^+!#Q!G0_0!#Q!G@_"
+!#Q!GP_"!#Q!G`^+!#Q!H0_0!#Q!J`]R!#Q!K@_9!#Q!K`^P!#Q!L0_;!#Q!L@_;!#Q!M`[I!#Q!N0[I
+!#Q!N@[I!#Q!NP[I!#Q!N`[I!#Q!O0[I!#Q!O@]8!#Q!OP]8!#Q!O`]8!#Q!P0]8!#Q!P@]8!#Q!QP^G
+!#Q!Q`]8!#Q!R0]8!#Q!R@]8!#Q!RP]8!#Q!R`]8!#Q!S0_2!#Q!S@_2!#Q!SP_2!#Q!S`_2!#Q!T0_;
+!#Q!T@_;!#Q!T`_9!#Q!U@_;!#Q!U`_;!#Q!Y@]8!#Q!Y`^P!#Q!\0_;!#Q!\@_;!#Q!\P_;!#Q""PZ?
+!#Q"+P_;!#Q",0[I!#Q",@[I!#Q",P[I!#Q",`]8!#Q"-0]8!#Q"-@]8!#Q"-P]8!#Q"-`]8!#Q".@]8
+!#Q".P]8!#Q".`]8!#Q"/0]8!#Q"/@]8!#Q"/P]:!#Q"/`]:!#Q"00]:!#Q"0@]:!#Q"40^G!#Q"4@^G
+!#Q"4P^G!#Q"50^G!#Q"5@]8!#Q"5P]8!#Q"5`]8!#Q"60]+!#Q"6@]+!#Q"6P]+!#Q"6`]R!#Q"70]R
+!#Q"7@]R!#Q"8@_2!#Q"8P_2!#Q"8`_2!#Q"90_2!#Q"9@_2!#Q"9P_2!#Q"9`_4!#Q":0_4!#Q":@_4
+!#Q":P_4!#Q":`_9!#Q";0_9!#Q";@^P!#Q";P^P!#Q";`[I!#Q"<0]8!#Y!$0]P!#Y!)P[2!#Y!.P]+
+!#Y!/0^P!#Y!/@^P!#Y!/P^P!#Y!00^P!#Y!1P_&!#Y!1`_&!#Y!20^P!#Y!2@^R!#Y!2P^P!#Y!2`^R
+!#Y!30^T!#Y!8@^P!#Y!<`^N!#Y!=0^N!#Y!?@^N!#Y!?P^N!#Y!D`]+!#Y!E0^P!#Y!F`_2!#Y!G`_2
+!#Y!J`^T!#Y!M`]+!#Y!N0]+!#Y!N@]+!#Y!NP]+!#Y!N`]+!#Y!O0]+!#Y!O@^P!#Y!OP^P!#Y!O`^P
+!#Y!P0^P!#Y!P@^P!#Y!QP_&!#Y!Q`^P!#Y!R0^P!#Y!R@^P!#Y!RP^P!#Y!R`^P!#Y!Y@^P!#Y!Y`^N
+!#Y""P[2!#Y",0]+!#Y",@]+!#Y",P]+!#Y",`^P!#Y"-0^P!#Y"-@^P!#Y"-P^P!#Y"-`^P!#Y".@^P
+!#Y".P^P!#Y".`^P!#Y"/0^P!#Y"/@^P!#Y"/P^P!#Y"/`^P!#Y"00^P!#Y"0@^P!#Y"40_&!#Y"4@_&
+!#Y"4P_&!#Y"50_&!#Y"5@^P!#Y"5P^P!#Y"5`^P!#Y"60^R!#Y"6@^R!#Y"6P^R!#Y"6`^T!#Y"70^T
+!#Y"7@^T!#Y";`]+!#Y"<0^P!#]!)P^C!#]""P^C!$!!#`_?!$!!3@_;!$!!E`_C!$!!G@_?!$!!GP_?
+!$!"7P_;!$!"80_;!$%!$0^7!$%!)P\4!$%!.P^X!$%!<`^A!$%!=0^A!$%!?@^A!$%!?P^A!$%!D`^X
+!$%!M`^X!$%!N0^X!$%!N@^X!$%!NP^X!$%!N`^X!$%!O0^X!$%!Y`^A!$%""P\4!$%",0^X!$%",@^X
+!$%",P^X!$%";`^X!$-!0Q(:!$-![Q(:!$-"21(:!$1!%@^E!$1!,0]X!$1!,@_?!$1!,P]R!$1!-@^7
+!$1!3@_7!$1!<0^A!$1!<P^A!$1!B@^7!$1!B`^7!$1!K0^7!$1!MP_?!$1!U0^7!$1!X@_?!$1!XP_?
+!$1!X`_?!$1"'@]X!$1"'P]X!$1"'`]X!$1"(0_?!$1"(@_?!$1"(P_?!$1"(`_?!$1")0_?!$1")@_?
+!$1"*P^7!$1"*`^7!$1"7P_7!$1"80_7!$9!#0_,!$9!.0_*!$=!#0_,!$=!.0_(!$I!#0^G!$I!.0_=
+!$I!5P_C!$M!$0^7!$M!.P^5!$M!<`^1!$M!=0^1!$M!?@^1!$M!?P^1!$M!D`^5!$M!M`^5!$M!N0^5
+!$M!N@^5!$M!NP^5!$M!N`^5!$M!O0^5!$M!Y`^1!$M",0^5!$M",@^5!$M",P^5!$M";`^5!$Q!.0_$
+!$U!.0_"!%!!F`_4!%!!G`_4!%%!I`]N!%)!.0_$!%-!.0^Z!%1!#0_,!%1!.0_(!%5!#0_,!%5!.0_(
+!%9!.0_$!%=!#0^V!%=!$0^7!%=!.P^5!%=!<`^1!%=!=0^1!%=!?@^1!%=!?P^1!%=!D`^5!%=!M`^5
+!%=!N0^5!%=!N@^5!%=!NP^5!%=!N`^5!%=!O0^5!%=!Y`^1!%=",0^5!%=",@^5!%=",P^5!%=";`^5
+!%A!#0_;!%A!.0_,!%E!#0^X!%E!$0^P!%E!.P_"!%E!<`_,!%E!=0_,!%E!?@_,!%E!?P_,!%E!D`_"
+!%E!M`_"!%E!N0_"!%E!N@_"!%E!NP_"!%E!N`_"!%E!O0_"!%E!Y`_,!%E",0_"!%E",@_"!%E",P_"
+!%E";`_"!%I!#0_A!%M!$0^E!%M!<`^Z!%M!=0^Z!%M!?@^Z!%M!?P^Z!%M!Y`^Z!%Q!$0^9!%Q!<`^T
+!%Q!=0^T!%Q!?@^T!%Q!?P^T!%Q!Y`^T!%U!F`_9!%U!G`_9!&!!0Q(<!&!![Q(<!&!"21(<!&%!0Q'=
+!&%![Q'=!&%"21'=!&)!#0_9!&5!&0_;!&=!#0_=!&=!'0_2!&=!,0]Z!&=!,P]^!&=!-@^^!&=!.0^P
+!&=!3@_9!&=!F@_?!&=!K0^^!&=!U0^^!&="'@]Z!&="'P]Z!&="'`]Z!&="*P^^!&="*`^^!&="7P_9
+!&="80_9!&A!#0^Z!&U!#0_,!&U!.0_(!'M!)P]N!'M!.P_?!'M!<`]:!'M!=0]:!'M!?@]:!'M!?P]:
+!'M!D`_?!'M!M`_?!'M!N0_?!'M!N@_?!'M!NP_?!'M!N`_?!'M!O0_?!'M!Y`]:!'M""P]N!'M",0_?
+!'M",@_?!'M",P_?!'M";`_?!'Q!$0^+!'Q!)P]D!'Q!.P_9!'Q!<`]/!'Q!=0]/!'Q!?@]/!'Q!?P]/
+!'Q!D`_9!'Q!M`_9!'Q!N0_9!'Q!N@_9!'Q!NP_9!'Q!N`_9!'Q!O0_9!'Q!Y`]/!'Q""P]D!'Q",0_9
+!'Q",@_9!'Q",P_9!'Q";`_9!'U!)P]N!'U!.P_?!'U!<`]:!'U!=0]:!'U!?@]:!'U!?P]:!'U!D`_?
+!'U!M`_?!'U!N0_?!'U!N@_?!'U!NP_?!'U!N`_?!'U!O0_?!'U!Y`]:!'U""P]N!'U",0_?!'U",@_?
+!'U",P_?!'U";`_?!'Y!$0^+!'Y!)P]D!'Y!.P_9!'Y!<`]/!'Y!=0]/!'Y!?@]/!'Y!?P]/!'Y!D`_9
+!'Y!M`_9!'Y!N0_9!'Y!N@_9!'Y!NP_9!'Y!N`_9!'Y!O0_9!'Y!Y`]/!'Y""P]D!'Y",0_9!'Y",@_9
+!'Y",P_9!'Y";`_9!']!#`^V!']!%@^Z!']!,0^P!']!,P^P!']!-@^A!']!;`]R!']!<0]N!']!<@]R
+!']!<P]N!']!B@]B!']!B`]B!']!G@^V!']!GP^V!']!K0^A!']!U0^A!']"'@^P!']"'P^P!']"'`^P
+!']"*P^A!']"*`^A!(!!#`^V!(!!%@^Z!(!!,0^P!(!!,P^P!(!!-@^A!(!!;`]R!(!!<0]N!(!!<@]R
+!(!!<P]N!(!!B@]B!(!!B`]B!(!!G@^V!(!!GP^V!(!!K0^A!(!!U0^A!(!"'@^P!(!"'P^P!(!"'`^P
+!(!"*P^A!(!"*`^A!(E!#`^V!(E!%@^Z!(E!,0^P!(E!,P^P!(E!-@^A!(E!;`]R!(E!<0]N!(E!<@]R
+!(E!<P]N!(E!B@]B!(E!B`]B!(E!G@^V!(E!GP^V!(E!K0^A!(E!U0^A!(E"'@^P!(E"'P^P!(E"'`^P
+!(E"*P^A!(E"*`^A!(I!#`^V!(I!%@^Z!(I!,0^P!(I!,P^P!(I!-@^A!(I!;`]R!(I!<0]N!(I!<@]R
+!(I!<P]N!(I!B@]B!(I!B`]B!(I!G@^V!(I!GP^V!(I!K0^A!(I!U0^A!(I"'@^P!(I"'P^P!(I"'`^P
+!(I"*P^A!(I"*`^A!(U!,0_(!(U!0Q'[!(U![Q'[!(U"'@_(!(U"'P_(!(U"'`_(!(U"21'[!(Y!'@_9
+!(Y!'P_4!(Y!'`^`!(Y!(0_4!(Y!(@^^!(Y!(P_4!(Y!(`^`!(Y!)0_4!(Y!)@_4!(Y!)`_4!(Y!*0_4
+!(Y!*@_4!(Y!*P_4!(Y!*`^`!(Y!+0_7!(Y!+@^`!(Y!+P_4!(Y!+`_?!(Y!,0]3!(Y!,@^X!(Y!,P]^
+!(Y!,`^E!(Y!-@^V!(Y!-P_0!(Y!.P_$!(Y!.`^^!(Y!/0^^!(Y!/@^^!(Y!/P^^!(Y!/`_9!(Y!00_$
+!(Y!0@_9!(Y!0P_9!(Y!0Q(:!(Y!10_9!(Y!1@^^!(Y!1P_9!(Y!1`_9!(Y!20^^!(Y!2P^^!(Y!2`_;
+!(Y!30_?!(Y!3@^`!(Y!3P^^!(Y!3`_$!(Y!40_"!(Y!4P_"!(Y!4`_*!(Y!6`_9!(Y!70^`!(Y!8@^^
+!(Y!DP_9!(Y!D`_$!(Y!E0^^!(Y!E@^`!(Y!H`_9!(Y!J0_4!(Y!J@^^!(Y!JP_?!(Y!J`_?!(Y!K0^V
+!(Y!K@_"!(Y!KP_0!(Y!K`_*!(Y!L0_9!(Y!L@_9!(Y!LP^`!(Y!L`^^!(Y!M0_4!(Y!M@^`!(Y!MP^X
+!(Y!M`_$!(Y!N0_$!(Y!N@_$!(Y!NP_$!(Y!N`_$!(Y!O0_$!(Y!O@^^!(Y!OP^^!(Y!O`^^!(Y!P0^^
+!(Y!P@^^!(Y!PP_9!(Y!P`_9!(Y!Q0_9!(Y!Q@_9!(Y!QP_9!(Y!Q`^^!(Y!R0^^!(Y!R@^^!(Y!RP^^
+!(Y!R`^^!(Y!S0^^!(Y!S@^^!(Y!SP^^!(Y!S`^^!(Y!T0_9!(Y!T@_9!(Y!TP^`!(Y!T`_"!(Y!U0^V
+!(Y!U@_9!(Y!UP^^!(Y!U`_9!(Y!V0^^!(Y!V@^^!(Y!VP_4!(Y!V`_4!(Y!W0_4!(Y!W@_4!(Y!WP^`
+!(Y!W`^`!(Y!X0^`!(Y!X@^X!(Y!XP^X!(Y!X`^X!(Y!Y0_4!(Y!Y@^^!(Y![Q(:!(Y!\0_9!(Y!\@_9
+!(Y!\P_9!(Y!\`^`!(Y!]0^`!(Y!]@^`!(Y!]P^`!(Y!]`_4!(Y!^0_4!(Y!^@^^!(Y!^P^^!(Y!^`^^
+!(Y!_0^^!(Y!_@^^!(Y!_P^`!(Y!_`^`!(Y!`0^`!(Y!`@^`!(Y!`P_4!(Y!``_4!(Y"!0_4!(Y"!@_4
+!(Y"!P_4!(Y"!`_4!(Y""0_4!(Y""`_4!(Y"#0_4!(Y"#@_4!(Y"$0_4!(Y"$@_4!(Y"$P_4!(Y"$`_4
+!(Y"%0^`!(Y"%@^`!(Y"%P^`!(Y"%`_4!(Y"&0_4!(Y"&@_4!(Y"&P_?!(Y"&`_?!(Y"'0_?!(Y"'@]3
+!(Y"'P]3!(Y"'`]3!(Y"(0^X!(Y"(@^X!(Y"(P^X!(Y"(`^X!(Y")0^X!(Y")@^X!(Y")P^E!(Y")`^E
+!(Y"*0^E!(Y"*@^E!(Y"*P^V!(Y"*`^V!(Y"+0_0!(Y"+@_0!(Y"+P_9!(Y"+`^`!(Y",0_$!(Y",@_$
+!(Y",P_$!(Y",`^^!(Y"-0^^!(Y"-@^^!(Y"-P^^!(Y"-`^^!(Y".@^^!(Y".P^^!(Y".`^^!(Y"/0^^
+!(Y"/@^^!(Y"/P_$!(Y"/`_$!(Y"00_$!(Y"0@_$!(Y"0P_9!(Y"0`_9!(Y"10_9!(Y"1@_9!(Y"1P_9
+!(Y"1`_9!(Y"21(:!(Y"2P_9!(Y"2`_9!(Y"30^^!(Y"3@^^!(Y"40_9!(Y"4@_9!(Y"4P_9!(Y"50_9
+!(Y"5@^^!(Y"5P^^!(Y"5`^^!(Y"60_;!(Y"6@_;!(Y"6P_;!(Y"6`_?!(Y"70_?!(Y"7@_?!(Y"7P^`
+!(Y"80^`!(Y"8@^^!(Y"8P^^!(Y"8`^^!(Y"90^^!(Y"9@^^!(Y"9P^^!(Y"9`_"!(Y":0_"!(Y":@_"
+!(Y":P_"!(Y":`_"!(Y";0_"!(Y";@_*!(Y";P_*!(Y";`_$!(Y"<0^^!)5!$0^7!)5!)P]V!)5!.P_C
+!)5!<`]B!)5!=0]B!)5!?@]B!)5!?P]B!)5!D`_C!)5!M`_C!)5!N@_C!)5!NP_C!)5!N`_C!)5!O0_C
+!)5!Y`]B!)5""P]V!)5",0_C!)5";`_C!)=!$0^7!)=!)P]V!)=!<`]B!)=!=0]B!)=!?@]B!)=!?P]B
+!)=!D`_C!)=!NP_C!)=!Y`]B!)=""P]V!)=",0_C!)=",@_C!)=",P_C!)U!,0_0!)U"'@_0!)U"'P_0
+!)U"'`_0!*5!)P]^!*5""P]^!*=!,0_0!*="'@_0!*="'P_0!*="'`_0!*A!,0^+!*A!,P_2!*A!4@_9
+!*A"'@^+!*A"'P^+!*A"'`^+!*E!)P_"!*E!,0_"!*E!-0_?!*E""P_"!*E"'@_"!*E"'P_"!*E"'`_"
+!*I!)P_"!*I!,0_"!*I!-0_?!*I""P_"!*I"'@_"!*I"'P_"!*I"'`_"!*M!,0_0!*M"'@_0!*M"'P_0
+!*M"'`_0!*Q!,0^+!*Q!,P_2!*Q!4@_9!*Q"'@^+!*Q"'P^+!*Q"'`^+!+1!#@]8!+1!#`_"!+1!%@^7
+!+1!'0_$!+1!,0Z?!+1!,@^E!+1!,P[;!+1!,`^C!+1!-@\4!+1!.0\_!+1!3@\D!+1!3P_9!+1!;`^%
+!+1!<0^#!+1!<@^%!+1!<P^#!+1!B@]V!+1!B`]V!+1!F@]8!+1!G@_"!+1!GP_"!+1!I`^\!+1!K0\4
+!+1!MP^E!+1!S0_9!+1!S@_9!+1!SP_9!+1!S`_9!+1!U0\4!+1!X@^E!+1!XP^E!+1!X`^E!+1"'@Z?
+!+1"'PZ?!+1"'`Z?!+1"(0^E!+1"(@^E!+1"(P^E!+1"(`^E!+1")0^E!+1")@^E!+1")P^C!+1")`^C
+!+1"*0^C!+1"*@^C!+1"*P\4!+1"*`\4!+1"7P\D!+1"80\D!+1"8@_9!+1"8P_9!+1"8`_9!+1"90_9
+!+1"9@_9!+1"9P_9!+5!I`]N!+9!#0_?!+9!3@_C!+9"7P_C!+9"80_C!+=!#0_;!+=!.0_,!+A!$0^7
+!+A!)P\4!+A!.P^X!+A!<`^A!+A!=0^A!+A!?@^A!+A!?P^A!+A!D`^X!+A!M`^X!+A!N0^X!+A!N@^X
+!+A!NP^X!+A!N`^X!+A!O0^X!+A!Y`^A!+A""P\4!+A",0^X!+A",@^X!+A",P^X!+A";`^X!,%!#0^Z
+!,-!#0_,!,-!.0_*!,1!#0_,!,1!.0_*!,5!#0_,!,5!.0_*!,9!#0_,!,9!.0_*!,=!#0_,!,=!.0_*
+!,A!#0_,!,A!.0_*!,I!#0^G!,I!.0_=!,M!#0^G!,M!.0_=!,M!5P_C!,Q!#0^G!,Q!.0_=!,Q!5P_C
+!,U!#0^G!,U!.0_=!,U!5P_C!-)!.0^Z!--!#0_,!--!.0_(!-1!#0_,!-1!.0_(!-5!#0_,!-5!.0_(
+!-9!#0_,!-9!.0_(!-=!#0_,!-=!.0_(!-A!#0_A!-E!#0_A!-I!#0_A!-M!#0_A!-Y!#0^Z!.!!$0^7
+!.!!)P\4!.!!.P^X!.!!<`^A!.!!=0^A!.!!?@^A!.!!?P^A!.!!D`^X!.!!M`^X!.!!N0^X!.!!N@^X
+!.!!NP^X!.!!N`^X!.!!O0^X!.!!Y`^A!.!""P\4!.!",0^X!.!",@^X!.!",P^X!.!";`^X!.I!#0^Z
+!.M!#0^Z!.Q!#0^Z!/!!#0^V!/%!#0_,!/%!.0_(!0-!#0^V!01!#0^V!1=!#`_4!1=!3@_.!1=!E`_7
+!1=!G@_4!1=!GP_4!1="7P_.!1="80_.!1A!#@]8!1A!#`_"!1A!%@^7!1A!'0_$!1A!,0Z?!1A!,@^E
+!1A!,P[;!1A!,`^C!1A!-@\4!1A!.0\_!1A!3@\D!1A!3P_9!1A!;`^%!1A!<0^#!1A!<@^%!1A!<P^#
+!1A!B@]V!1A!B`]V!1A!F@]8!1A!G@_"!1A!GP_"!1A!I`^\!1A!K0\4!1A!MP^E!1A!S0_9!1A!S@_9
+!1A!SP_9!1A!S`_9!1A!U0\4!1A!X@^E!1A!XP^E!1A!X`^E!1A"'@Z?!1A"'PZ?!1A"'`Z?!1A"(0^E
+!1A"(@^E!1A"(P^E!1A"(`^E!1A")0^E!1A")@^E!1A")P^C!1A")`^C!1A"*0^C!1A"*@^C!1A"*P\4
+!1A"*`\4!1A"7P\D!1A"80\D!1A"8@_9!1A"8P_9!1A"8`_9!1A"90_9!1A"9@_9!1A"9P_9!1E!#@]8
+!1E!#`_"!1E!%@^7!1E!'0_$!1E!,0Z?!1E!,@^E!1E!,P[;!1E!,`^C!1E!-@\4!1E!.0\_!1E!3@\D
+!1E!3P_9!1E!;`^%!1E!<0^#!1E!<@^%!1E!<P^#!1E!B@]V!1E!B`]V!1E!F@]8!1E!G@_"!1E!GP_"
+!1E!I`^\!1E!K0\4!1E!MP^E!1E!S0_9!1E!S@_9!1E!SP_9!1E!S`_9!1E!U0\4!1E!X@^E!1E!XP^E
+!1E!X`^E!1E"'@Z?!1E"'PZ?!1E"'`Z?!1E"(0^E!1E"(@^E!1E"(P^E!1E"(`^E!1E")0^E!1E")@^E
+!1E")P^C!1E")`^C!1E"*0^C!1E"*@^C!1E"*P\4!1E"*`\4!1E"7P\D!1E"80\D!1E"8@_9!1E"8P_9
+!1E"8`_9!1E"90_9!1E"9@_9!1E"9P_9!2!!#0^Z!2%!#0^Z!2)!#0^Z!29!#0_?!29!3@_C!29"7P_C
+!2=!#0_?!2="7P_C!2="80_C!2A!#0_?!2A!3@_C!2A"7P_C!2A"80_C!2E!#`_"!2E!$0]X!2E!'@_;
+!2E!)PZ?!2E!.P[I!2E!/0]8!2E!/@]8!2E!/P]8!2E!00]:!2E!1P^G!2E!1`^G!2E!20]8!2E!2@]+
+!2E!2P]8!2E!2`]+!2E!30]R!2E!3@_C!2E!3P_2!2E!3`_2!2E!40_4!2E!4@^V!2E!4P_9!2E!4`^P
+!2E!8@]8!2E!<`^P!2E!=0^P!2E!?@^P!2E!?P^P!2E!D@_,!2E!DP_;!2E!D`[I!2E!E0]8!2E!F`^+
+!2E!G0_0!2E!G@_"!2E!GP_"!2E!G`^+!2E!H0_0!2E!J`]R!2E!K@_9!2E!K`^P!2E!L0_;!2E!L@_;
+!2E!M`[I!2E!N0[I!2E!N@[I!2E!NP[I!2E!N`[I!2E!O0[I!2E!O@]8!2E!OP]8!2E!O`]8!2E!P0]8
+!2E!P@]8!2E!QP^G!2E!Q`]8!2E!R0]8!2E!R@]8!2E!RP]8!2E!R`]8!2E!S0_2!2E!S@_2!2E!SP_2
+!2E!S`_2!2E!T0_;!2E!T@_;!2E!T`_9!2E!U@_;!2E!U`_;!2E!Y@]8!2E!Y`^P!2E!\0_;!2E!\@_;
+!2E!\P_;!2E""PZ?!2E"+P_;!2E",0[I!2E",@[I!2E",P[I!2E",`]8!2E"-0]8!2E"-@]8!2E"-P]8
+!2E"-`]8!2E".@]8!2E".P]8!2E".`]8!2E"/0]8!2E"/@]8!2E"/P]:!2E"/`]:!2E"00]:!2E"0@]:
+!2E"40^G!2E"4@^G!2E"4P^G!2E"50^G!2E"5@]8!2E"5P]8!2E"5`]8!2E"60]+!2E"6@]+!2E"6P]+
+!2E"6`]R!2E"70]R!2E"7@]R!2E"7P_C!2E"80_C!2E"8@_2!2E"8P_2!2E"8`_2!2E"90_2!2E"9@_2
+!2E"9P_2!2E"9`_4!2E":0_4!2E":@_4!2E":P_4!2E":`_9!2E";0_9!2E";@^P!2E";P^P!2E";`[I
+!2E"<0]8!2I!#`_"!2I!$0]X!2I!'@_;!2I!)PZ?!2I!.P[I!2I!/0]8!2I!/@]8!2I!/P]8!2I!00]:
+!2I!1P^G!2I!1`^G!2I!20]8!2I!2@]+!2I!2P]8!2I!2`]+!2I!30]R!2I!3@_C!2I!3P_2!2I!3`_2
+!2I!40_4!2I!4@^V!2I!4P_9!2I!4`^P!2I!8@]8!2I!<`^P!2I!=0^P!2I!?@^P!2I!?P^P!2I!D@_,
+!2I!DP_;!2I!D`[I!2I!E0]8!2I!F`^+!2I!G0_0!2I!G@_"!2I!GP_"!2I!G`^+!2I!H0_0!2I!J`]R
+!2I!K@_9!2I!K`^P!2I!L0_;!2I!L@_;!2I!M`[I!2I!N0[I!2I!N@[I!2I!NP[I!2I!N`[I!2I!O0[I
+!2I!O@]8!2I!OP]8!2I!O`]8!2I!P0]8!2I!P@]8!2I!QP^G!2I!Q`]8!2I!R0]8!2I!R@]8!2I!RP]8
+!2I!R`]8!2I!S0_2!2I!S@_2!2I!SP_2!2I!S`_2!2I!T0_;!2I!T@_;!2I!T`_9!2I!U@_;!2I!U`_;
+!2I!Y@]8!2I!Y`^P!2I!\0_;!2I!\@_;!2I!\P_;!2I""PZ?!2I"+P_;!2I",0[I!2I",@[I!2I",P[I
+!2I",`]8!2I"-0]8!2I"-@]8!2I"-P]8!2I"-`]8!2I".@]8!2I".P]8!2I".`]8!2I"/0]8!2I"/@]8
+!2I"/P]:!2I"/`]:!2I"00]:!2I"0@]:!2I"40^G!2I"4@^G!2I"4P^G!2I"50^G!2I"5@]8!2I"5P]8
+!2I"5`]8!2I"60]+!2I"6@]+!2I"6P]+!2I"6`]R!2I"70]R!2I"7@]R!2I"7P_C!2I"80_C!2I"8@_2
+!2I"8P_2!2I"8`_2!2I"90_2!2I"9@_2!2I"9P_2!2I"9`_4!2I":0_4!2I":@_4!2I":P_4!2I":`_9
+!2I";0_9!2I";@^P!2I";P^P!2I";`[I!2I"<0]8!2M!#`_"!2M!$0]X!2M!'@_;!2M!)PZ?!2M!.P[I
+!2M!/0]8!2M!/@]8!2M!/P]8!2M!00]:!2M!1P^G!2M!1`^G!2M!20]8!2M!2@]+!2M!2P]8!2M!2`]+
+!2M!30]R!2M!3@_C!2M!3P_2!2M!3`_2!2M!40_4!2M!4@^V!2M!4P_9!2M!4`^P!2M!8@]8!2M!<`^P
+!2M!=0^P!2M!?@^P!2M!?P^P!2M!D@_,!2M!DP_;!2M!D`[I!2M!E0]8!2M!F`^+!2M!G0_0!2M!G@_"
+!2M!GP_"!2M!G`^+!2M!H0_0!2M!J`]R!2M!K@_9!2M!K`^P!2M!L0_;!2M!L@_;!2M!M`[I!2M!N0[I
+!2M!N@[I!2M!NP[I!2M!N`[I!2M!O0[I!2M!O@]8!2M!OP]8!2M!O`]8!2M!P0]8!2M!P@]8!2M!QP^G
+!2M!Q`]8!2M!R0]8!2M!R@]8!2M!RP]8!2M!R`]8!2M!S0_2!2M!S@_2!2M!SP_2!2M!S`_2!2M!T0_;
+!2M!T@_;!2M!T`_9!2M!U@_;!2M!U`_;!2M!Y@]8!2M!Y`^P!2M!\0_;!2M!\@_;!2M!\P_;!2M""PZ?
+!2M"+P_;!2M",0[I!2M",@[I!2M",P[I!2M",`]8!2M"-0]8!2M"-@]8!2M"-P]8!2M"-`]8!2M".@]8
+!2M".P]8!2M".`]8!2M"/0]8!2M"/@]8!2M"/P]:!2M"/`]:!2M"00]:!2M"0@]:!2M"40^G!2M"4@^G
+!2M"4P^G!2M"50^G!2M"5@]8!2M"5P]8!2M"5`]8!2M"60]+!2M"6@]+!2M"6P]+!2M"6`]R!2M"70]R
+!2M"7@]R!2M"7P_C!2M"8@_2!2M"8P_2!2M"8`_2!2M"90_2!2M"9@_2!2M"9P_2!2M"9`_4!2M":0_4
+!2M":@_4!2M":P_4!2M":`_9!2M";0_9!2M";@^P!2M";P^P!2M";`[I!2M"<0]8!3)!)P^C!3)""P^C
+!3-!)P^C!3-""P^C!31!)P^C!31""P^C!35!)P^C!35""P^C!39!$0^7!39!)P\4!39!.P^X!39!<`^A
+!39!=0^A!39!?@^A!39!?P^A!39!D`^X!39!M`^X!39!N0^X!39!N@^X!39!NP^X!39!N`^X!39!O0^X
+!39!Y`^A!39""P\4!39",0^X!39",@^X!39",P^X!39";`^X!3=!$0^7!3=!)P\4!3=!.P^X!3=!<`^A
+!3=!=0^A!3=!?@^A!3=!?P^A!3=!D`^X!3=!M`^X!3=!N0^X!3=!N@^X!3=!NP^X!3=!N`^X!3=!O0^X
+!3=!Y`^A!3=""P\4!3=",0^X!3=",@^X!3=",P^X!3=";`^X!3M!#0^Z!3Q!#0_,!3Q!.0_*!3U!#0_,
+!3U!.0_*!3Y!#0_,!3Y!.0_*!45!#0^G!45!.0_=!49!#0^G!49!.0_=!4=!#0^G!4=!.0_=!4=!5P_C
+!4A!#0^G!4A!.0_=!4A!5P_C!4E!#0^G!4E!.0_=!4E!5P_C!4I!.0_$!4M!.0_$!4Q!.0_$!4U!.0_$
+!4Y!.0_"!4]!.0_"!59!F`_4!59!G`_4!5=!F`_4!5=!G`_4!5A!I`]N!5E!I`]N!5Q!.0^Z!5U!.0^Z
+!5Y!.0^Z!6!!.0^Z!6%!#0_,!6%!.0_(!6)!#0_,!6)!.0_(!6-!#0_,!6-!.0_(!61!#0^V!61!$0^7
+!61!.P^5!61!<`^1!61!=0^1!61!?@^1!61!?P^1!61!D`^5!61!M`^5!61!N0^5!61!N@^5!61!NP^5
+!61!N`^5!61!O0^5!61!Y`^1!61",0^5!61",@^5!61",P^5!61";`^5!65!#0^V!65!$0^7!65!.P^5
+!65!<`^1!65!=0^1!65!?@^1!65!?P^1!65!D`^5!65!M`^5!65!N0^5!65!N@^5!65!NP^5!65!N`^5
+!65!O0^5!65!Y`^1!65",0^5!65",@^5!65",P^5!65";`^5!69!#0^V!69!$0^7!69!.P^5!69!<`^1
+!69!=0^1!69!?@^1!69!?P^1!69!D`^5!69!M`^5!69!N0^5!69!N@^5!69!NP^5!69!N`^5!69!O0^5
+!69!Y`^1!69",0^5!69",@^5!69",P^5!69";`^5!6=!#0_;!6=!.0_,!6A!#0_;!6A!.0_,!6E!#0_;
+!6E!.0_,!6I!#0^X!6I!$0^P!6I!.P_"!6I!<`_,!6I!=0_,!6I!?@_,!6I!?P_,!6I!D`_"!6I!M`_"
+!6I!N0_"!6I!N@_"!6I!NP_"!6I!N`_"!6I!O0_"!6I!Y`_,!6I",0_"!6I",@_"!6I",P_"!6I";`_"
+!6Q!#0^X!6Q!$0^P!6Q!.P_"!6Q!<`_,!6Q!=0_,!6Q!?@_,!6Q!?P_,!6Q!D`_"!6Q!M`_"!6Q!N0_"
+!6Q!N@_"!6Q!NP_"!6Q!N`_"!6Q!O0_"!6Q!Y`_,!6Q",0_"!6Q",@_"!6Q",P_"!6Q";`_"!6U!#0_A
+!6Y!#0_A!6]!#0_A!7!!#0_A!7%!#0_A!7)!#0_A!7-!$0^9!7-!<`^T!7-!=0^T!7-!?@^T!7-!?P^T
+!7-!Y`^T!71!$0^9!71!<`^T!71!=0^T!71!?@^T!71!?P^T!71!Y`^T!75!$0^9!75!<`^T!75!=0^T
+!75!?@^T!75!?P^T!75!Y`^T!79!$0^9!79!<`^T!79!=0^T!79!?@^T!79!?P^T!79!Y`^T!7Q!#0_,
+!7Q!.0_(!!!!!!!=!69!!1!!!!!!!!"`!!!!!1!!!!!!!1!*!(]!!1!!!!!!!A!(!)A!!1!!!!!!!Q!=
+!)]!!1!!!!!!"!!2!+M!!1!!!!!!"1!.!,Q!!1!!!!!!"A!2!-E!!1!!!!!!"Q!H!.I!!1!!!!!!#!!3
+!1%!!1!!!!!!#1!3!1%!!1!!!!!!#Q!;!2-!!1!!!!!!$!!;!2-!!1!!!!!!$1#1!3U!!1!!!!!!$A!;
+!<U!!Q!""!E!!!$_!>=!!Q!""!E!!1!3!N5!!Q!""!E!!A!/!O=!!Q!""!E!!Q!Y!P5!!Q!""!E!"!!C
+!SU!!Q!""!E!"1!;!U]!!Q!""!E!"A!C!WE!!Q!""!E!"Q"/!YM!!Q!""!E!#!!E!^E!!Q!""!E!#1!E
+!^E!!Q!""!E!#Q!U!`U!!Q!""!E!$!!U!`U!!Q!""!E!$1%A"$%!!Q!""!E!$A!U"6&$<X"Z=GFH;(1A
++'-J)$)Q-4)A9HEA1H*J97YA3CYA1G^O;8.M98>T;XEA2%*")%&T>'FH<7&U;7-A+%&0262*+3!I98.U
+;7>N95"B=X2J:WVB>'FD,G.P<3EM)(>J>'AA5G6T:8*W:71.2G^O>#"/97VF)#*">72J<X>J:'5C186E
+;7^X;72F5G6H>7RB=D%O-$!T/U&0259\186E;7^X;72F,6*F:X6M98*">72J<X>J:'5A5G6H>7RB=F:F
+=H.J<WYA-3YQ-$.">72J<X>J:'5N5G6H>7RB=E&V:'FP>WFE:3"J=S"B)(2S972F<7&S;S"P:C""=X2J
+:WVB>'FD,E&T>'FH<7&U;7-A+%&0262*+7BU>(![,S^X>X=O98.U;7>N982J9SZD<WUP6'BJ=S"'<WZU
+)&.P:H2X98*F)'FT)'RJ9W6O=W6E)(6O:'6S)(2I:3"435QA4X"F<C"'<WZU)%RJ9W6O=W5M$6:F=H.J
+<WYA-3YR,C"5;'FT)'RJ9W6O=W5A;8-A98:B;7RB9GRF)(>J>'AA93"'16%A981[$7BU>(![,S^T9X*J
+=(2T,H.J<#ZP=G=P4U:-;(2U=$IP,X.D=GFQ>(-O=WFM,G^S:S^02EQ!1Q"P!(!!?1"S!'E!:Q"I!(1!
+)!!I!'-!+1!A!$)!-!!R!$)!)!"C!(E!)!"#!()!;1"B!'Y!)!"+!#Y!)!"#!']!<A"J!(-!<!"B!(=!
+=Q"L!(E!)!"%!%)!11!A!%%!=Q"U!'E!:Q"N!'%!>!"J!'-!)!!I!%%!4Q"&!&1!31!J!#!!+!"B!(-!
+>!"J!'=!<1"B!%!!91"T!(1!;1"H!'U!91"U!'E!9Q!O!'-!<Q"N!#E!,!!A!(=!;1"U!'A!)!"3!'5!
+=Q"F!()!>A"F!'1!$1"'!']!<A"U!#!!4A"B!'U!:1!A!#)!11"V!'1!;1"P!(=!;1"E!'5!)A""!(5!
+:!"J!']!>Q"J!'1!:1"3!'5!:Q"V!'Q!91"S!$%!,A!Q!$!!-Q!\!%%!4Q"&!%9!/Q""!(5!:!"J!']!
+>Q"J!'1!:1!N!&)!:1"H!(5!<!"B!()!11"V!'1!;1"P!(=!;1"E!'5!)!"3!'5!:Q"V!'Q!91"S!&9!
+:1"S!(-!;1"P!'Y!)!!R!#Y!-!!Q!$-!11"V!'1!;1"P!(=!;1"E!'5!,1"3!'5!:Q"V!'Q!91"S!%%!
+>1"E!'E!<Q"X!'E!:!"F!#!!;1"T!#!!91!A!(1!=A"B!'1!:1"N!'%!=A"L!#!!<Q"G!#!!11"T!(1!
+;1"H!'U!91"U!'E!9Q!O!%%!=Q"U!'E!:Q"N!'%!>!"J!'-!)!!I!%%!4Q"&!&1!31!J!'A!>!"U!(!!
+/A!P!#]!>Q"X!(=!,A"B!(-!>!"J!'=!<1"B!(1!;1"D!#Y!9Q"P!'U!,Q"5!'A!;1"T!#!!2A"P!'Y!
+>!!A!&-!<Q"G!(1!>Q"B!()!:1!A!'E!=Q!A!'Q!;1"D!'5!<A"T!'5!:!!A!(5!<A"E!'5!=A!A!(1!
+;!"F!#!!5Q"*!%Q!)!"0!(!!:1"O!#!!2A"P!'Y!>!!A!%Q!;1"D!'5!<A"T!'5!,!!.!&9!:1"S!(-!
+;1"P!'Y!)!!R!#Y!-1!O!#!!6!"I!'E!=Q!A!'Q!;1"D!'5!<A"T!'5!)!"J!(-!)!"B!(9!91"J!'Q!
+91"C!'Q!:1!A!(=!;1"U!'A!)!"B!#!!2A""!&%!)!"B!(1!/A!.!'A!>!"U!(!!/A!P!#]!=Q"D!()!
+;1"Q!(1!=Q!O!(-!;1"M!#Y!<Q"S!'=!,Q"0!%9!4!"I!(1!>!"Q!$I!,Q!P!(-!9Q"S!'E!=!"U!(-!
+,A"T!'E!<!!O!']!=A"H!#]!4Q"'!%Q!!!)!!!!!!!$`:A"G!!!!!!!!!!!!!!!!!!!!!!!!!!!"=1!!
+!1)!!A!$!!=!#!!*!!M!$!!.!!Y!%!!3!"-!&!!6!"9!&Q!9!"E!'A!<!"Q!)!!C!#1!*1!G!#=!+!!J
+!#I!+Q!M!#U!,A!P!$!!-1!S!$-!.!!V!$9!.Q!Y!$E!/A!\!$Q!01!_!$]!1!"%!%5!2A"(!%A!31"+
+!%M!4!".!%Y!4Q"1!&%!5A"4!&1!61"7!&=!7!":!&I!7Q"=!&U!8A"@!'!!AA#%!)5!BA#*!*%!FA#8
+!*U!HA#B!+9!O!%$!-)!W!$B!.Y!Y!$>!.]!WQ%%!.E!NA#X!,1!N1$%!-5!1Q#.!)Y!AQ#4!+1!BQ$=
+!"%!$Q!?!"U!IQ#C!01!^1$R!09!]Q$S!!5!"A!+!"]!)1""!%)!91!D!*!!I!#R!,!!C!#+!)M!D!#9
+!+E!KA#S!,-!PA#`!,Q!RA$8!/Y!L!#H!15!YA$D!/1!Z1$L!/Q!ZA$H!')!9Q"E!'5!:A"H!'A!;1"K
+!'M!<!"N!'Y!<Q"Q!(%!=A"T!(1!>1"W!(=!?!"Z!(I!?Q"]!(U!@A"`!)!!A1#N!+Y!LQ#[!,M!RQ$)
+!-E!SA$,!-Q!T1$/!-]!U!$2!.-!V!$6!.9![1$K!/U!KQ$!!-%""A%(!1A"#1#^!1I"#Q%-!1U!`1%/
+!1]!`Q%1!2%"%A%4!21"&1%7!2=!_!%9!2E"'A%<!2Q"(1%?!2]")!%B!3)")Q%E!35"*A%H!3A"+1%K
+!3M",!%N!3Y",Q%Q!4%"-A%T!0M".!%V!49".Q%Y!4E"/A%\!4Q"01%_!4]"1!&"!5)"1Q&%!55"2A&(
+!5A"31$_!5I"3Q%!!5Q"41&/!5]"5!&2!6)"5Q$Z!61"61&7!6="7!&:!6I"7Q&=!6U"8A&@!7!"91&C
+!7-":!&F!79":Q&I!7E";A&L!7Q"<1&O!7]"=!$]!8%"=A&T!81">1&W!8="?!&Z!8I"?Q&]!8U"@A&`
+!9!"A1'#!9-!]!$I!/]!"!5O<H6M<!2&>8*P"GVB9X*P<AZQ:8*J<W2D:7ZU:8*F:!>V<GEQ-T)W"X6O
+;4!T-4)(>7ZJ-$-R.1>V<GEQ-%&%#'2P>'RF=X.K"U&N97.S<WY'17*S:8:F"U&P:W^O:7M,1W.J=G.V
+<7:M:8A+1W2P>'&D9W6O>!:%9W&S<WY'2'.S<W&U"U6N97.S<WY'27*S:8:F#E6E<X2B9W.F<H1(27^H
+<WZF;Q:&9W&S<WY,2W.J=G.V<7:M:8A+2W2P>'&D9W6O>!R(9W^N<7&B9W.F<H1,3'.J=G.V<7:M:8A%
+3'*B=A:*>'FM:'5(37VB9X*P<A:*9H*F>G5(37^H<WZF;QJ*:'^U97.D:7ZU!EF+#UJD;8*D>7VG<'6Y
+$%ND<WVN97&D9W6O>!:-97.V>'5-4'.P<7VB97.D:7ZU"%RE<X1'4'.B=G^O"EZB9X6U:1R/9W^N<7&B
+9W.F<H1'4G.B=G^O!U6O:Q>0<7&D=G^O"E^C=G6W:1V0;(6O:W&S>7VM986U"F*B9X6U:1R39W^N<7&B
+9W.F<H1'5G.B=G^O"F.B9X6U:1N49WFS9X6N:GRF?!R59W^N<7&B9W.F<H1'6'.B=G^O"&2C98)'682J
+<'2F"V6N97.S<WY'67*S:8:F"66S;7ZH$66I>7ZH98*V<7RB>81(67^H<WZF;QN89WFS9X6N:GRF?!:8
+:X*B>G5'6W&D>82F#6>E;76S:8.J=QN:9WFS9X6N:GRF?!:::X*B>G5'7G&D>82F#FJE<X2B9W.F<H1(
+156B9X6U:1N0=WRB=WBB9X6U:1>B<7&D=G^O"G&C=G6W:1>B<W>P<G6L#W.D;8*D>7VG<'6Y#G.E<X2B
+9W.F<H1':'.B=G^O"G2D=G^B>!>F<7&D=G^O"G6C=G6W:1JF:'^U97.D:7ZU"W6P:W^O:7M':7.B=G^O
+#W>D;8*D>7VG<'6Y#G>E<X2B9W.F<H1-:W.P<7VB97.D:7ZU#WBD;8*D>7VG<'6Y"'BC98)';82J<'2F
+"WFN97.S<WY';7*S:8:F"WFP:W^O:7M#;7I,;G.J=G.V<7:M:8A-;W.P<7VB97.D:7ZU$'NH=G6F<GRB
+<G2J9Q:M97.V>'5-<'.P<7VB97.D:7ZU#GRE<X2B9W.F<H1'<'.B=G^O"GZB9X6U:1RO9W^N<7&B9W.F
+<H1'<G.B=G^O#WZB='^T>(*P='BF!W6O:Q>P<7&D=G^O"G^C=G6W:1VP;(6O:W&S>7VM986U"H*B9X6U
+:1RS9W^N<7&B9W.F<H1'=G.B=G^O"H.B9X6U:1NT9WFS9X6N:GRF?!RU9W^N<7&B9W.F<H1'>'.B=G^O
+"(2C98)'>82J<'2F"X6N97.S<WY'>7*S:8:F"86S;7ZH$86I>7ZH98*V<7RB>81(>7^H<WZF;QNX9WFS
+9X6N:GRF?!:X:X*B>G5'>W&D>82F#8>E;76S:8.J=QNZ9WFS9X6N:GRF?!:Z:X*B>G5'?G&D>82F#HJE
+<X2B9W.F<H1(976B9X6U:1NP=WRB=WBB9X6U:1!!!!-!#!!#!"!!!@``!!-!!1!!!!I!(A!M!!&M982O
+!!A!"!!!!!$``Q!"!!!!!7NF=GY!#!!!!!%!!!!"!!1!!A!!!!-!$#;'3QQ!!6IQ!!1!!!%:!DQ#4A*9
+!GI#M!+_!MA#UA,Y!S)$+!-S!UQ$5A/%!\9$`!1O"&1%7A2I"+)%R!4W"21&6A6="79&=!7+"?1'3A:5
+"FY'E!;W"OA(!A>!"YY(H!A/#&!)JAD5#0)*%!F'#7Q*EAGI#<)*W!HW#AQ+*AIM#D)+5!K;#L1+YAM)
+#SY,2!NW#[Q,XAPY$!I-(!R7$'1-BASE$,)-R!U+$4Q.9AVI$89.H!WK$>!/$AZ-$F9/F!\3$OA0$A]5
+$TI04!^7$W!0=A_%$YI0F!`[%%11AB#Y%/91^"%3%4121B&1%8)2E"';%=Q2WB)!%C934"*S%JA3PB,5
+%PI4)".'%WQ4=B.Y%XY4B"/S%^A4`B1E&%I5="3+&+15PB49&/95^"5G&4169B6Q&9Y6H"7[&>A6YB8M
+&@97!"9S&G17FB;E&L)7Q"<S&RA8(B=M&TI83">K&YQ8LB@1'!)9."B3'(!9DBCM'-I9U"D7'.Q9YBDM
+'09:!"E+'21:(BEI'5):H"I#'GA;=BJ]'I9;E"L#'P1<*BN!'VI<>"OS'`!=,BR](-I>'"UG(41>1BV1
+(6Y><"WO(@!?-BZU(K)?U"\O(QQ@0B^E(YI@M"`'(^Q@]C!))")A/#"?))1AKC$1)/9A`#%3)3AB1C&=
+)7)B;#&O)81B?C'9)<9C!#*+)HACJC,5)Q)D+#./)X1DJC09*!IE1#2W*+QEXC51*3IF2#6?*8AFEC7M
+*<YFU#8C*@1G!C91*D)G6!!%!'T`^A"O``9!B@`V!)@`^1!#!!\`]A!5``1!"!"M`_5!<P`F!)8`Z1#(
+`_5!%1!(`]A!$@_\!!\`Y1!0`_1!%0`F!"(`XA!3`_9!%``#!"4`[Q!6`]9!&P`-!"L`Y!!J`\Y!.``N
+!%,`VQ"1`]Q!6``O!!-!#0`)!$8`X1"3`^Q!!A!/`_E!&0`L!!)!$P`A!"4`YA!*!!T_Q1!.`^=!$``N
+!"0`YA!6`^1!&P`U!#H`W1"#`^!!2@`#!!I!#0_\!!T`VA!/`_]!&0`P!$4`VQ!V`^5!5P`5!'``\A"Q
+`_Y!H@`<!!%!#0`D!!)!#0`B!$4`\A!'!!D`S!!-`_I!.0`K!$8`ZQ"3`_=!H@`N!!%!#0`D!!Q!#0`1
+!!T`]A!/``-!&0`W!"<`^!!U``!!.@`O!&,`\A"U``-!B@`V!)@`^1#>``5!$!!)`]Q!$0`U!!\`ZQ!5
+`_=!&P`Q!$4`Y!!V`_E!5P`J!(4`[A#&`_M!B``L!*X`^A!2!!D`WA!+`_!!$0_3!!X`\!!0`_]!%``T
+!"8`Z!!8``!!+@`L!&4`Z!"P`[Q!=0_M!)<`U1#:`^=!GP`8!*X`G!#D`^A!$!!)`]9!$0`P!!\`[A!5
+`_Q!&P`W!$4`V!!V`_-!5P`D!(4`^1#&``)!B``S!*X`]1!*!!D`QA!-`_%!$P`W!$4`YA!V`^Y!5P`?
+!'``^A"Q``9!H@`E!!%!$P`V!!-!#0`>!$4`^!"&``M!$A!)`]I!#@`N!!T`]!!/`_U!%@`W!"4`\A!7
+``5!'0`L!$4`V1!V`_A!5P`I!'P`^Q"N``=!F@`P!!A!#0`L!!X`^!!J`_M!1P`Z!%8`_A#4`_I!G@`D
+!*L`YQ!-!!D`P!!-`^5!$P`P!"4`]A!9`_]!.0`7!$8`VQ"&``M!5P`7!'``\1"Q`_U!F@`O!!=!#0`K
+!#H`]!"#``E!2@`[!*0`]Q#:`_]!GP`P!"!!!``O!!D`ZA!-`\%!&@`W!#H`^Q"#`_5!2@`:!'``Q!"Q
+`]!!D@`U!*@`^!#9`_U!G@`U!*L`^!#<``1!H0`N!!%!#0`?!!)!#0`A!%8`_Q!#!!D`Y!"&``M!"A!)
+`^A!$0`D!%,`_Q"&``A!<``Y!($`_!!7!!0`^1!'`_Y!#@`F!!Q!"1!.`^Q!$A!,!"0`[A!5!!U!&@`T
+!"A!#!!J`^-!.!!'!$5!#Q"3!!I!;``U!'X`^!#4`]Q!F1!-!*@`\1#:`]M!GP`,!*P`\1!:!!0`[Q!)
+`_Q!#@_/!!X`]A!/`_)!%@_N!"4`\!!7`_A!'0`$!#H`[A!U`Y)!.``\!'P`J!"M`[-!<@_E!'\`IQ#&
+`ZU!B`_>!*0`YQ#6`YY!F``U!*H`QA#;`])!G``U!+0`PQ!#!!D`Y!"&``M!!A!)`_!!2@`\!!Q!#0__
+!!T`W!!/``%!&0`W!"D`]A!U`^E!.@`:!%8`_Q"3`^A!<``P!($`\Q#6`_]!#1!$`_Y!#0`!!!T`P1!U
+`_I!.@`>!%8`_Q"3`^Q!<``*!($`S1!-!!D`VQ!-`^A!$P`R!"4`^A!9``)!.0`:!$8`W1"&``M!5P`9
+!'``\Q"Q`_]!F@`P!!9!!``V!!D`[!!6``5!.0`N!*@`\A#<`_Y!$Q!$``9!#0`1!!H`]!!-`_]!$P`T
+!"<`^A!U`_]!.@`Q!&,`]!"L`_Y!<0`R!'X`\A"O``%!B@`W!)@`^A!4!!0`[A!)`_I!$0_?!!X`^!!0
+``9!&@`O!#H`\!"#`\5!2@_)!'``O1"Q`\E!D@`(!*0`Z1#8`[=!G0`*!*H`QA#;`])!G`_H!*T`S1!$
+!!D`X!!-``-!2@`\!"Q!!``F!!<`\1!)``-!$0_;!!X`[A!/!"-!%``U!"1!&A!6`_1!'!!1!#H`YA!U
+!!Y!.1!3!%,`R!"&`\I!5A!3!&@`^Q"P`\A!=0_Y!)X`W!#4`_-!F1!5!*@`SA#9`^]!G@`<!*L`WQ#<
+`]I!H0`@!"!!#0`D!!T`W1!0``9!&@`Q!#H`^1!X``M!1P`M!%8`[1"8``I!<``E!($`Z!#.``)!F``O
+!*H`]Q#;``-!G``O!"5!!``W!!<`]!!*`_I!$@`B!!Y!#A!4`_Y!&!!-!"8`^1!9!!=!+@`<!$1!"1!V
+!!E!5A!*!'P`^A"N``9!E``3!*5!#Q#8`_M!G@`1!*L`U!#<`_M!#Q!$`_]!#0`@!!T`L1!0``9!&@`W
+!%,`_!"&`_]!<`_S!($`MA#8``%!G``R!!=!#0`K!!X`]A!J``!!1P`\!*0`[1#:`_)!GP`C!!=!"``>
+!!X`V1!4`^Y!&@`D!"<`[1!J`^E!50`C!!U!$@`8!!\`X1!2`\1!%``B!"4`[Q!6`_]!&P`A!#H`W!!X
+`_U!<0_S!'\`MA#&`[U!B`_N!!E!#0`(!!T`]Q!9`_!!.0`'!$8`[!"3`_E!B@`X!)@`^Q#6`_!!#1!)
+`]=!$0`S!"D`XQ!U`]5!.@`J!&,`[1#&``9!B``W!*8`XQ!&!!D`X1!U`^Q!F@`K!*@`[A#<`_I!!A!)
+`_U!$0`N!!E!#0_V!!T`UQ!9`_I!.0`0!$8`V!"3`^)!<``6!($`V1#6`_A!"Q!$``!!$0_N!%8`_A"P
+`[I!=0_K!*@`VA#<`^9!"1!9`^U!.0`$!)8`^1#(``5!F@`?!!9!#0`9!"D`WQ!U`])!B@`S!)@`]A#6
+`^M!!1!)`_Y!!1!)`_Y!"Q!)`_]!.0`L!*8`^!#8`]M!G@`=!*L`X!#<`]M!%A!$``-!#0`M!!H`X1!9
+`_9!.0`I!'P`\1"M`_U!<@`N!'\`\1#&`_U!B``N!*0`\A#6`_Y!F``L!*H`[1#;`_E!G``L!+0`G1!'
+!!D`W!!9`^U!.0`$!)8`^1#(``5!F@`?!!M!#0`9!!H`^!!9`^-!.0__!'P`^Q"M``5!<@`X!'\`^1#&
+`_Y!B``O!*8`W!!*!!D`RQ!-``)!'0`@!$4`R1!V`_E!5P`J!)8`^A#(``9!F@`@!!E!#0`(!!T`]A!9
+`^]!.0`&!$8`[1"3`_E!B@`W!)@`^A#6`^]!"1!9`^U!.0`$!)8`^1#(``5!F@`?!!Q!!``Q!!D`P!!-
+`[U!.0`H!$8`WQ"&``I!5P`<!'``KA"Q`[I!F@`S!*@`VA#<`^9!$1!)`]Y!#@`N!"D`Y1!U`]=!.@`R
+!&,`]1"M``A!<P`Y!)8`^!#(``1!F@`:!*H`_!#;``A!$!!$``!!#0_^!!T`O1!U`_=!.@`>!%8`_A"3
+`^U!<``(!($`RQ#6``!!F``8!*P`VQ!'!!D`U1!9``)!.0`8!$8`^!"3``1!F@`I!!1!!``K!!T`N!"P
+`\Y!=0__!!1!!``K!!T`LA"P`\M!=0_\!!Y!!``W!!D`]A!-!!5!.0`B!$5!#1!X``A!5A!*!']!"A"Q
+!!9!F@`O!*@`T1#:`^U!GP`>!*P`T1!$!"D`]1!U`^9!F@`I!!A!#0`?!"D`^1!U`^E!F@`K!*@`[!#:
+``9!GP`W!*P`[!!(!!@`X!!.`^1!%``?!"8`YQ!7`_E!+@`9!&$`Y1!$!!D`T1!V`_)!5P`B!!1!$P`?
+!"(`Z!!5`]Y!&P`@!"%!!``W!!D`TQ!*`^I!'0`+!"L`_Q!U`\E!.@`R!&,`]A"L`^-!<0`4!'X`UQ"O
+`^-!B@`4!)@`UQ#6`^!!G@`X!*L`^Q!-!!D`PA!-`^A!$P`R!"4`^A!9``)!.0`:!$8`W1"&``M!5P`9
+!'``\Q"Q`_]!F@`P!!E!#0`(!!T`]A!9`^]!.0`&!$8`[1"3`_E!B@`W!)@`^A#6`^]!!1!.``%!!Q"&
+``%!<`_0!($`DQ!*!!0`]Q!-`[=!1P`W!%8`[Q"P`YI!=0_+!)X`]Q#8`_-!G``D!!-!2@`R!'``DQ"Q
+`Y]!#1!$``-!$0_H!%,`^A"&`_M!<`_+!($`CA#.``-!F``D!*P`YQ!0!!X`\A!/`_!!%@__!"0`^1!5
+`_M!&P`L!#H`\Q"L`ZM!<0_:!'X`GQ"O`ZE!B@_4!)@`EQ#:`\Q!GP_]!!]!$@`O!!\`Y!!2`\Y!%``V
+!"4`[Q!7`_M!+@`P!'P`GQ"M`ZE!<@_<!'\`G1#&`Z-!B`_4!*H`P!#;`\Q!!A!0``%!&@`V!!]!$@`O
+!!\`Y!!2`\Y!%``V!"4`[Q!7`_M!+@`P!'P`GQ"M`ZE!<@_<!'\`G1#&`Z-!B`_4!*H`P!#;`\Q!$Q!.
+`_Y!$P`A!"(`PA!4``5!&0`L!"<`[Q!J`_]!;`_<!'T`G1"N`ZM!<P_:!)8`EQ#(`Z-!G@_]!*L`P!!&
+!"L`SQ!J`]%!.``!!%,`T1"8`]U!#1!$``5!$0_N!!``]Q!6``-!2@`V!'``EQ"Q`Z-!F``O!*P`\A!"
+!!\`^A!*!!0`^1!-`[U!$``T!"8`]Q"&``5!<`_4!($`EQ#8`_Y!G``O!!1!<0`V!'\`^1#&`_Y!B``O
+!!)!$P`A!"4`YA!#!!\`Y!!5`_)!"!"M``5!<P`V!)8`\A#(`_Y!"!!.`_E!$``N!"0`]!!6`_)!!1!)
+`_Y!!A!/`_!!&0`C!"E!!``L!!D`\!!*`YY!$@`S!!\`YA!2`[U!&0`M!"<`[!!9`]-!+@`K!$4`AA!X
+``M!;`_E!'T`IQ"N`[1!<P_D!)8`H1#(`ZU!E``D!*8`DA#8``1!G@`#!*L`QA#<``1!I`_`!")!!``T
+!!D`\!!*`^U!'0`G!$4`[!"L`_U!<0`N!'X`\1"O`_U!B@`N!)@`\1#4`_Y!F@`O!*@`[Q#:`_E!GP`J
+!*P`[Q#D`ZE!$Q!$``9!#0`1!!H`]!!-`_]!$P`T!"<`^A!U`_]!.@`Q!&,`]!"L`_Y!<0`R!'X`\A"O
+``%!B@`W!)@`^A!.!!D`TA!*`_U!'0`B!$4`RQ!V``%!5P`R!'T`_!"O``A!B@`U!)@`^!#6`^E!G@`Y
+!*L`_!!,!!0`\Q!)`^]!$0_N!!``^A!6``9!1P`Y!%8`\Q"P`\)!=0_S!*@`]1#<``%!!Q!9``%!.0`7
+!*8`[!!(!!D`[A!.``)!+@`Q!%,`_Q#4`_E!G@`C!*L`YA!)!!D`XA!9``5!.0`:!*8`[A#8`_A!G@`W
+!*L`^A#<`_A!!Q!)`^U!.0`U!%8`_Q!$!!D`X1!U``1!2@`\!!A!#0`L!!X`^!!J`_M!1P`Z!%8`_A#4
+`_I!G@`D!*L`YQ!(!!D`[A!J``!!1P`Z!%8`_A#4``-!G@`P!*L`\Q!#!!D`Y!"&``M!$!!)`\Y!$0`9
+!!\`]1!5``9!'0`S!$4`W1!V`^E!2@`\!&,`W!"P`_]!=0`P!*8`\Q!$!!D`X!!-``-!2@`\!!E!#0`(
+!!T`]Q!9`_!!.0`'!$8`[!"3`_E!B@`X!)@`^Q#6`_!!#1!)`]=!$0`T!"D`Y!!U`]9!.@`I!&,`[1#&
+``=!B``X!*8`Y!!*!!D`RQ!-``-!'0`A!$4`RA!V`_A!5P`J!)8`^Q#(``=!F@`A!!E!#0`(!!T`]Q!9
+`_!!.0`'!$8`[!"3`_E!B@`X!)@`^Q#6`_!!#1!)`]=!$0`T!"D`Y!!U`]9!.@`I!&,`[1#&``=!B``X
+!*8`Y!!*!!D`RQ!-``-!'0`A!$4`RA!V`_A!5P`J!)8`^Q#(``=!F@`A!!5!#0`>!$4`X!#6`_I!F``K
+!*P`[A!*!!D`N1!-`^-!'0`K!$4`TQ!V`^1!5P`3!'``V1"Q`^5!F@`I!!E!#0_V!!T`UQ!9`_I!.0`0
+!$8`V!"3`^)!<``6!($`V1#6`_A!#1!)`\5!$0`4!"D`[A!U`]]!.@`5!&,`UA"P`^5!=0`6!*8`[!!*
+!!D`N1!-`^-!'0`K!$4`TQ!V`^1!5P`3!'``V1"Q`^5!F@`I!!%!#0`O!!%!#0`O!!%!#0`O!!%!#0`O
+!!M!#0`9!!H`^!!9`^-!.0__!'P`^Q"M``5!<@`X!'\`^1#&`_Y!B``O!*8`W!!*!!D`RQ!-``)!'0`@
+!$4`R1!V`_E!5P`J!)8`^A#(``9!F@`@!!E!#0`(!!T`]A!9`^]!.0`&!$8`[1"3`_E!B@`W!)@`^A#6
+`^]!#1!)`]=!$0`S!"D`XQ!U`]5!.@`J!&,`[1#&``9!B``W!*8`XQ!*!!D`RQ!-``)!'0`@!$4`R1!V
+`_E!5P`J!)8`^A#(``9!F@`@!!E!#0`(!!T`]A!9`^]!.0`&!$8`[1"3`_E!B@`W!)@`^A#6`^]!"A!)
+`^%!'0`S!$4`VQ!V``1!5P`U!*8`[!!'!!D`U1!9``)!.0`8!$8`^!"3``1!F@`I!!9!#0`2!"D`]A!U
+`^=!.@`U!&,`^!#6`_A!"A!)`^%!'0`S!$4`VQ!V``1!5P`U!*8`[!!$!!D`X1!U``1!2@`\!!-!#0`>
+!$4`^!"&``M!$!!)`\Y!$0`9!!\`]1!5``9!'0`S!$4`W1!V`^E!2@`\!&,`W!"P`_]!=0`P!*8`\Q!$
+!"D`]1!U`^9!F@`I!!M!!``P!!D`XQ!-`[U!$``W!"8`^A"#``A!2@`P!'``MA"Q`\)!F``R!*P`]1!$
+!!D`X1!U``1!2@`\!!=!#0`K!#H`]!"#``E!2@`[!*0`]Q#:`_]!GP`P!!-!#0`>!$4`^!"&``M!"Q!)
+`_I!+@`Q!%,`_1"&``I!E``T!*H`\Q#;`_]!"Q!)`_I!+@`Q!%,`_1"&``I!E``T!*H`\Q#;`_]!!A!)
+`_!!2@`\!!)!#0`A!%8`_Q!#!!D`Y!"&``M!!A!)`_!!2@`\!!Q!#0__!!T`W!!/``%!&0`W!"D`]A!U
+`^E!.@`:!%8`_Q"3`^A!<``P!($`\Q#6`_]!$!!)`\Y!$0`9!!\`]1!5``9!'0`S!$4`W1!V`^E!2@`\
+!&,`W!"P`_]!=0`P!*8`\Q!-!!D`PA!-`^A!$P`R!"4`^A!9``)!.0`:!$8`W1"&``M!5P`9!'``\Q"Q
+`_]!F@`P!!-!#0`=!!T`]Q"&``M!!Q!)`^Q!$0`T!%8`_Q!$!!D`X!!-``-!2@`\!!Q!#0_]!!T`V1!/
+`_]!&0`S!"D`\Q!U`^9!.@`8!%8`_Q"3`^9!<``N!($`\1#6`_Y!#1!)`]=!$0`S!"D`XQ!U`]5!.@`J
+!&,`[1#&``9!B``W!*8`XQ!"!!D`\A!$!!D`X1!U``1!2@`\!!-!#0`>!$4`^!"&``M!!Q!)`^U!.0`U
+!%8`_Q!)!!D`[Q!.``1!+@`L!%,`_1"&``I!E``K!*H`YQ#;`_-!#!!)`_M!$@`U!#H`[Q"#``E!2@`[
+!*0`[A#:`_-!GP`D!!A!#0`L!!X`^!!J`_M!1P`Z!%8`_A#4`_I!G@`D!*L`YQ!)!!D`[Q!.``1!+@`L
+!%,`_1"&``I!E``K!*H`YQ#;`_-!$!!)`\Q!$0`6!!\`\Q!5``)!'0`P!$4`VA!V`^=!2@`\!&,`VA"P
+`_U!=0`N!*8`\A!-!!D`P!!-`^5!$P`P!"4`]A!9`_]!.0`7!$8`VQ"&``M!5P`7!'``\1"Q`_U!F@`O
+!!=!#0`K!#H`]!"#``E!2@`[!*0`]Q#:`_]!GP`P!!=!#0`K!#H`]!"#``E!2@`[!*0`]Q#:`_]!GP`P
+!!=!#0`K!#H`]!"#``E!2@`[!*0`]Q#:`_]!GP`P!!=!#0`K!#H`]!"#``E!2@`[!*0`]Q#:`_]!GP`P
+!!=!#0`K!#H`]!"#``E!2@`[!*0`]Q#:`_]!GP`P!!%!#0`?!!%!#0`?!!%!#0`?!!%!#0`?!!)!#0`A
+!%8`_Q!#!!D`Y!"&``M!!A!)`_!!2@`\!!)!#0`A!%8`_Q!#!!D`Y!"&``M!!A!)`_!!2@`\!!)!#0`A
+!%8`_Q!'!!D`W!!-`_-!1P`\!%8`_!"P``A!=0`Y!"9!!``V!!<`\A!*`_5!$!!&!!X`X!!/!!M!%``K
+!"1!$1!6``-!'!!)!#H`UQ!U!!9!.1!,!&)!#A"L``1!<@`U!*0`T!#6!!Q!F``N!*H`SQ#;`]M!G``N
+!"E!!``L!!D`\!!*`YY!$@`S!!\`YA!2`[U!&0`M!"<`[!!9`]-!+@`K!$4`AA!X``M!;`_E!'T`IQ"N
+`[1!<P_D!)8`H1#(`ZU!E``D!*8`DA#8``1!G@`#!*L`QA#<``1!I`_`!"E!!``L!!D`\!!*`YY!$@`S
+!!\`YA!2`[U!&0`M!"<`[!!9`]-!+@`K!$4`AA!X``M!;`_E!'T`IQ"N`[1!<P_D!)8`H1#(`ZU!E``D
+!*8`DA#8``1!G@`#!*L`QA#<``1!I`_`!!)!#0`A!%8`_Q!#!!D`Y!"&``M!!A!)`_!!2@`\!!)!#0`A
+!%8`_Q!-!!D`PA!-`^A!$P`R!"4`^A!9``)!.0`:!$8`W1"&``M!5P`9!'``\Q"Q`_]!F@`P!!Q!#0__
+!!T`W!!/``%!&0`W!"D`]A!U`^E!.@`:!%8`_Q"3`^A!<``P!($`\Q#6`_]!$!!)`\Y!$0`9!!\`]1!5
+``9!'0`S!$4`W1!V`^E!2@`\!&,`W!"P`_]!=0`P!*8`\Q!'!!0`^1!)`_A!&@`V!$4`\1#8`_Y!G``O
+!!9!!``V!!D`[!!6``5!.0`N!*@`\A#<`_Y!"A!$``5!#0`I!"8`^1!U`_U!F``O!*P`\A!0!!0`^A!)
+`^!!#@`Q!!T`\Q!/``-!&P`W!$4`\Q!V``!!5P`Q!'P`\A"M``%!<@`O!'\`]1#&``9!B``W!!]!!``W
+!!D`U!!*``!!$0`P!!\`]Q!7``9!.0`P!$8`]!"3``!!;``O!'T`]1"N`_Y!<P`R!)8`^A#(``9!$Q!$
+``9!#0`1!!H`]!!-`_]!$P`T!"<`^A!U`_]!.@`Q!&,`]!"L`_Y!<0`R!'X`\A"O``%!B@`W!)@`^A!4
+!!0`[A!)`_I!$0_?!!X`^!!0``9!&@`O!#H`\!"#`\5!2@_)!'``O1"Q`\E!D@`(!*0`Z1#8`[=!G0`*
+!*H`QA#;`])!G`_H!*T`S1!4!!0`[A!)`_I!$0_?!!X`^!!0``9!&@`O!#H`\!"#`\5!2@_)!'``O1"Q
+`\E!D@`(!*0`Z1#8`[=!G0`*!*H`QA#;`])!G`_H!*T`S1!4!!0`[A!)`_I!$0_?!!X`^!!0``9!&@`O
+!#H`\!"#`\5!2@_)!'``O1"Q`\E!D@`(!*0`Z1#8`[=!G0`*!*H`QA#;`])!G`_H!*T`S1!$!!D`X!!-
+``-!2@`\!!-!#0`=!!T`]Q"&``M!!Q!)`^Q!$0`T!%8`_Q!$!!D`X!!-``-!2@`\!!-!#0`=!!T`]Q"&
+``M!!Q!)`^Q!$0`T!%8`_Q!1!!D`YQ!-`^E!$``W!"8`]!!J``5!.``\!%,`\!"&`_E!6``[!'``Z!"Q
+`_1!D@`S!*@`\A#:``-!GP`T!*P`\A!1!!D`YQ!-`^E!$``W!"8`]!!J``5!.``\!%,`\!"&`_E!6``[
+!'``Z!"Q`_1!D@`S!*@`\A#:``-!GP`T!*P`\A!1!!D`YQ!-`^E!$``W!"8`]!!J``5!.``\!%,`\!"&
+`_E!6``[!'``Z!"Q`_1!D@`S!*@`\A#:``-!GP`T!*P`\A!1!!D`YQ!-`^E!$``W!"8`]!!J``5!.``\
+!%,`\!"&`_E!6``[!'``Z!"Q`_1!D@`S!*@`\A#:``-!GP`T!*P`\A!,!!0`\Q!)`^]!$0_N!!``^A!6
+``9!1P`Y!%8`\Q"P`\)!=0_S!*@`]1#<``%!#Q!$`_]!#0`@!!T`L1!0``9!&@`W!%,`_!"&`_]!<`_S
+!($`MA#8``%!G``R!!=!#0`K!!X`]A!J``!!1P`\!*0`[1#:`_)!GP`C!!=!#0`K!!X`]A!J``!!1P`\
+!*0`[1#:`_)!GP`C!!Q!#0__!!T`W!!/``%!&0`W!"D`]A!U`^E!.@`:!%8`_Q"3`^A!<``P!($`\Q#6
+`_]!#1!)`]=!$0`T!"D`Y!!U`]9!.@`I!&,`[1#&``=!B``X!*8`Y!!*!!D`RQ!-``-!'0`A!$4`RA!V
+`_A!5P`J!)8`^Q#(``=!F@`A!!E!#0`(!!T`]Q!9`_!!.0`'!$8`[!"3`_E!B@`X!)@`^Q#6`_!!"1!)
+`^U!.0`=!*8`[A#8`_I!G``K!!5!#0`>!$4`X!#6`_I!F``K!*P`[A!&!!D`X1!U`^Q!F@`K!*@`[A#<
+`_I!"1!)`^U!.0`=!*8`[A#8`_I!G``K!!)!#0`N!!T`\1!*!!D`N1!-`^-!'0`K!$4`TQ!V`^1!5P`3
+!'``V1"Q`^5!F@`I!!E!#0_V!!T`UQ!9`_I!.0`0!$8`V!"3`^)!<``6!($`V1#6`_A!#1!)`\5!$0`4
+!"D`[A!U`]]!.@`5!&,`UA"P`^5!=0`6!*8`[!!*!!D`N1!-`^-!'0`K!$4`TQ!V`^1!5P`3!'``V1"Q
+`^5!F@`I!!E!#0_V!!T`UQ!9`_I!.0`0!$8`V!"3`^)!<``6!($`V1#6`_A!"1!9`^U!.0`$!)8`^1#(
+``5!F@`?!!5!'0`>!$4`QQ#&``5!B``V!*8`XA!&!"D`X1!U`]-!B@`V!)@`^1#6`^Y!"1!9`^U!.0`$
+!)8`^1#(``5!F@`?!!9!#0`9!"D`WQ!U`])!B@`S!)@`]A#6`^M!"A!)`^A!'0`<!$4`QA#&``)!B``S
+!*8`WQ!"!!D`\A!"!!D`\A!"!!D`\A!"!!D`\A!"!!D`\A!(!!D`\Q!U`_M!F@`U!*@`SQ#:`^Q!GP`=
+!*P`SQ!(!!D`\Q!U`_M!F@`U!*@`SQ#:`^Q!GP`=!*P`SQ!3!!0`]Q!)`_Q!#@`>!"D`ZA!U`_A!;``N
+!'T`\1"N`_U!<P`N!)8`\1#(`_U!E``O!*8`\A#8`_M!G@`J!*L`[1#<`_M!I`_:!")!!``T!!D`\!!*
+`^U!'0`G!$4`[!"L`_U!<0`N!'X`\1"O`_U!B@`N!)@`\1#4`_Y!F@`O!*@`[Q#:`_E!GP`J!*P`[Q#D
+`ZE!#Q!)`^A!#@`U!"D`UQ!U`\Y!;``X!'T`^1"N``=!<P`V!)8`\A#(`_Y!F@`9!!M!#0`9!!H`^!!9
+`^-!.0__!'P`^Q"M``5!<@`X!'\`^1#&`_Y!B``O!*8`W!!,!!D`W!!*``1!'0`4!$4`PA"L``=!<0`V
+!'X`^Q"O``5!B@`O!)@`\A#6`^A!#Q!)`^A!#@`U!"D`UQ!U`\Y!;``X!'T`^1"N``=!<P`V!)8`\A#(
+`_Y!F@`9!!E!#0`(!!T`]A!9`^]!.0`&!$8`[1"3`_E!B@`W!)@`^A#6`^]!#1!)`]=!$0`S!"D`XQ!U
+`]5!.@`J!&,`[1#&``9!B``W!*8`XQ!*!!D`RQ!-``)!'0`@!$4`R1!V`_E!5P`J!)8`^A#(``9!F@`@
+!!Q!!``Q!!D`P!!-`[U!.0`H!$8`WQ"&``I!5P`<!'``KA"Q`[I!F@`S!*@`VA#<`^9!$!!$``!!#0_]
+!!T`L1!U`_=!.@`<!%8`_A"3`^M!<`_K!($`KA#6``)!F``7!*P`VA!-!!0`]!!)`\Q!$0_N!$4`ZQ!V
+`^M!2@`[!&,`WQ"P`[I!=0_K!*8`]A#8`^9!G``7!!U!#0`/!!H`\1!9`_%!.0`(!$8`]1"3``%!<0`Y
+!'\`_!#&``1!B``U!*8`W1#:``A!GP`Y!!U!#0`/!!H`\1!9`_%!.0`(!$8`]1"3``%!<0`Y!'\`_!#&
+``1!B``U!*8`W1#:``A!GP`Y!!U!#0`/!!H`\1!9`_%!.0`(!$8`]1"3``%!<0`Y!'\`_!#&``1!B``U
+!*8`W1#:``A!GP`Y!!Q!!``Q!!D`P1!-`\E!.0`H!$8`X1"&``I!5P`>!'``RQ"Q`]=!F@`Q!*@`VQ#<
+`^=!$!!$``!!#0_^!!T`O1!U`_=!.@`>!%8`_A"3`^U!<``(!($`RQ#6``!!F``8!*P`VQ!'!!D`U1!9
+``)!.0`8!$8`^!"3``1!F@`I!!9!#0`2!"D`]A!U`^=!.@`U!&,`^!#6`_A!"A!)`^%!'0`S!$4`VQ!V
+``1!5P`U!*8`[!!'!!D`U1!9``)!.0`8!$8`^!"3``1!F@`I!!9!#0`2!"D`]A!U`^=!.@`U!&,`^!#6
+`_A!"A!)`^%!'0`S!$4`VQ!V``1!5P`U!*8`[!!%!!0`[A!-`[Y!<`_\!($`OQ!%!!0`[A!-`[Y!<`_\
+!($`OQ!%!!0`[A!-`[Y!<`_\!($`OQ!%!!0`[A!-`[Y!<`_\!($`OQ!$!"D`]1!U`^9!F@`I!!-!'0`R
+!$4`VA#6`_A!#!!)`^Y!'0`V!$4`W1#6`_I!F``I!*H`^A#;``9!G``I!!A!#0`?!"D`^1!U`^E!F@`K
+!*@`[!#:``9!GP`W!*P`[!!*!!D`RQ!-``)!'0`@!$4`R1!V`_E!5P`J!)8`^A#(``9!F@`@!!%U;!!%
+!!!!,1"E!.I"6!5'"61(KA@I##9)_!E[#6!*\AJ5$"I.`!Y?$CQ/4B!5%#)2?"+K%`16*B:Q&WY9<"FK
+'GA;EBK]'P)?K"`#).QB$C&5):9BL#)G)K!D'C-Q)[IDP!!>!#,`[Q!M`_I!,P`F!$$`^A!R`_]!.P`W
+!%H`]!".``9!D``W!+D`\Q#T``9!N0`W!,8`^A#W``9!N``W!,D`^A$1`_]""P`L!2H`[A%;`_I"'``K
+!3<`\Q%H`_]",0`W!3X`^A%O``9"7P`Q!6T`]!&L``9!(A!C``5!+``W!#T`XA!O`^A!,``P!$$`YQ!R
+`_U!-P`P!%H`\Q#G``9!K0`N!+L`\Q$1`_U""P`V!2<`^A%8``9"'0`W!2H`XA%;`^Y"'``?!3,`\Q%D
+`_]"*0`P!38`\Q%G`_U"*``N!3D`\Q%J`_]"7P`P!6T`\Q$M!"H`WA!<`]E!(0`A!"X`U1!?`_!!(``*
+!#$`Y!!B`_!!)P`L!#0`Y!!E`_!!*@`A!#<`Y!!H`\Y!+0`:!#L`Y!!L`^]!,0`K!#X`W!!O``%!,``D
+!$(`XQ!S`_E!.P`/!$D`RQ!Z`]=!/P`(!$P`X1!]`]=!0@`O!$\`\A!`!15!10`O!%(`\1"$`^=!20`(
+!%<`RQ"(`^A!30`<!%H`PQ"+`]%!3``2!%T`U1".``%!4P`'!%``VQ"9`\Y!8@`(!)\`WA#0`]Y!E0`(
+!*(`PA#@`_Y!J0`A!+8`\1#G`^]!J``<!+D`XQ#J`]9!KP`J!+P`VQ#M`^I!L@`;!+\`S1#P`^%!M0`A
+!,(`PA#S`^A!M``/!,4`TA#V`]Y!NP`/!,@`TA#Y`]Y!O@`(!,L`RQ#\`]=!P0`(!,X`RQ#_`_Y!P``O
+!-$`\A$"`_Y!QP`8!-0`RQ$%`]=!R@`(!-<`RQ$(`]=!S0`"!-H`Q1$+`]%!S``"!-T`WA$.`^I!TP__
+!-``RA$1`^]!U@`;!.,`U1$4`^I!V0`2!.8`U1$7`_!!V``A!.D`Y!$:`_!!WP__!.P`PA$=`\Y!X@`9
+!.\`W!$@`^A!Y0`A!/(`RQ$L!15!\0`;!/X`WA$O`^I!\``*!0$`S1$R`]E!]P`*!00`Y!$U`_!!^@`2
+!0<`U1$X`^%!_0`2!0H`U1$[`]E!_``*!0T`S1$^`]E!`P`A!0``Y!%!`_!"!@`A!1,`Y!%$`_!""0`A
+!1<`[Q%(`_!"#0`A!1H`Y!%-`_!"$@`A!1\`Y!%0`_!"%0__!2(`PA%3`\Y"%``A!24`Y!%6`_!"&P`@
+!2@`XQ%9`^]"'@`K!2L`[A%<`_I"(0`9!2X`W!%?`^A"(``9!3$`W!%B`^A")P`D!30`YQ%E`_-"*@`D
+!3<`XQ%H`^]"+0`J!3H`[1%K`^I"+`__!3T`TA%N`]Y",P`/!3``RQ%Q`]="-@`(!4,`RQ%T`]=".@`(
+!4<`RQ%X`]="/0`(!4H`RQ%[`]="/``(!4T`RQ%^`]="0P`O!4``\A&!`_Y"1@`O!5,`\A&$`_Y"21%&
+!5<`\A&(`_Y"30`N!5H`\1&-`^="4@`8!5\`VQ&1`^="5@`(!6,`RQ&4`]="60`9!68`W!&7`^A"6``<
+!6D`WQ&:`^M"7P_`!6T`PQ&>`]%"8P`"!6``Q1&A`]%"9@`"!7,`Q1&D`^%":0`2!78`U1&G`^%":``'
+!7D`RA&J`^=";P`8!7P`TA&M`]=!%Q!C`YY!,!!&!$$`[A!W`^I!D``;!,0`WA#U`^I!N@`;!,<`WA#X
+`^I!O0`;!1<`DA%:!!5"'A!&!2M!"1%M`^I",@`;!3\`WA&L`^I!F1!:`^!!'``G!"X`^!!@`_9!)P_#
+!#@`W1!I`_1!+``H!#Y!$A!W`[E!/0`'!$H`RA![`]9!/``T!$T`R1"$`^!!20`'!%<`RA"(`])!30`+
+!%H`ZQ"+`^I!3``8!%T`VQ".`_%!4P`:!%``XA"9`^E!8@`'!)\`U!#0`[E!E0`'!*(`W1#G`_=!J``+
+!+H`W1#L`^Y!L0`1!+X`U!#O`_9!L``U!,(`W1#T`[E!N0_J!,8`K1#W`[E!N`_J!,D`K1#Z`]9!OP`'
+!,P`RA#]`]9!P@`'!-,`U!$$`]9!R0`'!-8`RA$'`]9!R``'!-D`WA$*`^I!SP`;!-P`WA$-`^!!T@`1
+!-\`W1$0`^E!U@`1!.,`^!$4`^!!V0`U!.8`^!$;`^E!W``:!.T`W1$B`]9!\0`1!/X`U!$O`^!!\``G
+!0$`ZA$R`_9!]P`G!08`^!$W``1!^``U!0D`^!$Z``1!_P`G!0P`ZA$]`_9!`@`G!1<`AA%1`^E"%@`:
+!2,`W1%7`_="&``H!2D`ZQ%K`^!"+``:!3T`K1%N`[E",P_J!3``RA%Q`]9"-@`'!4,`RA%T`]9".@`'
+!4<`RA%X`]9"/0`'!4H`RA%[`]5"/``&!4T`R1%^`]5"40`1!5X`U!&/`^!"50`1!6(`RA&3`]9"5``'
+!64`QA&6`])"6P`#!6@`SA&9`]I"7@`+!6L`ZQ&=`_="8@`;!6\`WA&@`^I"90`;!7(`WA&C`^I"9``8
+!74`VQ&F`^=":P`8!7@`W1&I`^E";@`?!7L`XA&L`[E"<0`'!!]!)P`R!#T`]A!O`_I!-0`A!$,`]A"Z
+`_Y!?P`O!+L`]A$D`_Y""P`R!2H`]A%;``)"'``S!3D`]A%J``)!$Q!M`_E!,P`L!#``]!!R``%!K0`R
+!.$`]1%:`_E"'P`J!2P`[1%C``!")``Q!34`]!%F``!"*P`R!3@`]1!U!!P`VQ!:`_-!'``T!"``]Q!C
+`ZE!*``L!#D`]A!L``5!,!!+!#Y!#A"9`_M!?@_M!(L`L!#/`_-!E@`L!+<`^1#M`_-!L@`D!+\`]Q#R
+`_M!T0`D!-X`YQ$/`_M!U@`D!.0`YQ$;`_M!W``L!.T`[Q$D`[Q!\0`D!/X`YQ$O`_-!\``T!0$`]Q$R
+``-!]P`T!0L`]Q$\``-!`0`T!0X`]Q%'`ZE"%0`L!2(`[Q%3`_M"&P`V!2@`^1%9``5"'1!+!2I!#A%<
+!!I"+P`D!3P`[Q!1!#T`\1!O`_-!,``P!$$`^!!R``5!K0`V!.$`^1%:`_U"'P`N!2P`\1%C`_]")``P
+!34`\Q%F`_]"*P`V!3@`^1!&!#\`]A!Q`_U!?@`W!(L`^A$D``9!*Q!M`_1!,@`Y!#\`Y1!P``)!-0`D
+!$(`\1!S``M!3@`B!%X`[!"0``M!K0`N!+L`_Q#L``M!MP`Y!.$`\1$>``A!XP`Y!.``_!%:`_1"'P`E
+!2P`Z!%=``A"(@`Y!2\`_!%@``A")0`Y!3(`_!%C``)")``S!34`]A%F``)"*P`N!3@`\1%I``M"+@`\
+!6L`Y1&=`_%";@`\!7L`_Q!:!#,`[A!M`_Q!,P`C!#``^!!Q`^I!-P`Q!%@`_Q".`_A!?@`P!(L`\Q#K
+``!!Y``P!1<`[A%:`_Q"'P`M!2P`\!%C``1")``U!34`^!%F``1"+0`Q!3H`]!&5``M"6@`\!6<`_Q"R
+!"P`ZQ!>``-!(``H!#@`W1!O!")!-!!*!$<`]1!Y`_A!/@`I!$L`[!!]`_A!0Q$H!%4`[!"'`_A!3@`@
+!%L`Y!",``1!40`U!%U!#1"/`_=!70`:!&X`[!#0``%!E0`I!*(`W1#J`_=!LP`H!+``]Q#R`^E!M``R
+!,4`]1#V``%!NP`R!,@`]1#Y``%!O@`I!,L`[!#\`_A!P0`I!,X`[!$$`_A!R0`I!-8`[!$'`_A!R``I
+!-D`Y!$*`_!!SP`A!-P`Y!$/`^E!T``H!.,`]Q$5``-!V@`T!.L`W1$<`^E!X0`:!/(`[!$L!/=!\``H
+!0$`ZQ$R`_=!]P`H!08`]Q$W``-!^``T!0D`]Q$Z``-!_P`H!0P`ZQ$]`_=!`@`H!2$`W1%2`^E"%P`:
+!3P`W1%M``%",@`R!3\`]1%P`_A"-0`I!4(`[!%S`_A"-``I!48`[!%W`_A".``I!4D`[!%Z`_A"/P`I
+!4P`[!%]`_A"0@`I!55!ZQ&2`_A"5P`I!60`[!&;`^]"80`@!6X`Y!&?`_!"8``A!7$`Y!&B`_!"9P`A
+!70`^!&E``1":@`U!7<`^!&H`_=";0`H!7P`]1&M`_A!?!!<`_5!(@`E!"``Z1!H`^A!,0_?!#X`U!!O
+`ZM!,``9!$(`L1!Y``)!/@`S!$L`]A!]``)!1@`N!%4`]A"'``)!3@`-!%L`[Q".!!5!4P`O!&D`W!">
+``)!E0`S!*(`W!#F`_U!K0_N!+H`\A#O`_5!L``E!,(`W!#S`^!!O@`S!,L`]A#\``)!P0`S!,X`]A$$
+``)!R0`S!-8`]A$'``)!R``S!-D`[Q$*`_M!SP`L!-P`[Q$/`^A!T``O!.$`L1$3`_1!V0`E!.8`Z!$;
+`^A!W``9!.T`W!$>`^!!XP`1!.``U!$B``)!\``F!0$`Z1$R`_5!]P`F!08`Z!$W`_1!^``E!0D`Z!$Z
+`_1!_P`F!0P`Z1$]`_5!`@`F!2$`W!%2`^A"%P`9!2H`HA%;`ZY"'`_?!2T`U!%>`^!"(P`1!2``U!%A
+`^!")@`1!3,`W!%D`^A"*0`9!38`W!%G`[U"*`_N!3P`W!%P``)"-0`S!4(`]A%S``)"-``S!48`]A%W
+``)".``S!4D`]A%Z``)"/P`S!4P`]A%]``)"0@`S!5D`\1&*`_U"5@`S!6,`]A&4``)"7P`-!6T`T!&>
+`_M"8P`L!6``[Q&A`_M"9@`L!7,`[Q&H`_Y";0`O!7T`]A!)!%H`_Q".`^Q!4``\!+P`_Q&;``M"80`\
+!7H`_Q&K``M!!Q"*``I"7P`[!6T`_A!)!%H`_Q".`^Q!4``\!+P`_Q&;``M"80`\!7H`_Q&K``M!=1!<
+`_=!(@`T!"``ZQ!H`^A!,A!3!$!!#!!W``%!/0`J!$H`[1![`_E!00`I!$]![!"%`_E!2P`J!%H`XA"+
+`_!!3``U!%T`^!".!!E!4P`H!&D`W!">`_E!D``R!*$`[1#2`^A!K@`H!+\`ZQ#P``-!M@`9!,0`]1#U
+``%!N@`R!,<`]1#X``%!O0`R!,H`[1#[`_E!O``J!,T`[1#^`_E!Q``J!-4`[1$&`_E!RP`J!-@`[1$)
+`_!!S@`A!-L`Y!$,`_!!TP`9!-``ZQ$3``-!V0`T!.8`]Q$;`^A!W``9!.T`W!$B`_E![Q$I!/``ZQ$Q
+`_=!]@`H!0,`ZQ$V``-!^P`T!0@`]Q$Y``-!_@`T!0L`ZQ$\`_=!`0`H!0X`ZQ%1`^A"%@`9!2,`W!%L
+`^A",0`R!3X`]1%O``%",``J!4$`[1%R`_E"-P`J!40`[1%V`_E".P`J!4@`[1%Y`_E"/@`J!4L`[!%\
+`_A"00`I!4X`[!&&!/A"5@`J!6,`[1&4`_E"7P`?!6T`XA&>`_!"8P`A!6``Y!&A`_!"9@`A!7,`Y!&D
+``1":0`U!78`^!&G``1":``H!7D`ZQ&L``%"<0`J!!-!0Q$*!/M!S1&&!-E!61!,``=!(0`\!"X`_Q!?
+``M!)0`\!#(`_Q!D``M!*0`\!#8`_Q!G``M!+P`\!#T`HQ!N`_Y!,P_B!#``WA!Q``1!-@`!!$,`_A"*
+`]U!4@`E!%``_Q#E``M!K0`!!+L`_A#L``M!L``\!,$`_Q#S`_Y!U0`!!.,`_Q$5``M!V@`\!.<`_Q$8
+``M!W0`\!.H`_Q$>`_Y!XP`O!.``\A$A``M!]``\!04`_Q$V``M!^P`\!0@`_Q$Y``M!_@`\!0\`_Q$`
+``M"!0`\!1(`_Q%#``M"!``\!14`_Q%(``M"#0`\!1H`_Q%-``M"$@`\!1\`_Q%0``M"%``\!24`_Q%6
+``M"'@_@!2L`HQ%<`Z]"(0`O!2X`\A%?`_Y"(``O!3$`\A%B`_Y")P`;!30`WA%E`^I"*@`;!3<`Q!%H
+`]!"+0`[!3H`_A&;`]U"80`.!7H`_Q&K``M!4!!:``5!)P_:!#Y!"Q!W`^!!/0`T!$H`]Q![``-!00`S
+!%4`]Q"'``-!2``R!%D`_!">``-!?@_0!(L`DQ#/``5!D``1!*$`]Q#H``A!L0`V!+X`^1#T`^!!N0`1
+!,8`U!#W`^!!N``1!,D`U!#Z``-!OP`T!,P`]Q#]``-!P@`T!-0`]Q$%``-!R@`T!-<`]Q$(``-!T0`V
+!-X`^1$2``5!U``V!/(`]Q$D`Y]!\0`V!/X`^1$O``5""P_:!3L`^1%M`^!",@`1!3\`U!%P``-"-0`T
+!4(`]Q%S``-"-``T!48`]Q%W``-".``T!4D`]Q%Z``-"/P`S!4P`]A%]``)"0@`S!6(`]Q&3``-"5``T
+!64`]1&6``%"6P`R!6@`_!&9``A"7@`Y!7P`U!&M``-!5A!:``%!)P_5!#Y!$1!W`]U!/0`N!$H`\1![
+`_U!00`N!%0`^A"%`_U!2P`N!%@`[Q")``)!8@`N!(H`CA"[`YI!DP`R!)``T1#1`_U!J``S!+T`]1#N
+``%!M``.!,4`T1#V`]U!NP`.!,@`T1#Y`]U!O@`N!,L`\1#\`_U!P0`N!,X`\1$#``9!Q``N!-4`\1$&
+`_U!RP`N!-@`\1$-``%!T@`R!.(`]1$4``%!Y@`N!/0`CA$M``%!\@`R!/\`]1%'`Z1"+P`R!3T`T1%N
+`]U",P`.!3``\1%Q`_U"-@`N!4,`\1%T`_U".@`N!4<`\1%X`_U"/0`N!4H`\1%[`_U"/``N!4T`\1%^
+`_U"40`W!5X`^A&/``9"50`W!6(`\1&3`_U"5``N!64`[Q&6`_M"6P`L!6@`]A&9``)"7@`S!7P`T1&M
+`_U!4!!:``5!)P_:!#Y!"Q!W`^!!/0`T!$H`]Q![``-!00`S!%4`]Q"'``-!2``R!%D`_!">``-!?@_0
+!(L`DQ#/``5!D``1!*$`]Q#H``A!L0`V!+X`^1#T`^!!N0`1!,8`U!#W`^!!N``1!,D`U!#Z``-!OP`T
+!,P`]Q#]``-!P@`T!-0`]Q$%``-!R@`T!-<`]Q$(``-!T0`V!-X`^1$2``5!U``V!/(`]Q$D`Y]!\0`V
+!/X`^1$O``5""P_:!3L`^1%M`^!",@`1!3\`U!%P``-"-0`T!4(`]Q%S``-"-``T!48`]Q%W``-".``T
+!4D`]Q%Z``-"/P`S!4P`]A%]``)"0@`S!6(`]Q&3``-"5``T!64`]1&6``%"6P`R!6@`_!&9``A"7@`Y
+!7P`U!&M``-!5A!:``%!)P_5!#Y!$1!W`]U!/0`N!$H`\1![`_U!00`N!%0`^A"%`_U!2P`N!%@`[Q")
+``)!8@`N!(H`CA"[`YI!DP`R!)``T1#1`_U!J``S!+T`]1#N``%!M``.!,4`T1#V`]U!NP`.!,@`T1#Y
+`]U!O@`N!,L`\1#\`_U!P0`N!,X`\1$#``9!Q``N!-4`\1$&`_U!RP`N!-@`\1$-``%!T@`R!.(`]1$4
+``%!Y@`N!/0`CA$M``%!\@`R!/\`]1%'`Z1"+P`R!3T`T1%N`]U",P`.!3``\1%Q`_U"-@`N!4,`\1%T
+`_U".@`N!4<`\1%X`_U"/0`N!4H`\1%[`_U"/``N!4T`\1%^`_U"40`W!5X`^A&/``9"50`W!6(`\1&3
+`_U"5``N!64`[Q&6`_M"6P`L!6@`]A&9``)"7@`S!7P`T1&M`_U!0Q!,`\Q!(@`Y!#@`\Q!M`\E!,@`B
+!#\`O1!P`_-!-@_S!%H`V1"+``5!70`P!*(`\Q#I`\)!L``Y!,(`\Q#S`_%!S0`V!-H`^1$+``5!S``V
+!-\`\Q$1`\)!UP`Y!.4`_!$6``A!WP`P!.P`\Q$=`_]!X@`B!.\`Y1$@`_%!^@`Y!0<`_!$X``A!_0`Y
+!0H`_!%1`_]"%@`P!2,`\Q%:`\E"'P_Z!2P`O1%=`_%"(@`B!2\`Y1%@`_%")0`B!3(`Y1%C`_-")``D
+!34`YQ%F`_-"*P_S!3@`MA%L`_]"7P`6!6T`V1&>``5"8P`V!6``^1&A``5"9@`V!7,`^1!`!!P`P!!>
+``A!*``P!#T`O1!N`_%!,P_Z!#``YQ!R`\)!3@`6!%L`^1"9`_]!E@`P!+D`MA#P``A!M@`P!,,`Y1$)
+``5!S@`V!-L`^1$,``5!TP`P!.$`MA$3``A!V0`Y!.8`_!$;`_]!W``P!.T`\Q$>`_%!XP`B!.``Y1$V
+``A!^P`Y!0@`_!$Y``A!_@`Y!2$`\Q%2`_]"%P`P!2H`O1%;`\E"'`_Z!2T`Y1%>`_%"(P`B!2``Y1%A
+`_%")@`B!3,`YQ%D`_-"*0`D!38`YQ%G`\)"*`_S!3P`\Q&;`^5"80`6!6X`^1&?``5"8``V!7$`^1&B
+``5"9P`V!$]!#`_]!"X`_!!H`_]!,0_Z!#X`Y1!O`\E!,``D!$(`MA"*`^5!3P`V!&D`\Q#2`_]!K0_S
+!+``_!#R`_]!MP`B!-D`^1$*``5!SP`V!-P`^1$/`_]!U0_S!.,`_!$5``A!V@`Y!.L`\Q$<`_]!X0`P
+!.X`Y1$?`_%!X``B!08`_!$W``A!^``Y!0D`_!$Z``A"%0`P!2(`\Q%3`_]"'@_Z!2L`O1%<`\E"(0`B
+!2X`Y1%?`_%"(``B!3$`Y1%B`_%")P`D!30`YQ%E`_-"*@`D!3<`MA%H`\)"+``P!6L`V1&=`^5"8@`V
+!6\`^1&@``5"90`V!7(`^1&C``5!0Q!,`\Q!(@`Y!#@`\Q!M`\E!,@`B!#\`O1!P`_-!-@_S!%H`V1"+
+``5!70`P!*(`\Q#I`\)!L``Y!,(`\Q#S`_%!S0`V!-H`^1$+``5!S``V!-\`\Q$1`\)!UP`Y!.4`_!$6
+``A!WP`P!.P`\Q$=`_]!X@`B!.\`Y1$@`_%!^@`Y!0<`_!$X``A!_0`Y!0H`_!%1`_]"%@`P!2,`\Q%:
+`\E"'P_Z!2P`O1%=`_%"(@`B!2\`Y1%@`_%")0`B!3(`Y1%C`_-")``D!34`YQ%F`_-"*P_S!3@`MA%L
+`_]"7P`6!6T`V1&>``5"8P`V!6``^1&A``5"9@`V!7,`^1!+!#T`WQ!O`_E!,``X!2H`WQ%;`^M"'``<
+!3,`^Q%D``="*0`X!38`^Q!+!#T`WQ!O`_E!,``X!2H`WQ%;`^M"'``<!3,`^Q%D``="*0`X!38`^Q!.
+!#T`R1!O`^9!,``O!$]!W!$L!.A"'@`&!2L`R1%<`]5")P`O!30`\A%E`_Y"*@`O!55!W!$N!"H`T1!<
+`]%!(0`,!"X`Q!!?`]M!(``"!#$`SQ!B`]M!)P`?!#0`SQ!E`]M!*@`,!#<`SQ!H`]%!+0`-!#L`SQ!L
+`^!!,0_-!#X`P1!O`[%!,`_U!$$`Z1!R`\Q!-P`*!$<`QQ!Y`]!!/@`!!$L`Q!!\`]U!00`$!$X`T1!_
+`]U!0Q$H!%$`T1""`]!!1``.!%4`Q!"'`]!!2``/!%D`U!"*`]%!3P`!!%P`QQ"-`])!4@`G!%\`QA"0
+`]9!70`"!&X`Q!#/`]U!D``$!*$`Q!#2`]%!H``.!+4`SQ#F`]!!JP`1!+@`U!#I`\Q!K@`#!+L`S1#L
+`]9!L0`.!+X`T1#O`]%!L``!!,$`SQ#R`]%!MP_^!,0`QQ#U`]-!N@`$!,<`QQ#X`]-!O0`$!,H`Q!#[
+`]!!O``!!,T`Q!#^`]!!PP`.!,``T1$!`]U!Q@`.!-,`T1$$`]!!R0`!!-8`Q!$'`]!!R``!!-D`Q!$*
+`]!!SP`!!-P`Q!$-`]U!T@`.!-\`Q1$0`])!U0_]!.(`T1$3`]!!U``.!.4`Q!$6`]!!VP`,!.@`SQ$9
+`]M!W@`,!.L`Q1$<`]%!X0`"!.X`P1$?`\U!X`_^!/$`SQ$B`]!![Q$H!/T`T1$N`]U!\P`.!/``Q1$Q
+`]%!]@`"!0,`Q1$T`]M!^0`,!08`Q!$W`]!!^``!!0D`Q!$Z`]!!_P`"!0P`Q1$]`]%!`@`"!0\`SQ$`
+`]M"!0`,!1(`SQ%#`]M"!``,!14`SQ%'`^Y""``,!1D`SQ%*`]M"$0`,!1X`SQ%/`]M"$``,!2$`Q1%2
+`]%"%P`"!20`SQ%5`]M"&@`,!2<`U!%8`^!"'0`1!2H`D!%;`YQ"'`_-!2T`P1%>`\U"(P_^!2``P1%A
+`\U")@_^!3,`N!%D`\1"*0_U!38`N!%G`\Q"*`_]!3D`S1%J`]E"+P`.!3P`Q1%M`]-",@`$!3\`QQ%P
+`]!"-0`!!4(`Q!%S`]!"-``!!48`Q!%W`]!".``!!4D`Q!%Z`]!"/P`$!4P`QQ%]`]-"0@`$!4\`T1%`
+`]U"10`.!5(`T1&#`]U"1``.!55!ZQ&'`]U"2``.!5D`Q!&*`]!"40`.!5X`T1&/`]U"50`.!6(`Q!&3
+`]!"5``!!64`TA&6`]Y"6P`/!6@`U!&9`^!"7@`1!6L`Q1&=`]%"8@`!!6\`Q!&@`]!"90`!!7(`Q!&C
+`]!"9``#!74`QA&F`])":P`#!7@`QA&I`])";@`'!7L`RA&L`]-"<0`!!%9!'@`Y!#,`H1!W`^)!/0`X
+!$H`^Q![``=!00`W!%4`^Q"'``=!2``V!&X`^Q"Z`Z-!?P_4!)\`_!#0`^)!E0`X!+T`_!#N``A!M``3
+!,4`UA#V`^)!NP`3!,@`UA#Y`^)!O@`X!,L`^Q#\``=!P0`X!,X`^Q$$``=!R0`X!-8`^Q$'``=!R``X
+!-T`_!$.``A!U@`Y!.0`_!$B``=!Y`_4!/T`_!$N``A!\P`Y!1<`H1%K``A",0`3!3X`UA%O`^)",``X
+!4$`^Q%R``="-P`X!40`^Q%V``=".P`X!4@`^Q%Y``="/@`X!4L`^A%\``9"00`W!4X`^A&2``="5P`X
+!60`^Q&5``5"6@`V!6<`^1&L`^)"<0`X!%9!'@`Y!#,`H1!W`^)!/0`X!$H`^Q![``=!00`W!%4`^Q"'
+``=!2``V!&X`^Q"Z`Z-!?P_4!)\`_!#0`^)!E0`X!+T`_!#N``A!M``3!,4`UA#V`^)!NP`3!,@`UA#Y
+`^)!O@`X!,L`^Q#\``=!P0`X!,X`^Q$$``=!R0`X!-8`^Q$'``=!R``X!-T`_!$.``A!U@`Y!.0`_!$B
+``=!Y`_4!/T`_!$N``A!\P`Y!1<`H1%K``A",0`3!3X`UA%O`^)",``X!4$`^Q%R``="-P`X!40`^Q%V
+``=".P`X!4@`^Q%Y``="/@`X!4L`^A%\``9"00`W!4X`^A&2``="5P`X!60`^Q&5``5"6@`V!6<`^1&L
+`^)"<0`X!!Q!,0`*!#\`WQ!P``9!-0`N!%X`\1%:`]E"'P`*!2P`S1%C``9")``W!34`^A%F``9!%1!C
+`_1!,0`G!#\`YQ!P``9!-0`3!$,`[1#K`_E""P`E!2H`ZA%;`_9"'``G!3,`^A%D``9"*0`W!38`^A%I
+`_E"+@`J!"!!)P_B!#Y!$Q!Q!!Q!.P`5!)``V!#T`^1!N0`5!,8`V!#W`^1!N``5!,D`V!%'`[%",0`5
+!3X`V!%O`^1";``5!!5!,0`*!#\`XQ%:`]E"'P`*!2P`S1!?!#,`^!!M`[=!,P`+!#``\A!Q`_M!-@`R
+!$,`]A"*`^E!4@`.!%``ZQ#I``%!KP`S!+P`ZQ$1``%""P`U!2H`JQ%;`[="'`_H!3,`\A%D`_Y"*0`O
+!38`\A%G``%"*``R!3D`]A%J``)"7P`:!6T`W1&J`_=";P`H!"Y!)P`#!#T`QA!O`^M!,``T!$$`U!!S
+`_%!.P`W!%X`X1#0``9!KP`B!,0`^A#U``9!N@`W!,<`^A#X``9!O0`W!1<`QA%:`])"'P`#!2P`QA%C
+``-")``T!34`]Q%F``-"+0`B!3H`Y1%M``9",@`W!3\`^A&L``9!(A!C`])!,0`#!#\`WQ!P``-!-0`1
+!$,`Y1!W``9!4@`>!)``^A#K`_%!M``W!,4`^A#V``9!NP`W!,@`^A#Y``9""P`#!2H`QA%;`])"'``#
+!3,`]Q%D``-"*0`T!38`]Q%I`_%"+@`B!3T`^A%N``9",P`W!7P`^A!&!#T`S1!O`^]"'@`*!2L`S1%<
+`]E!(A!C``1!,0_H!#\`SA!P`_Y!-0`L!$(`]1!S``)!3@`:!%X`T1"0`_=!K0`R!+L`]A#L`_=!U0`R
+!1<`^!%:`[="'P_H!2P`JQ%C`_Y")``O!34`\A%F`_Y"*P`R!3@`]1%I``)"+@`S!6L`W1&=`^E";@`H
+!7L`ZQ!%!%(`WQ#F`^M"30`<!5H`WQ!S!!P`X!!W`^U!/0`>!$H`X1![`^U!00`>!%4`X1"'`^U!8@`>
+!)``X1#1`^U!M``>!,4`X1#V`^U!NP`>!,@`X1#Y`^U!O@`>!,L`X1#\`^U!P0`>!,X`X1$$`^U!R0`>
+!-8`X1$'`^U!R``>!/(`X1%M`^U",@`>!3\`X1%P`^U"-0`>!4(`X1%S`^U"-``>!48`X1%W`^U".``>
+!4D`X1%Z`^U"/P`>!4P`X1%]`^U"0@`>!6(`X1&3`^U"5``>!7P`X1&M`^U!!B"!!!1!!"$Y%Y1!,!!M
+!!$`_P`[``L`_P`[``L`_``\``M!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``0`]``T``0`]``T``L`]P`V`_0`^@`V`_P`_``[
+``H`_P`Q``H`_1!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!0`\!!!!!!!!!!!!!!!!!!$`_Q!!!!!!!!!!!!$`\@`G`_X`[@`U`^``W0`N`_=!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$`^0`U``4`^0`U``4`_P`T``8`\``X``@`]0`\``L`_@`[
+``,`_@`Z!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`_,`YP`C
+`_(`YP`C`^H`]``Q``1!!!!!``=!!0_W`_8`Z0`\`_X`\@`!`WL`Q!!!!!!!!!!!!!$`^0`U`_X`^0`U
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$`_Q!!!!!!!!!!!!!!!!!!!!$`]Q!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$`_@`Z``H`_@`Z
+``H`_``\``M!!!!!!!!!!!!!``M!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!``H`_@`Z``H`_@`Z``P`_``\!!!!!!!!!!!!!0`\!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`[``L`_P`[``L`_P`Y
+``P`_A!!!!!!!!!!!!$`_``\``I!!0`[``P`_0`Z``A!!!!!!!!!!!!!``9!!!!!!!$`_``\!!!!!!!!
+!!!!!!!!!!!!!!!!!!$`W``<`^P`W``<`^M!!0`;`_0`S``>`^X`UQ!!``=!!!!!`]D`_0`Y!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`W!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$`T@`\
+`])!!!!!`_I!!!!!!!!!!0^V!!!!!!!!!!!!!0]U`\0`51!!!!!!"A!!!!!!!!!!!!$`_P_U`WX`_Q!!
+!!!!!!!!!!!!!0`Z``H`_@`Z``H`_@`\``P`_Q!!!!!!!!!!!!$`_Q!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$`_@`Z``H`_@`Z``H`_``\``M!!!!!
+!!!!!!!!``M!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!``M!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`P`_L`\``M``4`YP`;
+``$`[!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`\!!!!!!!!!!!!!!!!
+!!$`XQ!!!!!!!!!!!!$`S@_-`]E!!!!!``8`T``X``A!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!$`^@`V``8`^0`V``5!!0`\``M!!!!!!!!!!!!!``)!!!!!!!!!!!!!!!!!!!!!``5!!0`Y!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!0`3!!!!!!!!!!!!!0`R``,`\0`L!!$`]!!!!!!!!0`[!!!!!!!!``-!!!!!!!!!!!!!!!!!!0_/
+`Y\`DP_0`Y\`DP_)`]L`T@`#!!!!!0`M!!$`70_V`ZP`UP`,`]L`O@]U`\E!!!!!!!M!!!!!`\T`W``/
+`^P`O1!!!!!!!!!!!!$`_Q!!!!!!!!!!!!$`_P`[``L`_P`[``L`_``\``M!!!!!!!!!!!!!!!!!!0`\
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`\H`O@_Z
+`\H`O@_Z`\L`X0`8`^P`]0`Q`_,`]`_)`]4`O``K`^4`V0_Y`UX`O!!,!!!!!!!!!!$`X0`J`^P`[@`8
+``A!!!!!!!!!!0`N!!!!!!!!!!!!!0`E`_4`Z0`E`_4`Z0`J`_\`[``T``D`_0`V``L`WP`M`_8`_P`M
+`_T`Z0_T`_1!!!!!!!!!!!!!``(`^``Q``@`]P`W!!!!!!!!``P`^``Z``L`_P`Z!!$`Y@`B`_(`Y@`B
+`_%!!0`?`_<`U0`B`_(`WQ!!``1!!!!!`]\`^``Y!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`Y
+!!!!!!!!!!!!!!!!!!!!!!!!``4`^0`U``4`^0`U`_]!!!!!!!!!!!!!!!!!!0_^``D`_A!!``P`_`_S
+`WX`MA!!!!!!!!!!!!!!!!!!``E!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`X``@`^``X``@`^Q!!
+``(`^@`C!!!!!0`Q!!!!!0`\!!$`ZP`[``I!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``Q!!!!!!!!!!!!!
+!!!!!!!!!!!!!0`=!!!!!!!!``Q!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``D`_0`Y``@`_0`Y!!!!!!!!
+!!!!!!!!!!!!!0`Z!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!``A!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!``A!!!!!!!!!!!!!`^5!!0`6!!!!!!!!!!!!!0`7!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!``T``0`]``P``0`]``I!!!!!!!!!!!!!!!!!!0_M!!!!!!!!!!!!!0_K!!$`KA!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!$`_A!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``I!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`^X`X@`>`^X`X@`>!!!!!!!!`^Q!!!!!!!!!!0`>
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!``!!!0`J!!!!!!!!!!!!!!!!!!$`W1!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+`_!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`\!!!!!!!!!!!!!!!!!!!!!!!!!!$`X!!!!!!!!0`\
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$`_A!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$``0`]``T`_``]
+``T`_A!!!!!!!!!!!!!!!!!!`[Q!!!!!!!!!!!!!`[I!!0_K!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``A!!!!!!!!!!!!!!!!!!0`O!!!!!!!!
+!!!!!!!!!!!!!!!!!!$`[1!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`]``T``0`\``T``0`[
+!!!!!!!!!!!!!!!!!!$`QA!!!!!!!!!!!!$`RQ!!`]=!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`^]!!!!!!!!!!!!!`\Y!!0__
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!0`5!!!!!!!!!!!!!0_\!!$`OQ!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!0`=`^T`X0`=`^T`X!!!``D`_0`>!!!!!!!!!!$`Z1!!!!!!!!!!!!!!"A!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``A!!!!!!!!!!!!!!!$``0`]``T`_``]``Q!!!!!!!$`^A!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`W!!!!!!!!!!!!!!!!`])!!0`#``0`W``1
+`_(`X1!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!A!>!!-!"!!!!!9!#!!#!!I!&Q!&!"E!.!!4
+!$9!5!!P!&)!5A"+!&5!61",!&=!7!"-!&U!81"/!'!!9!"0!'M!=!"1!(1!>!"7!(E!?A"8!(Y!@A":
+!)5!BQ";!*A!GA">!*Q!H1"A!*]!HQ"C!+-!Y1"D!/M""!#C!19"#1#]!1Q"+1$!!3M"-Q$?!45"1Q$H
+!55"31$W!5Q"4A$\!6!"7A$_!6Q";A%*!7Q"<!%9!!%!,1!$!!9!"Q!*!!Q!$1!4!"1!&1!7!"I!+1!T
+!$1!.Q"#!%5!5!"2!&=!;Q"M!'U!<A"P!(!!?1"[!(M!@!"^!(Y!B1#(!)U!EQ#6!*=!G!#:!*I!GQ#=
+!+-"2Q!#!"Y!#Q!,!!!!'1!:!!%!'Q!I!!)!+A!S!"!!.A!W!"E!/!!^!"I!1!""!#!!1Q"%!#)!2A"*
+!#1!3Q".!#A!4Q"0!#M!7!"9!#Q!81">!#U!J!#I!#Y!KA#^!$-!QA$(!%=!T!$/!%U!U!$B!&!!\!%%
+!')""A%*!(M"$!%J!(]"+Q%T!*U".1%`!+9"2A&*!,%"4!&/!,5"5!&;!,A"8!&=!--"9Q&G!-1";1&K
+!-A"<!&M!-I!!A"M!!M!#Q!L!"M!'Q!"!"Q!(!!#!"U!(1!$!"Y!(A!%!"]!(Q!&!#!!)!!'!#%!)1!(
+!#)!)A!)!#-!)Q!*!#1!*!!+!#5!*1!,!#9!*A!-!#=!*Q!.!#A!+!!/!#I!+A!0!#M!+Q!1!#Q!,!!2
+!#U!,1!3!#Y!,A!4!#]!,Q!5!$!!-!!6!$%!-1!7!$)!-A!8!$9!.A!9!$A!/!!:!$E!/1!;!$I!/A!<
+!$M!/Q!=!$Q!0!!>!$U!01!?!%!!1!!@!%%!11!A!%-!1Q!B!%1!2!!C!%9!2A!D!%=!2Q!E!%A!3!!F
+!%E!31!G!%M!3Q!H!%Q!4!!I!%U!41!J!%]!4Q!K!&A!7!!.!&U!81!C!+1!J!!+!+5!J1!A!+9!JA!1
+!+=!JQ!F!+A!K!!7!+I!KA!8!+M!KQ!K!+Y!LA!"!+]!LQ!$!,!!M!!-!,%!M1!.!,)!MA!3!,-!O!!9
+!,E!O1!:!,I!P1!<!-)!QA!B!--!RQ!C!-Y!TA!.!.!!U!!7!.)!UA!$!.1!V1!$!.9!W1!(!.I!X!!.
+!.U!XQ!3!/!!Y!!#!/%!Y1!C!/]!]A!"!0-!^!!#!05!_1!$!0I!`1!&!0Y!`Q!'!1!""!!(!19""A!)
+!1=""Q!*!1A"#1!+!1Q"$Q!-!2!"%A!.!2-"&1!0!29"'!!1!2E"'Q!2!2Q")1!3!3)"*1!5!39"*Q!7
+!3A"+1!8!3M"+Q!.!3Q",A!9!3]"-A!:!4-"-Q!;!45"/1!<!4I"01!>!4Y"0Q!?!59"2Q!@!5A"31!A
+!5Q"4A!B!6!"5!!B!6%"5Q!C!61"6A!E!6="71!F!6I"7A!G!6Q"8!!G!7-":A!I!7E";A!K!7Q"<!!C
+!!%!#Q&C!!I!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!@!!!!#Q!!!#-!!!!-!!!!!!!7!!!!!!!!
+!!!!$1!H!!!!!!!/!"A!*!!;!"E!'Q!F!"Q!!!!!!!!!$Q!!!!%!!Q!#!#)!"!!J!#A!+Q!K!#9!!!!1
+!!5!!!!'!!=!%1!3!!A!&!!4!"U!#1!B!!!!!!!!!!!!!!!!!!!!!!!.!!!!!!!!!!!!"1!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!8!"5!(A!A!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!@!!]!"1!.!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!+!!!!!!!!!!!!!!!*A!/!"%!*1!*!"Q!)1!@!"]!#Q!D!!!!$1!E!!]!$Q!0!!]!$Q!0!!%!!A!#
+!!)!!A!I!#A!+!!I!"!!"1!&!!5!"1!&!!A!#!!)!!A!(Q!@!!U!#1!F!"]!)Q!@!#-!)Q!!!!!!!!!!
+!!U!$1!.!#1!*!!E!!!!"1!!!"=!!!!!!!!!!!!!!!!!!!!L!"]!(Q!@!!M!#Q!,!!M!!!!!!#-!)Q!D
+!#-!)Q!-!!Q!$!!-!!!!!!!!!!!!!!!!!!!!!!!7!!!!!!!!!!!!!!!!!!!!!!!!!!U!$1!.!!!!!!!!
+!!Y!$A!/!"A!'!!9!#1!*!!E!#1!*!!E!"E!'1!:!"E!*1!F!"Q!(!!@!!U!$Q!0!!]!!1!"!!%!!1!$
+!!!!!A!#!!)!!A!#!!1!"!!%!!1!+1!J!#A!+!!I!#A!!!!L!#I!+A!G!#9!!!!!!"!!%!!1!!!!%!!&
+!!5!"1!(!!=!"Q!2!"%!%1!3!!!!%A!)!!A!#!!)!!A!#!!4!"-!%Q!4!!E!#1!B!#%!$Q!&!!!!!1!!
+!!I!*A"E!!&M982O!!A!"!!!!!$``Q!&!!!!!1!#!!-!"!!&97&M>!!A:H*B9Q!G<'FH91!M<X*E<A!S
+=X6Q=Q!Y!!!!!1!!!!!!!1!%!!!!!1!#!!!!!1!$!!!!!1!"!!A!%A!;!#)!+A!S!%I!5A";!!%!!!!"
+!4Y!!1!!!!%!3!!%!!!!!1"-!!9!!!!"!&Y!"A!!!!E!;!"_!*)!JA#[!-Y!YA$W!1I!!1!!!!%"&A!%
+!!!!!1%9!!1!!!!"!=Y!!A(E!!-!A1#%!)-!!1(C!!%!#!!#!!9!$!$E!!)!0A$F!!)!11!$!!%"TA!"
+!>A!!!!"!!!!"1!$!!!!"!(/!>1"TA(/!!!!!1!!!!9!!Q!!!!-"O!'_!<A!!!!"!!!!"Q!$!!!!!Q'S
+!;I"O!!!!!%!!!!'!!-!!!!$!;I"FA'E!!!!!1!!!!9!!Q!!!!-"CA'#!:Q!!!!"!!!!"A!$!!!!!Q'#
+!7Y"DA!!!!%!!!!'!!-!!!!$!7)"7A&[!!!!!1!!!!9!!Q!!!!-"<!&'!61!!!!"!!!!"A!$!!!!!Q&?
+!4)"1!!!!!%!!!!'!!)"5!!&!)%!B!#$!&M!8!!#!1!!!A"<!&Q!!1&%!!5!%!!K!'A!@A#I!!)!"A!1
+!*Y!"!!-!!U!$1#?!!1!H1!.!!U!"A!/!"9!(A!G!#Y!.A"`!!-!$!!0!)!!!Q!-!"%!@Q!$!!Q!B!"`
+!!-!H1!0!)!!!Q#>!"%!@Q!$!*U!B!!#!!9!$A##!!-!$!!2!))!!Q#>!"%!"!!+!")!'A!C!)!!!Q!-
+!"%!@Q!$!!Q!B!#!!!-!H1!2!(]!!Q#>!)1!!A!'!!Y!AA!$!!Q!%1##!!-!H1!2!!%!1!!"!!A!!A!'
+!!Y!"1!$!!Q!$1!&!!-!H1!.!!)!!1!/!"!!!!!"!!%!/Q!#!!%!$1!7!!!!!1!#!$9!2!!"!!%!$1!"
+!!)!$!#>!!%!!1!/!!%!!1!2!!%!!1#"!!%!!1!0!!%!!1#%!!%!!1!1!!%!!1#$!!%!"1!/!!]!%!!W
+!%1!!1!&!!U!$A!1!)%!AQ

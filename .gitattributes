@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ttf binary
+*.webp binary
+*.jpg binary
+ass/*.ass linguist-generated
+styles/index.js linguist-generated
+fonts/index.js linguist-generated

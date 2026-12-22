@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>50 caption styles for short videos</title>
+<meta name="description" content="Type your words, watch them in 50 animated caption styles, and download the file. Free, with no account and no watermark.">
+<meta property="og:title" content="50 caption styles for short videos">
+<meta property="og:description" content="Type your words, watch them in 50 animated styles, and download the file.">
+<meta property="og:image" content="https://quietcircuit-labs.github.io/caption-styles/previews/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect y='8' width='32' height='17' rx='5' fill='%23ffe14d'/><path d='M6 14h9M18 14h8M6 19h6M15 19h11' stroke='%23111' stroke-width='3' stroke-linecap='round'/></svg>">
+<style>
+@font-face { font-family: Head; src: url(fonts/Anton-Regular.ttf); font-display: swap; }
+@font-face { font-family: Body; src: url(fonts/Poppins-SemiBold.ttf); font-weight: 600; font-display: swap; }
+
+:root { --ink: #101014; --panel: #1a1a21; --line: #34343f; --text: #f5f3ee; --quiet: #aaa7b3; --pop: #ffe14d; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ink); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+button, textarea, .file { font: inherit; color: inherit; }
+:focus-visible, .file:focus-within { outline: 3px solid var(--pop); outline-offset: 2px; }
+
+main { display: grid; grid-template: "studio intro" auto "studio styles" 1fr / 340px 1fr; gap: 0 40px; max-width: 1360px; margin: auto; padding: 0 24px 64px; }
+
+.intro { grid-area: intro; padding: 28px 0 4px; }
+h1 { margin: 0; font: 400 clamp(44px, 6.4vw, 84px)/1.1 Head, sans-serif; text-transform: uppercase; }
+h1 mark { display: inline-block; padding: 0 .13em; border-radius: .1em; background: var(--pop); color: #111; }
+.intro p { margin: 10px 0 0; font-size: 18px; }
+.intro a { display: inline-block; margin-top: 14px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 99px; color: var(--text); font: 600 14px Body, sans-serif; text-decoration: none; }
+.intro a:hover { border-color: var(--pop); color: var(--pop); }
+
+.studio { grid-area: studio; position: sticky; top: 0; align-self: start; display: grid; gap: 10px; padding: 20px 0; }
+#stage { position: relative; justify-self: center; width: min(100%, (100vh - 390px) * var(--ratio)); min-width: 190px; aspect-ratio: var(--ratio); overflow: hidden; border-radius: 16px; background: #000; }
+#stage > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#stage #fallback { top: 50%; height: auto; aspect-ratio: 3 / 2; transform: translateY(-50%); mask: linear-gradient(#0000, #000 25% 75%, #0000); }
+#stage.asleep #captions, #stage:not(.asleep) #fallback { visibility: hidden; }
+#stage #play { inset: auto 10px 10px auto; width: 38px; height: 38px; padding: 0; border: 0; border-radius: 50%; background: #000b; font-size: 14px; cursor: pointer; }
+textarea { width: 100%; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); resize: vertical; }
+.row { display: flex; gap: 8px; }
+.chip, .file { flex: 1; padding: 6px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); text-align: center; font-size: 14px; cursor: pointer; }
+.chip:hover, .file:hover { border-color: var(--quiet); }
+.chip[aria-pressed=true] { border-color: var(--pop); color: var(--pop); }
+.file { position: relative; }
+.file input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
+#save { padding: 11px; border: 0; border-radius: 10px; background: var(--pop); color: #111; font: 600 17px Body, sans-serif; cursor: pointer; }
+#save:hover { background: #ffeb85; }
+#note { margin: 0; color: var(--quiet); font-size: 13px; line-height: 1.4; }
+#command { overflow-wrap: anywhere; padding: 7px 10px; border: 1px dashed var(--line); border-radius: 10px; background: none; color: var(--quiet); font: 12px/1.45 ui-monospace, Consolas, monospace; text-align: left; cursor: copy; }
+#command:hover { color: var(--text); }
+
+#styles { grid-area: styles; }
+h2 { margin: 32px 0 12px; font: 400 26px/1 Head, sans-serif; text-transform: uppercase; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px 16px; align-items: start; }
+.style { padding: 0; border: 0; background: none; text-align: left; cursor: pointer; }
+.style :is(img, canvas) { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; border-radius: 12px; background: var(--panel); }
+.style:hover :is(img, canvas) { outline: 2px solid var(--quiet); }
+.style[aria-pressed=true] :is(img, canvas) { outline: 4px solid var(--pop); }
+.style b { display: block; margin-top: 9px; font: 600 16px Body, sans-serif; }
+.style span { display: block; color: var(--quiet); font-size: 14px; line-height: 1.35; }
+.style[aria-pressed=true] b { color: var(--pop); }
+
+body.dropping::after { content: 'Drop a video or a transcript'; position: fixed; inset: 0; z-index: 2; display: grid; place-items: center; background: #000c; color: var(--pop); font: 400 48px Head, sans-serif; text-align: center; }
+
+@media (max-width: 860px) {
+  main { display: block; padding: 0 16px 48px; }
+  .studio { position: static; padding: 24px 0 0; }
+  #stage { width: min(100%, 44vh * var(--ratio)); }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px 12px; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="intro">
+    <h1><mark>50</mark> caption styles</h1>
+    <p>Type your words, click a style, take the file. Free, with no account and no watermark.</p>
+    <a href="https://github.com/quietcircuit-labs/caption-styles">★ Star it on GitHub</a>
+  </header>
+
+  <section class="studio" aria-label="Try a style">
+    <div id="stage" class="asleep">
+      <img id="backdrop" alt="">
+      <video id="video" loop muted playsinline hidden></video>
+      <img id="fallback" alt="">
+      <canvas id="captions"></canvas>
+      <button id="play" aria-label="Pause">❚❚</button>
+    </div>
+    <textarea id="text" rows="2" aria-label="Your words" spellcheck="false">Type your own words here and watch them move!</textarea>
+    <div class="row" id="shapes">
+      <button class="chip" data-shape="tall">Tall</button>
+      <button class="chip" data-shape="square">Square</button>
+      <button class="chip" data-shape="wide">Wide</button>
+    </div>
+    <div class="row">
+      <label class="file">Use my video<input type="file" id="pick-video" accept="video/*"></label>
+      <label class="file">Use my transcript<input type="file" id="pick-words" accept=".srt,.vtt,.json,.txt"></label>
+    </div>
+    <button id="save">Download the .ass file</button>
+    <p id="note">The fonts are inside it. Nothing you add here leaves your computer.</p>
+    <button id="command" title="Copy this command"></button>
+  </section>
+
+  <section id="styles" aria-label="All styles"></section>
+</main>
+
+<script type="module">
+import { buildAss, Font, fontsFor, parseWords, timeWords } from './lib/index.js';
+import styles from './styles/index.js';
+import fontFiles from './fonts/index.js';
+
+const SHAPES = { tall: [1080, 1920], square: [1080, 1080], wide: [1920, 1080] };
+const $ = id => document.getElementById(id);
+const film = $('video');
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const narrow = matchMedia('(max-width: 860px)');
+const linked = () => location.hash.slice(1) in styles ? location.hash.slice(1) : undefined;
+
+let id, size, words = timeWords($('text').value);
+let length = 1;
+let began = performance.now(), paused = null; // `paused` is the time it was stopped at, or null while it plays
+
+// ---- Making the file
+
+const fonts = new Map();
+const loadFonts = async style => new Map(await Promise.all(fontsFor(style).map(async name => {
+  if (!fonts.has(name)) fonts.set(name, fetch('fonts/' + fontFiles[name]).then(r => r.arrayBuffer()).then(data => new Font(data)));
+  return [name, await fonts.get(name)];
+})));
+
+const make = async () => buildAss(styles[id], words, {
+  fonts: await loadFonts(styles[id]), width: size[0], height: size[1], embed: true,
+});
+
+let turn = 0;
+async function refresh() {
+  const mine = ++turn;
+  $('command').textContent = `npx github:quietcircuit-labs/caption-styles talk.srt --style ${id} --video talk.mp4`;
+  length = Math.max(...words.map(w => w.end)) + 1;
+  const ass = await make(), player = await screen;
+  if (mine === turn) await player?.renderer.setTrack(ass);
+}
+
+// ---- Showing it, with libass running in the page. FFmpeg draws with the same library.
+
+const FILES = 'https://cdn.jsdelivr.net/npm/jassub@2.5.38/dist/';
+const code = file => `https://esm.sh/jassub@2.5.38${file}?deps=abslink@1.3.1,lfa-ponyfill@1.1.1,rvfc-polyfill@1.0.8,throughput@1.0.2`;
+
+const screen = (async () => {
+  const { default: Player } = await import(code(''));
+  // A page may not start a worker from another site, but a worker of its own may import one.
+  const worker = new Blob([`import '${code('/dist/worker/worker.js')}';`], { type: 'text/javascript' });
+  const player = new Player({
+    canvas: $('captions'),
+    subContent: await make(),
+    workerUrl: URL.createObjectURL(worker),
+    wasmUrl: FILES + 'wasm/jassub-worker.wasm', wasmWorkerUrl: FILES + 'wasm/jassub-worker.js',
+    modernWasmUrl: FILES + 'wasm/jassub-worker-modern.wasm', modernWasmWorkerUrl: FILES + 'wasm/jassub-worker-modern.js',
+    availableFonts: { 'liberation sans': FILES + 'default.woff2' }, queryFonts: false,
+  });
+  await player.ready;
+  $('stage').classList.remove('asleep');
+  if (paused === null) began = performance.now();
+  requestAnimationFrame(function draw() {
+    player.manualRender({ mediaTime: clock(), width: size[0], height: size[1] });
+    requestAnimationFrame(draw);
+  });
+  return player;
+})().catch(error => {
+  console.warn('The live preview could not start.', error);
+  $('note').textContent = 'The live preview could not start in this browser. The download still works, with your words in it.';
+});
+
+const clock = () => !film.hidden ? film.currentTime : paused ?? (performance.now() - began) / 1000 % length;
+
+function play(on) {
+  if (on) began = performance.now() - (paused ?? 0) * 1000;
+  paused = on ? null : clock();
+  if (!film.hidden) on ? film.play() : film.pause();
+  $('play').textContent = on ? '❚❚' : '▶';
+  $('play').setAttribute('aria-label', on ? 'Pause' : 'Play');
+}
+
+// ---- Controls
+
+function choose(next) {
+  id = next;
+  document.querySelectorAll('.style').forEach(b => b.setAttribute('aria-pressed', b.id === 'style-' + id));
+  $('backdrop').src = `tools/scenes/${styles[id].scene}.jpg`;
+  $('fallback').src = `previews/${id}.webp`;
+  if (paused === null) began = performance.now();
+  if (size) refresh();
+}
+
+function resize(next) {
+  size = next;
+  $('stage').style.setProperty('--ratio', size[0] / size[1]);
+  $('shapes').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', film.hidden && SHAPES[b.dataset.shape] === size));
+  refresh();
+}
+
+$('play').onclick = () => play(paused !== null);
+$('shapes').onclick = ({ target: { dataset: { shape } } }) => {
+  if (!shape) return;
+  film.pause();
+  film.hidden = true;
+  resize(SHAPES[shape]);
+};
+$('text').oninput = () => {
+  words = timeWords($('text').value.trim() || 'Type something');
+  refresh();
+};
+
+async function open(file) {
+  if (file.type.startsWith('video/')) {
+    film.src = URL.createObjectURL(file);
+    film.onloadedmetadata = () => {
+      film.hidden = false;
+      if (paused === null) film.play();
+      resize([film.videoWidth, film.videoHeight]);
+    };
+    film.onerror = () => { $('note').textContent = 'This browser cannot play that video. The command below will still work on it.'; };
+    return;
+  }
+  try {
+    words = parseWords(await file.text());
+    $('text').value = words.map(w => w.text).join(' ');
+    began = performance.now();
+    refresh();
+  } catch (error) {
+    $('note').textContent = error instanceof SyntaxError ? 'That .json file is broken.' : error.message;
+  }
+}
+$('pick-video').onchange = $('pick-words').onchange = ({ target }) => {
+  [...target.files].forEach(open);
+  target.value = '';
+};
+addEventListener('dragover', event => { event.preventDefault(); document.body.classList.add('dropping'); });
+addEventListener('dragleave', event => { if (!event.relatedTarget) document.body.classList.remove('dropping'); });
+addEventListener('drop', event => {
+  event.preventDefault();
+  document.body.classList.remove('dropping');
+  [...event.dataTransfer.files].forEach(open);
+});
+
+$('save').onclick = async () => {
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([await make()], { type: 'text/plain' }));
+  link.download = `captions.${id}.ass`;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+  $('note').textContent = `Saved. To burn it in: ffmpeg -i video.mp4 -vf "ass=captions.${id}.ass" captioned.mp4`;
+};
+
+$('command').onclick = async () => {
+  await navigator.clipboard.writeText($('command').textContent);
+  $('command').textContent = 'Copied';
+  setTimeout(refresh, 900);
+};
+
+// ---- The grid
+
+let group, grid;
+for (const [key, style] of Object.entries(styles)) {
+  if (style.group !== group) {
+    group = style.group;
+    grid = Object.assign(document.createElement('div'), { className: 'grid' });
+    $('styles').append(Object.assign(document.createElement('h2'), { textContent: group }), grid);
+  }
+  const button = Object.assign(document.createElement('button'), {
+    className: 'style', id: 'style-' + key,
+    innerHTML: `<img src="previews/${key}.webp" width="540" height="360" loading="lazy" alt=""><b>${style.name}</b><span>${style.about}</span>`,
+    onclick: () => {
+      history.replaceState(null, '', '#' + key);
+      choose(key);
+      // On a phone the player is at the top of the page, far from most of the list.
+      if (narrow.matches) $('stage').scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' });
+    },
+  });
+  grid.append(button);
+  // For people who ask for less motion, keep only the first frame.
+  if (calm) button.firstChild.addEventListener('load', ({ target }) => {
+    const canvas = Object.assign(document.createElement('canvas'), { width: 540, height: 360 });
+    canvas.getContext('2d').drawImage(target, 0, 0);
+    target.replaceWith(canvas);
+  }, { once: true });
+}
+
+addEventListener('hashchange', () => linked() && choose(linked()));
+choose(linked() ?? 'neon-sign');
+resize(SHAPES.tall);
+if (calm) { began -= 1200; play(false); }
+</script>
+</body>
+</html>
