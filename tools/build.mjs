@@ -17,7 +17,11 @@ const ORDER = {
 };
 const COLUMNS = 3;
 
-const { repository } = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'));
+// npm shows the README on its own site, where a link to a file in this repo leads nowhere. So it gets full addresses.
+const REPO = 'quietcircuit-labs/caption-styles';
+const page = file => `https://github.com/${REPO}/blob/main/${file}`;
+const picture = file => `https://raw.githubusercontent.com/${REPO}/main/${file}`;
+
 const styles = await Promise.all((await styleIds()).map(loadStyle));
 const groups = Object.entries(ORDER).map(([name, order]) => {
   const rank = ({ id }) => (order.split(' ').indexOf(id) + 1) || Infinity;
@@ -62,16 +66,16 @@ await Promise.all(styles.map(async style => save(`ass/${style.id}.ass`,
     note: `The fonts are inside this file, so it works on its own:
   ffmpeg -i video.mp4 -vf "ass=${style.id}.ass" captioned.mp4
 To put your own words in it:
-  npx ${repository} words.srt --style ${style.id}`,
+  npx github:${REPO} words.srt --style ${style.id}`,
   }))));
 
 const cell = ({ id, name, about }) => `<td width="${Math.floor(100 / COLUMNS)}%" align="center" valign="top">
-<a href="ass/${id}.ass"><img src="previews/${id}.webp" width="100%" alt="${name} captions"></a><br>
+<a href="${page(`ass/${id}.ass`)}"><img src="${picture(`previews/${id}.webp`)}" width="100%" alt="${name} captions"></a><br>
 <b><code>${id}</code></b><br>
 <sub>${about}</sub><br>
-<sub><a href="ass/${id}.ass">.ass file</a> · <a href="styles/${id}.js">code</a></sub>
+<sub><a href="${page(`ass/${id}.ass`)}">.ass file</a> · <a href="${page(`styles/${id}.js`)}">code</a></sub>
 </td>`;
-const spare = '<td align="center"><b>Your style here</b><br><sub><a href="CONTRIBUTING.md">Add one</a> in about 30 lines</sub></td>';
+const spare = `<td align="center"><b>Your style here</b><br><sub><a href="${page('CONTRIBUTING.md')}">Add one</a> in about 30 lines</sub></td>`;
 
 const grid = groups.map(([name, list], i) => {
   const cells = list.map(cell);

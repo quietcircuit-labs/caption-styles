@@ -104,6 +104,6 @@ These work in `c.text`, `c.shape`, `tween` and `base`.
 - It looks right with one short word and with one very long word.
 - It is clearly different from the styles that are already here.
 - Tests pass: `node --test`
-- You ran `node tools/build.mjs`, which updates the `.ass` file and the README.
+- You ran `node tools/build.mjs`, which updates the `.ass` file and the README. Your picture shows up in the README once the style is merged.
 
 New fonts must be free to redistribute (OFL or Apache 2.0). Add the `.ttf` to `fonts/` and its licence to `fonts/licenses/`.

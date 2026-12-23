@@ -1,10 +1,14 @@
 {
   "name": "caption-styles",
   "version": "1.0.0",
-  "description": "50 animated caption styles for short videos. Pick one, copy the file, burn it in with FFmpeg.",
+  "description": "50 animated caption styles for short videos. Pick one, run one command, and the captions are in your video.",
+  "keywords": ["captions", "subtitles", "ffmpeg", "ass", "libass", "short-video", "tiktok", "reels", "shorts", "karaoke", "whisper", "agent-skill"],
+  "homepage": "https://quietcircuit-labs.github.io/caption-styles/",
+  "bugs": "https://github.com/quietcircuit-labs/caption-styles/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/quietcircuit-labs/caption-styles.git" },
+  "license": "(MIT AND OFL-1.1 AND Apache-2.0)",
+  "author": "quietcircuit-labs",
   "type": "module",
-  "license": "MIT",
-  "repository": "github:quietcircuit-labs/caption-styles",
   "engines": { "node": ">=18.3" },
   "bin": { "caption-styles": "caption.mjs" },
   "exports": {
@@ -16,6 +20,8 @@
     "./fonts/*": "./fonts/*"
   },
   "files": ["caption.mjs", "lib", "styles", "fonts"],
-  "scripts": { "test": "node --test" },
-  "keywords": ["captions", "subtitles", "ffmpeg", "ass", "libass", "short-video", "tiktok", "reels", "shorts", "karaoke", "whisper", "agent-skill"]
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "node --test"
+  }
 }

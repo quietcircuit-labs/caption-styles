@@ -19,12 +19,17 @@ test('every style has a preview', async () => {
   }
 });
 
+// The full address of a file in this repo, on GitHub's site or its server for pictures.
+const HERE = /^https:\/\/(github|raw\.githubusercontent)\.com\/quietcircuit-labs\/caption-styles\/(blob\/|tree\/)?main\//;
+
 test('every link in the guides leads somewhere', async () => {
-  for (const file of ['README.md', 'CONTRIBUTING.md']) {
-    const text = await readFile(path.join(root, file), 'utf8');
+  for (const guide of ['README.md', 'CONTRIBUTING.md']) {
+    const text = await readFile(path.join(root, guide), 'utf8');
     for (const [, a, b] of text.matchAll(/\]\(([^)]+)\)|(?:href|src)="([^"]+)"/g)) {
-      const link = a ?? b;
-      if (!/^(https?:|#)/.test(link)) assert.ok(existsSync(path.join(root, link)), `${file} links to ${link}, which is not there`);
+      const link = a ?? b, file = link.replace(HERE, '');
+      if (/^(https?:|#)/.test(file)) continue;
+      assert.ok(existsSync(path.join(root, file)), `${guide} links to ${file}, which is not there`);
+      assert.ok(guide !== 'README.md' || file !== link, `${link} needs its full address, because npm shows the README on its own site`);
     }
   }
 });
