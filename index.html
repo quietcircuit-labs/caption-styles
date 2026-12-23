@@ -134,7 +134,7 @@ const make = async () => buildAss(styles[id], words, {
 let turn = 0;
 async function refresh() {
   const mine = ++turn;
-  $('command').textContent = `npx github:quietcircuit-labs/caption-styles talk.srt --style ${id} --video talk.mp4`;
+  $('command').textContent = `npx caption-styles talk.srt --style ${id} --video talk.mp4`;
   length = Math.max(...words.map(w => w.end)) + 1;
   const ass = await make(), player = await screen;
   if (mine === turn) await player?.renderer.setTrack(ass);

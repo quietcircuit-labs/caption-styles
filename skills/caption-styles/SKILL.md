@@ -5,10 +5,10 @@ description: Add animated word-by-word captions to a video in one of 50 styles, 
 
 # Caption a video
 
-One command does it. It needs Node 18.3 or newer, Git and FFmpeg.
+One command does it. It needs Node 18.3 or newer and FFmpeg.
 
 ```sh
-npx -y github:quietcircuit-labs/caption-styles <words> --style <style> --video <video>
+npx -y caption-styles <words> --style <style> --video <video>
 ```
 
 1. **Get the words.** Use the `.srt`, `.vtt` or word-timed `.json` the user has. If they have none, transcribe the video with a tool that times every word, such as `whisper talk.mp4 --word_timestamps True --output_format json`. If nobody speaks and they told you what to write, use `--text "the words"` instead of a file.

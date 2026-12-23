@@ -3,7 +3,7 @@
 ; The fonts are inside this file, so it works on its own:
 ;   ffmpeg -i video.mp4 -vf "ass=lyric-scroll.ass" captioned.mp4
 ; To put your own words in it:
-;   npx github:quietcircuit-labs/caption-styles words.srt --style lyric-scroll
+;   npx caption-styles words.srt --style lyric-scroll
 Title: Lyric Scroll
 ScriptType: v4.00+
 PlayResX: 1080

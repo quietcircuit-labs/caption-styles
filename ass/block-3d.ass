@@ -3,7 +3,7 @@
 ; The fonts are inside this file, so it works on its own:
 ;   ffmpeg -i video.mp4 -vf "ass=block-3d.ass" captioned.mp4
 ; To put your own words in it:
-;   npx github:quietcircuit-labs/caption-styles words.srt --style block-3d
+;   npx caption-styles words.srt --style block-3d
 Title: Block 3D
 ScriptType: v4.00+
 PlayResX: 1080

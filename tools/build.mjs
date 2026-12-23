@@ -66,7 +66,7 @@ await Promise.all(styles.map(async style => save(`ass/${style.id}.ass`,
     note: `The fonts are inside this file, so it works on its own:
   ffmpeg -i video.mp4 -vf "ass=${style.id}.ass" captioned.mp4
 To put your own words in it:
-  npx github:${REPO} words.srt --style ${style.id}`,
+  npx caption-styles words.srt --style ${style.id}`,
   }))));
 
 const cell = ({ id, name, about }) => `<td width="${Math.floor(100 / COLUMNS)}%" align="center" valign="top">

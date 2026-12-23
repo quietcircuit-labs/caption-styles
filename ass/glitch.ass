@@ -3,7 +3,7 @@
 ; The fonts are inside this file, so it works on its own:
 ;   ffmpeg -i video.mp4 -vf "ass=glitch.ass" captioned.mp4
 ; To put your own words in it:
-;   npx github:quietcircuit-labs/caption-styles words.srt --style glitch
+;   npx caption-styles words.srt --style glitch
 Title: Glitch
 ScriptType: v4.00+
 PlayResX: 1080

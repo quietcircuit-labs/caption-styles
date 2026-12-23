@@ -7,10 +7,10 @@ Animated, word-by-word captions for TikTok, Reels and Shorts. Pick a style, run 
 **[Try all 50 with your own words →](https://quietcircuit-labs.github.io/caption-styles/)**
 
 ```sh
-npx github:quietcircuit-labs/caption-styles talk.srt --style neon-sign --video talk.mp4
+npx caption-styles talk.srt --style neon-sign --video talk.mp4
 ```
 
-That saves `talk.neon-sign.mp4`. You need [Node](https://nodejs.org) 18.3 or newer, [Git](https://git-scm.com/downloads) and [FFmpeg](https://ffmpeg.org/download.html).
+That saves `talk.neon-sign.mp4`. You need [Node](https://nodejs.org) 18.3 or newer and [FFmpeg](https://ffmpeg.org/download.html).
 
 > [!NOTE]
 > **On a Mac**, the normal Homebrew `ffmpeg` can't draw captions. Run `brew install ffmpeg-full`, then `export PATH="$(brew --prefix ffmpeg-full)/bin:$PATH"`.
@@ -421,7 +421,7 @@ Without `--video` or `--overlay` it saves an `.ass` file, which FFmpeg, mpv and 
 
 ## From code
 
-Zero dependencies, and it runs in the browser too.
+`npm install caption-styles` brings no other packages with it, and it runs in the browser too.
 
 ```js
 import { readFile, writeFile } from 'node:fs/promises';

@@ -3,7 +3,7 @@
 ; The fonts are inside this file, so it works on its own:
 ;   ffmpeg -i video.mp4 -vf "ass=movie-trailer.ass" captioned.mp4
 ; To put your own words in it:
-;   npx github:quietcircuit-labs/caption-styles words.srt --style movie-trailer
+;   npx caption-styles words.srt --style movie-trailer
 Title: Movie Trailer
 ScriptType: v4.00+
 PlayResX: 1080
