@@ -6,6 +6,8 @@ Animated, word-by-word captions for TikTok, Reels and Shorts. Pick a style, run 
 
 **[Try all 50 with your own words →](https://quietcircuit-labs.github.io/caption-styles/)**
 
+[Watch the 25-second demo](https://github.com/quietcircuit-labs/caption-styles/blob/main/previews/demo.mp4) · [Share image and post drafts](https://github.com/quietcircuit-labs/caption-styles/blob/main/SHARING.md)
+
 ```sh
 npx caption-styles talk.srt --style neon-sign --video talk.mp4
 ```
